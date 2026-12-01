@@ -75,15 +75,13 @@
   .head-right{display:flex;align-items:center;gap:clamp(12px,2vw,22px)}
   .head-cta{padding:11px 18px;font-size:13px}
 
-  /* Language switcher. One entry per language, the current one not a link,
-     so adding a third is a single <a>. */
-  .lang{display:flex;align-items:center;gap:7px;font-size:11px;
-    letter-spacing:.12em;font-weight:600;text-transform:uppercase}
-  .lang a,.lang span{padding:5px 1px;line-height:1}
-  .lang span[aria-current]{color:var(--ink)}
-  .lang a{color:var(--ink-60);transition:color .18s}
-  .lang a:hover,.lang a:focus-visible{color:var(--green)}
-  .lang i{color:var(--line);font-style:normal;font-weight:400}
+  /* Language switch. Shows only the language you are NOT reading, named in
+     its own language, so the control says what it does. A globe marks it as
+     a language control without using a flag (flags mean countries). */
+  .langsw{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;
+    font-size:12.5px;font-weight:600;color:var(--ink-60);transition:color .18s}
+  .langsw svg{width:15px;height:15px;flex:none}
+  .langsw:hover,.langsw:focus-visible{color:var(--green)}
 
   /* Hero — the photo fills the whole block; everything sits on top of it.
      Eyebrow and credit pinned to the top, headline and text anchored to
