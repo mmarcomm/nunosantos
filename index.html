@@ -91,8 +91,10 @@
   h2{font-size:clamp(27px,3.8vw,42px)}
   h3{font-size:20px;letter-spacing:-0.014em}
   .label{
+    font-family:'Archivo',system-ui,sans-serif;
     font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;
     color:var(--green);display:flex;align-items:center;gap:10px;
+    line-height:1.65;margin:0;
   }
   .label::after{content:'';flex:1;height:1px;background:var(--line)}
   .lead{font-size:clamp(16px,1.5vw,18px);color:var(--ink-60);max-width:52ch}
@@ -270,10 +272,14 @@
 
   <!-- ============ HERO ============ -->
   <section class="hero">
-    <img class="hero-bg"
-         src="assets/hero-carob.jpg"
-         alt="A mature carob tree above a new gravel bed planted with ornamental grasses, in a garden near Tavira"
-         width="1200" height="939" fetchpriority="high">
+    <picture>
+      <source type="image/webp" sizes="100vw"
+              srcset="assets/hero-carob-800.webp 800w, assets/hero-carob-1200.webp 1200w">
+      <img class="hero-bg"
+           src="assets/hero-carob.jpg"
+           alt="A mature carob tree above a new gravel bed planted with ornamental grasses, in a garden near Tavira"
+           width="1200" height="939" fetchpriority="high">
+    </picture>
    <div class="hero-inner wrap">
     <div class="hero-top">
       <p class="label">Tavira · eastern Algarve</p>
@@ -302,7 +308,7 @@
   <!-- ============ SERVICES ============ -->
   <section class="services" id="services">
     <div class="wrap">
-      <p class="label rv">What we do</p>
+      <h2 class="label rv">What we do</h2>
       <div class="svc-grid rv">
         <article class="svc">
           <svg class="svc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.8 4.6C9.3 6.4 12 9.1 13.5 11.8"/><path d="M5.6 10.4c3-.6 5.7.7 7.6 2.8"/><circle cx="14.8" cy="13.3" r="2"/><path d="M13.6 15.1 10.2 21.4"/><path d="M16.5 14.8 19.8 21"/><path d="M12.4 18.3c1.8 1.3 3.8 1.3 5.6 0"/></svg>
@@ -326,9 +332,13 @@
   <!-- ============ PLATE ============ -->
   <section class="plate wrap">
     <figure class="plate-fig rv">
-      <img src="assets/work-terrace-planting.jpg"
-           alt="A newly planted terrace bed with drip irrigation, flowering ground cover and a dry-stone retaining wall, looking out over the hills"
-           width="1206" height="852" loading="lazy">
+      <picture>
+        <source type="image/webp" sizes="(max-width:900px) calc(100vw - 40px), 1068px"
+                srcset="assets/work-terrace-planting-700.webp 700w, assets/work-terrace-planting-1200.webp 1200w">
+        <img src="assets/work-terrace-planting.jpg"
+             alt="A newly planted terrace bed with drip irrigation, flowering ground cover and a dry-stone retaining wall, looking out over the hills"
+             width="1206" height="852" loading="lazy">
+      </picture>
       <figcaption><span>New terrace bed, planted and irrigated</span><span>Eastern Algarve</span></figcaption>
     </figure>
   </section>
@@ -337,9 +347,13 @@
   <section class="approach wrap">
     <div class="app-grid">
       <figure class="app-fig rv">
+      <picture>
+        <source type="image/webp" sizes="(max-width:900px) calc(100vw - 40px), 423px"
+                srcset="assets/work-tavira-olive-500.webp 500w, assets/work-tavira-olive-900.webp 900w">
         <img src="assets/work-tavira-olive.jpg"
              alt="An olive tree pruned into a rounded shape, in a gravel garden with a young staked tree, near Tavira"
              width="903" height="1200" loading="lazy">
+      </picture>
         <figcaption><span>Olive pruned and shaped</span><span>Tavira</span></figcaption>
       </figure>
       <div class="app-body rv">
