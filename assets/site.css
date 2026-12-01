@@ -118,6 +118,10 @@
   .hero .lead{color:rgba(255,255,255,.9);max-width:42ch;margin:0}
   .hero-actions{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
   .hero-meta{margin-top:18px;font-size:13px;color:rgba(255,255,255,.74)}
+  /* The number is a tel: link on phones, so it has to look tappable. */
+  .hero-meta a{color:#fff;text-decoration:underline;text-underline-offset:3px;
+    text-decoration-color:rgba(255,255,255,.45);transition:text-decoration-color .18s}
+  .hero-meta a:hover,.hero-meta a:focus-visible{text-decoration-color:#fff}
   /* Photo captions sit inside the image, over a scrim so they stay
      legible whatever the photo behind them is doing. */
   .app-fig,.plate-fig{position:relative;overflow:hidden}
