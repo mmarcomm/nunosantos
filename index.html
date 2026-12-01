@@ -7,6 +7,9 @@
 <meta name="description" content="Pruning, planting, clearing and regular garden maintenance between Vila Real de Santo António and Faro. Based in Tavira. English spoken.">
 <meta name="theme-color" content="#447752">
 <link rel="canonical" href="https://nunosantos.info/">
+<link rel="alternate" hreflang="en" href="https://nunosantos.info/">
+<link rel="alternate" hreflang="pt" href="https://nunosantos.info/pt/">
+<link rel="alternate" hreflang="x-default" href="https://nunosantos.info/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
@@ -38,6 +41,7 @@
   ],
   "address": {"@type": "PostalAddress", "addressLocality": "Tavira", "addressRegion": "Algarve", "addressCountry": "PT"},
   "knowsLanguage": ["en", "pt"],
+  "inLanguage": "en",
   "makesOffer": [
     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Regular garden maintenance"}},
     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Planting"}},
@@ -50,206 +54,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
 <script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
-<style>
-  :root{
-    /* Brand */
-    --green:#447752;
-    --green-dk:#335b3e;
-    --green-tint:#eef3ee;
-    --ink:#212427;
-    --ink-60:#5f6562;
-    --line:#dee1da;
-    --paper:#fbfbf8;
-    --paper-2:#f3f5f0;
-    --head-bg:#fdfdfd;
-    --select:#d0ddd4;
-    --white:#ffffff;
-
-    /* Rhythm */
-    --gut:clamp(20px,5vw,56px);
-    --sec:clamp(64px,9vw,112px);
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  body{
-    background:var(--paper);color:var(--ink);
-    font-family:'Archivo',system-ui,sans-serif;font-size:16px;line-height:1.65;
-    -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
-    overflow-x:hidden;
-  }
-  a{color:inherit;text-decoration:none}
-  img{max-width:100%;display:block;height:auto}
-  ::selection{background:var(--select);color:var(--ink)}
-  :focus-visible{outline:2px solid var(--green);outline-offset:3px}
-
-  .wrap{max-width:1180px;margin:0 auto;padding-inline:var(--gut)}
-
-  /* Typography */
-  h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;letter-spacing:-0.015em;line-height:1.08}
-  h1{font-size:clamp(34px,5.8vw,64px);line-height:1.05;letter-spacing:-0.02em}
-  h2{font-size:clamp(27px,3.8vw,42px)}
-  h3{font-size:20px;letter-spacing:-0.014em}
-  .label{
-    font-family:'Archivo',system-ui,sans-serif;
-    font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;
-    color:var(--green);display:flex;align-items:center;gap:10px;
-    line-height:1.65;margin:0;
-  }
-  .label::after{content:'';flex:1;height:1px;background:var(--line)}
-  .lead{font-size:clamp(16px,1.5vw,18px);color:var(--ink-60);max-width:52ch}
-
-  /* Buttons */
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:10px;
-    padding:15px 26px;font-size:14px;font-weight:600;line-height:1;
-    border:1.5px solid transparent;transition:background .18s,color .18s,border-color .18s;
-    white-space:nowrap;
-  }
-  .btn svg{width:18px;height:18px;flex:none}
-  .btn-primary{background:var(--green);color:#fff}
-  .btn-primary:hover,.btn-primary:focus-visible{background:var(--green-dk)}
-  .btn-outline{border-color:var(--ink);color:var(--ink)}
-  .btn-outline:hover,.btn-outline:focus-visible{background:var(--ink);color:var(--paper)}
-  .btn-light{background:#fff;color:var(--green)}
-  .btn-light:hover,.btn-light:focus-visible{background:var(--green-tint)}
-  .btn-ghost-light{border-color:rgba(255,255,255,.55);color:#fff}
-  .btn-ghost-light:hover,.btn-ghost-light:focus-visible{background:rgba(255,255,255,.12);border-color:#fff}
-
-  /* Header */
-  .site-head{
-    position:sticky;top:0;z-index:50;background:var(--head-bg);
-    border-bottom:1px solid var(--line);
-  }
-  .head-in{max-width:1180px;margin:0 auto;padding-inline:var(--gut);
-    height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-  .logo{display:flex;align-items:center}
-  .logo img{height:38px;width:auto}
-  .head-cta{padding:11px 18px;font-size:13px}
-
-  /* Hero — the photo fills the whole block; everything sits on top of it.
-     Eyebrow and credit pinned to the top, headline and text anchored to
-     the bottom, so the picture keeps the upper two thirds to itself. */
-  .hero{
-    position:relative;isolation:isolate;color:#fff;display:flex;
-    min-height:86vh;min-height:86svh;
-  }
-  .hero-bg{
-    position:absolute;inset:0;z-index:-2;
-    width:100%;height:100%;object-fit:cover;object-position:center 54%;
-  }
-  .hero::after{
-    content:'';position:absolute;inset:0;z-index:-1;
-    background:linear-gradient(to top,
-      rgba(18,26,20,.90) 0%, rgba(18,26,20,.70) 30%,
-      rgba(18,26,20,.42) 62%, rgba(18,26,20,.74) 100%);
-  }
-  .hero-inner{
-    width:100%;display:flex;flex-direction:column;justify-content:space-between;
-    padding-block:clamp(26px,3.4vw,40px) clamp(40px,5.5vw,72px);
-  }
-  .hero-top{display:flex;justify-content:space-between;align-items:baseline;gap:24px}
-  .hero-top .label{flex:1;color:rgba(255,255,255,.92)}
-  .hero-top .label::after{background:rgba(255,255,255,.38)}
-  .hero-credit{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
-    color:rgba(255,255,255,.86);white-space:nowrap}
-  .hero-bottom{display:grid;grid-template-columns:1.12fr .88fr;
-    gap:clamp(28px,5vw,72px);align-items:end;padding-top:clamp(56px,9vw,120px)}
-  .hero h1{color:#fff;font-size:clamp(38px,6.4vw,76px);line-height:1.0;letter-spacing:-0.025em}
-  .hero-side{border-top:1px solid rgba(255,255,255,.42);padding-top:22px}
-  .hero .lead{color:rgba(255,255,255,.9);max-width:42ch;margin:0}
-  .hero-actions{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
-  .hero-meta{margin-top:18px;font-size:13px;color:rgba(255,255,255,.74)}
-  /* Photo captions sit inside the image, over a scrim so they stay
-     legible whatever the photo behind them is doing. */
-  .app-fig,.plate-fig{position:relative;overflow:hidden}
-  .app-fig img{width:100%;aspect-ratio:3/4;object-fit:cover}
-  .app-fig figcaption,.plate-fig figcaption{
-    position:absolute;left:0;right:0;bottom:0;
-    display:flex;justify-content:space-between;gap:14px;
-    padding:40px 16px 14px;
-    font-size:12px;color:#fff;
-    background:linear-gradient(to top,rgba(0,0,0,.62),rgba(0,0,0,.26) 45%,transparent);
-  }
-
-  /* Services */
-  .services{padding-block:var(--sec);border-top:1px solid var(--line);background:var(--paper-2)}
-  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
-    margin-top:40px;border:1px solid var(--line)}
-  .svc{background:var(--paper-2);padding:32px 28px 34px;display:flex;flex-direction:column;gap:14px}
-  .svc-ico{width:34px;height:34px;color:var(--green)}
-  .svc p{font-size:15px;color:var(--ink-60)}
-
-  /* Wide plate — the one landscape photo, held to the grid so it stays
-     sharp (the source is 1206px wide) and keeps the page's alignment. */
-  .plate{padding-block:clamp(40px,5vw,64px) 0}
-  .plate-fig{margin:0}
-  .plate-fig img{width:100%;aspect-ratio:16/7;object-fit:cover;object-position:center 58%}
-
-  /* Approach + photo */
-  .approach{padding-block:var(--sec)}
-  .app-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:center}
-  .app-body h2{margin-top:20px}
-  .app-body p{margin-top:20px;color:var(--ink-60);max-width:54ch}
-  .app-list{margin-top:26px;display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
-  .app-list div{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline;font-size:15px}
-  .app-list b{font-weight:600;color:var(--green);font-variant-numeric:tabular-nums;min-width:24px}
-
-  /* Quote panel */
-  .quote{background:var(--green);color:#fff}
-  .quote-in{max-width:1180px;margin:0 auto;padding-inline:var(--gut);
-    padding-block:var(--sec);display:grid;grid-template-columns:1fr .9fr;gap:clamp(32px,5vw,72px);align-items:start}
-  .quote .label{color:rgba(255,255,255,.85)}
-  .quote .label::after{background:rgba(255,255,255,.3)}
-  .quote h2{margin-top:20px}
-  .quote p{margin-top:18px;color:rgba(255,255,255,.88);max-width:44ch}
-  .quote-actions{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
-  .quote-note{margin-top:22px;font-size:13px;color:rgba(255,255,255,.75)}
-  .checklist{border-top:1px solid rgba(255,255,255,.28);margin-top:8px}
-  .checklist div{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.28);
-    display:flex;gap:14px;align-items:baseline}
-  .checklist b{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:17px;
-    color:rgba(255,255,255,.7);min-width:26px}
-  .checklist span{font-size:15px;color:#fff}
-
-  /* Footer */
-  .site-foot{padding-block:48px 56px;border-top:1px solid var(--line)}
-  .foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
-  .foot-grid h4{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;
-    font-weight:600;color:var(--ink-60);margin-bottom:12px}
-  .foot-grid p,.foot-grid a{font-size:15px;line-height:1.9;display:block}
-  .foot-grid a:hover{color:var(--green)}
-  .foot-bar{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);
-    display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
-    font-size:12px;color:var(--ink-60)}
-
-  /* Reveal */
-  .js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-  .js .rv.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
-
-  /* Responsive */
-  @media (max-width:900px){
-    .hero-bottom,.app-grid,.quote-in{grid-template-columns:1fr}
-    .hero{min-height:80vh;min-height:80svh}
-    .hero-bottom{gap:24px;padding-top:clamp(40px,14vw,90px)}
-    .hero-credit{display:none}
-    .app-fig{order:-1}
-    .app-fig img{aspect-ratio:4/3}
-    .plate-fig img{aspect-ratio:3/2}
-    .svc-grid{grid-template-columns:1fr}
-    .foot-grid{grid-template-columns:1fr 1fr}
-  }
-  @media (max-width:560px){
-    .logo img{height:30px}
-    .head-cta span{display:none}
-    .head-cta{padding:11px 13px}
-    .foot-grid{grid-template-columns:1fr}
-    .plate-fig img{aspect-ratio:4/3}
-    .hero-actions .btn,.quote-actions .btn{width:100%}
-    .hero-actions,.quote-actions{flex-direction:column;align-items:stretch}
-  }
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
@@ -259,12 +64,17 @@
     <a class="logo" href="#top">
       <img src="assets/logo.svg" alt="Nuno Santos Landscaping" width="214" height="40">
     </a>
-    <a class="btn btn-primary head-cta"
+    <div class="head-right">
+      <nav class="lang" aria-label="Language">
+        <span aria-current="true">EN</span><i>·</i><a href="pt/" hreflang="pt" lang="pt">PT</a>
+      </nav>
+  <a class="btn btn-primary head-cta"
        href="https://wa.me/351938586285?text=Hello%20Nuno%2C%20I%27d%20like%20a%20quote%20for%20my%20garden.%0A%0ALocation%3A%20%0AApproximate%20size%3A%20%0AWhat%20I%20need%3A%20"
        target="_blank" rel="noopener noreferrer">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.533 5.851L.057 23.885a.5.5 0 0 0 .606.606l6.104-1.464A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.885 9.885 0 0 1-5.034-1.376l-.36-.214-3.733.896.928-3.654-.235-.376A9.865 9.865 0 0 1 2.1 12C2.1 6.525 6.525 2.1 12 2.1S21.9 6.525 21.9 12 17.475 21.9 12 21.9z"/><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
       <span>WhatsApp</span>
     </a>
+    </div>
   </div>
 </header>
 
