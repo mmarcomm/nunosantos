@@ -121,7 +121,11 @@
   /* Language switch. Shows only the language you are NOT reading, named in
      its own language, so the control says what it does. A globe marks it as
      a language control without using a flag (flags mean countries). */
+  /* The padding is the tap target, the negative margin keeps the header the
+     height it was. 12.5px text gives a 21px-tall box, under the 24px floor
+     WCAG 2.2 sets for a target that is not inline in a sentence. */
   .langsw{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;
+    padding:8px 6px;margin:-8px -6px;
     font-size:12.5px;font-weight:600;color:var(--ink-60);transition:color .18s}
   .langsw svg{width:15px;height:15px;flex:none}
   .langsw:hover,.langsw:focus-visible{color:var(--green)}
@@ -159,8 +163,13 @@
   .hero .lead{color:rgba(255,255,255,.9);max-width:42ch;margin:0}
   .hero-actions{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
   .hero-meta{margin-top:18px;font-size:13px;color:rgba(255,255,255,.74)}
-  /* The number is a tel: link on phones, so it has to look tappable. */
+  /* The number is a tel: link on phones, so it has to BE tappable, not just
+     look it: 13px text alone gave a 14px-tall target, about 2mm on a phone.
+     Vertical padding on an inline box grows the hit area without touching the
+     line height, so the layout is unchanged; the inline margin gives back the
+     horizontal space the padding takes. */
   .hero-meta a{color:#fff;text-decoration:underline;text-underline-offset:3px;
+    padding-block:7px;padding-inline:4px;margin-inline:-4px;
     text-decoration-color:rgba(255,255,255,.45);transition:text-decoration-color .18s}
   .hero-meta a:hover,.hero-meta a:focus-visible{text-decoration-color:#fff}
   /* Photo captions sit inside the image, over a scrim so they stay
@@ -218,7 +227,8 @@
   /* Footer */
   .site-foot{padding-block:48px 56px;border-top:1px solid var(--line)}
   .foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
-  .foot-grid h4{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;
+  .foot-grid h3{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;
+    font-family:'Archivo',system-ui,sans-serif;line-height:1.65;
     font-weight:600;color:var(--ink-60);margin-bottom:12px}
   .foot-grid p,.foot-grid a{font-size:15px;line-height:1.9;display:block}
   .foot-grid a:hover{color:var(--green)}
