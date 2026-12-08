@@ -162,7 +162,12 @@
     <div class="app-grid">
       <figure class="app-fig rv">
       <picture>
-        <source type="image/webp" sizes="(max-width:900px) calc(100vw - 40px), 423px"
+        <!-- Below 900px this figure is 4/3, above it is 3/4. The portrait file
+             served to a landscape box means downloading pixels that the crop
+             then throws away, so narrow screens get a frame already cut to 4/3. -->
+        <source media="(max-width:900px)" type="image/webp" sizes="calc(100vw - 40px)"
+                srcset="../assets/work-tavira-olive-wide-740.webp 740w, ../assets/work-tavira-olive-wide-903.webp 903w">
+        <source type="image/webp" sizes="423px"
                 srcset="../assets/work-tavira-olive-500.webp 500w, ../assets/work-tavira-olive-900.webp 900w">
         <img src="../assets/work-tavira-olive.jpg"
              alt="Oliveira podada em forma arredondada, num jardim de gravilha com uma árvore jovem tutorada, perto de Tavira"
