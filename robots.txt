@@ -1,0 +1,10 @@
+# A blank line ends a group, so everything for this user-agent stays together.
+User-agent: *
+# Social-media material waiting for approval, not part of the site. This line
+# comes before the blanket Allow on purpose: a crawler that takes the first
+# matching rule needs it first, and one that takes the longest matching rule
+# reaches the same answer either way.
+Disallow: /drafts/
+Allow: /
+
+Sitemap: https://nunosantos.info/sitemap.xml

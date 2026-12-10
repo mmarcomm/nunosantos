@@ -1,0 +1,265 @@
+/* ===========================================================
+   FONTS — served from this domain, not from Google.
+   Variable woff2, Google's own "latin" and "latin-ext" subsets.
+   "latin" alone covers English, Portuguese and German accents;
+   "latin-ext" only downloads if a page needs a character from it.
+   Both families are licensed under the SIL Open Font License 1.1
+   (see assets/fonts/OFL.txt), which permits self-hosting.
+   =========================================================== */
+@font-face{
+  font-family:'Archivo';
+  font-style:normal;
+  font-weight:400 600;
+  font-stretch:100%;
+  font-display:swap;
+  src:url(fonts/archivo-latin.woff2) format('woff2');
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face{
+  font-family:'Archivo';
+  font-style:normal;
+  font-weight:400 600;
+  font-stretch:100%;
+  font-display:swap;
+  src:url(fonts/archivo-latin-ext.woff2) format('woff2');
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face{
+  font-family:'Playfair Display';
+  font-style:normal;
+  font-weight:500 700;
+  font-display:swap;
+  src:url(fonts/playfair-display-latin.woff2) format('woff2');
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face{
+  font-family:'Playfair Display';
+  font-style:normal;
+  font-weight:500 700;
+  font-display:swap;
+  src:url(fonts/playfair-display-latin-ext.woff2) format('woff2');
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+:root{
+    /* Brand */
+    --green:#447752;
+    --green-dk:#335b3e;
+    --green-tint:#eef3ee;
+    --ink:#212427;
+    --ink-60:#5f6562;
+    --line:#dee1da;
+    --paper:#fbfbf8;
+    --paper-2:#f3f5f0;
+    --head-bg:#fdfdfd;
+    --select:#d0ddd4;
+    --white:#ffffff;
+
+    /* Rhythm */
+    --gut:clamp(20px,5vw,56px);
+    --sec:clamp(64px,9vw,112px);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{
+    background:var(--paper);color:var(--ink);
+    font-family:'Archivo',system-ui,sans-serif;font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+    overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block;height:auto}
+  ::selection{background:var(--select);color:var(--ink)}
+  :focus-visible{outline:2px solid var(--green);outline-offset:3px}
+
+  .wrap{max-width:1180px;margin:0 auto;padding-inline:var(--gut)}
+
+  /* Typography */
+  h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;letter-spacing:-0.015em;line-height:1.08}
+  h1{font-size:clamp(34px,5.8vw,64px);line-height:1.05;letter-spacing:-0.02em}
+  h2{font-size:clamp(27px,3.8vw,42px)}
+  h3{font-size:20px;letter-spacing:-0.014em}
+  .label{
+    font-family:'Archivo',system-ui,sans-serif;
+    font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;
+    color:var(--green);display:flex;align-items:center;gap:10px;
+    line-height:1.65;margin:0;
+  }
+  .label::after{content:'';flex:1;height:1px;background:var(--line)}
+  .lead{font-size:clamp(16px,1.5vw,18px);color:var(--ink-60);max-width:52ch}
+
+  /* Buttons */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:15px 26px;font-size:14px;font-weight:600;line-height:1;
+    border:1.5px solid transparent;transition:background .18s,color .18s,border-color .18s;
+    white-space:nowrap;
+  }
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-primary{background:var(--green);color:#fff}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--green-dk)}
+  .btn-outline{border-color:var(--ink);color:var(--ink)}
+  .btn-outline:hover,.btn-outline:focus-visible{background:var(--ink);color:var(--paper)}
+  .btn-light{background:#fff;color:var(--green)}
+  .btn-light:hover,.btn-light:focus-visible{background:var(--green-tint)}
+  .btn-ghost-light{border-color:rgba(255,255,255,.55);color:#fff}
+  .btn-ghost-light:hover,.btn-ghost-light:focus-visible{background:rgba(255,255,255,.12);border-color:#fff}
+
+  /* Header */
+  .site-head{
+    position:sticky;top:0;z-index:50;background:var(--head-bg);
+    border-bottom:1px solid var(--line);
+  }
+  .head-in{max-width:1180px;margin:0 auto;padding-inline:var(--gut);
+    height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .logo{display:flex;align-items:center}
+  .logo img{height:38px;width:auto}
+  .head-right{display:flex;align-items:center;gap:clamp(12px,2vw,22px)}
+  .head-cta{padding:11px 18px;font-size:13px}
+
+  /* Language switch. Shows only the language you are NOT reading, named in
+     its own language, so the control says what it does. A globe marks it as
+     a language control without using a flag (flags mean countries). */
+  /* The padding is the tap target, the negative margin keeps the header the
+     height it was. 12.5px text gives a 21px-tall box, under the 24px floor
+     WCAG 2.2 sets for a target that is not inline in a sentence. */
+  .langsw{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;
+    padding:8px 6px;margin:-8px -6px;
+    font-size:12.5px;font-weight:600;color:var(--ink-60);transition:color .18s}
+  .langsw svg{width:15px;height:15px;flex:none}
+  .langsw:hover,.langsw:focus-visible{color:var(--green)}
+
+  /* Hero — the photo fills the whole block; everything sits on top of it.
+     Eyebrow and credit pinned to the top, headline and text anchored to
+     the bottom, so the picture keeps the upper two thirds to itself. */
+  .hero{
+    position:relative;isolation:isolate;color:#fff;display:flex;
+    min-height:86vh;min-height:86svh;
+  }
+  .hero-bg{
+    position:absolute;inset:0;z-index:-2;
+    width:100%;height:100%;object-fit:cover;object-position:center 54%;
+  }
+  .hero::after{
+    content:'';position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(to top,
+      rgba(18,26,20,.90) 0%, rgba(18,26,20,.70) 30%,
+      rgba(18,26,20,.42) 62%, rgba(18,26,20,.74) 100%);
+  }
+  .hero-inner{
+    width:100%;display:flex;flex-direction:column;justify-content:space-between;
+    padding-block:clamp(26px,3.4vw,40px) clamp(40px,5.5vw,72px);
+  }
+  .hero-top{display:flex;justify-content:space-between;align-items:baseline;gap:24px}
+  .hero-top .label{flex:1;color:rgba(255,255,255,.92)}
+  .hero-top .label::after{background:rgba(255,255,255,.38)}
+  .hero-credit{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:rgba(255,255,255,.86);white-space:nowrap}
+  .hero-bottom{display:grid;grid-template-columns:1.12fr .88fr;
+    gap:clamp(28px,5vw,72px);align-items:end;padding-top:clamp(56px,9vw,120px)}
+  .hero h1{color:#fff;font-size:clamp(38px,6.4vw,76px);line-height:1.0;letter-spacing:-0.025em}
+  .hero-side{border-top:1px solid rgba(255,255,255,.42);padding-top:22px}
+  .hero .lead{color:rgba(255,255,255,.9);max-width:42ch;margin:0}
+  .hero-actions{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+  .hero-meta{margin-top:18px;font-size:13px;color:rgba(255,255,255,.74)}
+  /* The number is a tel: link on phones, so it has to BE tappable, not just
+     look it: 13px text alone gave a 14px-tall target, about 2mm on a phone.
+     Vertical padding on an inline box grows the hit area without touching the
+     line height, so the layout is unchanged; the inline margin gives back the
+     horizontal space the padding takes. */
+  .hero-meta a{color:#fff;text-decoration:underline;text-underline-offset:3px;
+    padding-block:7px;padding-inline:4px;margin-inline:-4px;
+    text-decoration-color:rgba(255,255,255,.45);transition:text-decoration-color .18s}
+  .hero-meta a:hover,.hero-meta a:focus-visible{text-decoration-color:#fff}
+  /* Photo captions sit inside the image, over a scrim so they stay
+     legible whatever the photo behind them is doing. */
+  .app-fig,.plate-fig{position:relative;overflow:hidden}
+  .app-fig img{width:100%;aspect-ratio:3/4;object-fit:cover}
+  .app-fig figcaption,.plate-fig figcaption{
+    position:absolute;left:0;right:0;bottom:0;
+    display:flex;justify-content:space-between;gap:14px;
+    padding:40px 16px 14px;
+    font-size:12px;color:#fff;
+    background:linear-gradient(to top,rgba(0,0,0,.62),rgba(0,0,0,.26) 45%,transparent);
+  }
+
+  /* Services */
+  .services{padding-block:var(--sec);border-top:1px solid var(--line);background:var(--paper-2)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
+    margin-top:40px;border:1px solid var(--line)}
+  .svc{background:var(--paper-2);padding:32px 28px 34px;display:flex;flex-direction:column;gap:14px}
+  .svc-ico{width:34px;height:34px;color:var(--green)}
+  .svc p{font-size:15px;color:var(--ink-60)}
+
+  /* Wide plate — the one landscape photo, held to the grid so it stays
+     sharp (the source is 1206px wide) and keeps the page's alignment. */
+  .plate{padding-block:clamp(40px,5vw,64px) 0}
+  .plate-fig{margin:0}
+  .plate-fig img{width:100%;aspect-ratio:16/7;object-fit:cover;object-position:center 58%}
+
+  /* Approach + photo */
+  .approach{padding-block:var(--sec)}
+  .app-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:center}
+  .app-body h2{margin-top:20px}
+  .app-body p{margin-top:20px;color:var(--ink-60);max-width:54ch}
+  .app-list{margin-top:26px;display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+  .app-list div{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline;font-size:15px}
+  .app-list b{font-weight:600;color:var(--green);font-variant-numeric:tabular-nums;min-width:24px}
+
+  /* Quote panel */
+  .quote{background:var(--green);color:#fff}
+  .quote-in{max-width:1180px;margin:0 auto;padding-inline:var(--gut);
+    padding-block:var(--sec);display:grid;grid-template-columns:1fr .9fr;gap:clamp(32px,5vw,72px);align-items:start}
+  .quote .label{color:rgba(255,255,255,.85)}
+  .quote .label::after{background:rgba(255,255,255,.3)}
+  .quote h2{margin-top:20px}
+  .quote p{margin-top:18px;color:rgba(255,255,255,.88);max-width:44ch}
+  .quote-actions{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
+  .quote-note{margin-top:22px;font-size:13px;color:rgba(255,255,255,.75)}
+  .checklist{border-top:1px solid rgba(255,255,255,.28);margin-top:8px}
+  .checklist div{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.28);
+    display:flex;gap:14px;align-items:baseline}
+  .checklist b{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:17px;
+    color:rgba(255,255,255,.7);min-width:26px}
+  .checklist span{font-size:15px;color:#fff}
+
+  /* Footer */
+  .site-foot{padding-block:48px 56px;border-top:1px solid var(--line)}
+  .foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+  .foot-grid h3{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;
+    font-family:'Archivo',system-ui,sans-serif;line-height:1.65;
+    font-weight:600;color:var(--ink-60);margin-bottom:12px}
+  .foot-grid p,.foot-grid a{font-size:15px;line-height:1.9;display:block}
+  .foot-grid a:hover{color:var(--green)}
+  .foot-bar{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    font-size:12px;color:var(--ink-60)}
+
+  /* Reveal */
+  .js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .js .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+
+  /* Responsive */
+  @media (max-width:900px){
+    .hero-bottom,.app-grid,.quote-in{grid-template-columns:1fr}
+    .hero{min-height:80vh;min-height:80svh}
+    .hero-bottom{gap:24px;padding-top:clamp(40px,14vw,90px)}
+    .hero-credit{display:none}
+    .app-fig{order:-1}
+    .app-fig img{aspect-ratio:4/3}
+    .plate-fig img{aspect-ratio:3/2}
+    .svc-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:560px){
+    .logo img{height:30px}
+    .head-cta span{display:none}
+    .head-right{gap:12px}
+    .head-cta{padding:11px 13px}
+    .foot-grid{grid-template-columns:1fr}
+    .plate-fig img{aspect-ratio:4/3}
+    .hero-actions .btn,.quote-actions .btn{width:100%}
+    .hero-actions,.quote-actions{flex-direction:column;align-items:stretch}
+  }
