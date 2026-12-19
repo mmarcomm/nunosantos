@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 936" width="1500" height="936">
+<rect width="1500" height="936" fill="#fbfbf8"/>
+<text x="60" y="60" font-family="Playfair Display, Georgia, serif" font-size="29" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Quatro campos vazios</text>
+<text x="60" y="88" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Os dados estruturados dos quatro sites que os têm — e o que falta no nosso</text>
+<line x1="60" y1="112" x2="1440" y2="112" stroke="#dee1da"/>
+<text x="60" y="142" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">QUEM DECLARA O QUÊ · 11 DOS 15 NÃO TÊM DADOS DE NEGÓCIO NENHUNS</text>
+<text x="330" y="182" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#b4532a" text-anchor="middle" letter-spacing="0">nunosantos.info</text>
+<text x="442" y="182" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="middle" letter-spacing="0">Garden Builders</text>
+<text x="554" y="182" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="middle" letter-spacing="0">Highlands</text>
+<text x="666" y="182" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="middle" letter-spacing="0">Rolling Stone</text>
+<text x="798" y="182" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="0">o que falta ao nosso</text>
+<rect x="60" y="194" width="1380" height="25" fill="#f4f5f1"/>
+<text x="74" y="213" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Nome do negócio</text>
+<circle cx="330" cy="209" r="5.5" fill="#b4532a"/>
+<circle cx="442" cy="209" r="5.5" fill="#447752"/>
+<circle cx="554" cy="209" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="666" cy="209" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="74" y="242" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Telefone</text>
+<circle cx="330" cy="238" r="5.5" fill="#b4532a"/>
+<circle cx="442" cy="238" r="5.5" fill="#447752"/>
+<circle cx="554" cy="238" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="666" cy="238" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<rect x="60" y="252" width="1380" height="25" fill="#f4f5f1"/>
+<text x="74" y="271" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">E-mail</text>
+<circle cx="330" cy="267" r="5.5" fill="#b4532a"/>
+<circle cx="442" cy="267" r="5.5" fill="#447752"/>
+<circle cx="554" cy="267" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="666" cy="267" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="74" y="300" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Morada</text>
+<circle cx="330" cy="296" r="5.5" fill="#b4532a"/>
+<circle cx="442" cy="296" r="5.5" fill="#447752"/>
+<circle cx="554" cy="296" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="666" cy="296" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<rect x="60" y="310" width="1380" height="25" fill="#f4f5f1"/>
+<text x="74" y="329" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Área servida</text>
+<circle cx="330" cy="325" r="5.5" fill="#b4532a"/>
+<circle cx="442" cy="325" r="5.5" fill="#447752"/>
+<circle cx="554" cy="325" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="666" cy="325" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="74" y="358" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Fotografia</text>
+<circle cx="330" cy="354" r="5.5" fill="#b4532a"/>
+<circle cx="442" cy="354" r="5.5" fill="#447752"/>
+<circle cx="554" cy="354" r="5.5" fill="#447752"/>
+<circle cx="666" cy="354" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<rect x="60" y="368" width="1380" height="25" fill="#f4f5f1"/>
+<text x="74" y="387" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Endereço do site</text>
+<circle cx="330" cy="383" r="5.5" fill="#b4532a"/>
+<circle cx="442" cy="383" r="5.5" fill="#447752"/>
+<circle cx="554" cy="383" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="666" cy="383" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="74" y="416" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">Coordenadas</text>
+<circle cx="330" cy="412" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="442" cy="412" r="5.5" fill="#447752"/>
+<circle cx="554" cy="412" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="666" cy="412" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="798" y="416" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">← o mapa</text>
+<rect x="60" y="426" width="1380" height="25" fill="#f4f5f1"/>
+<text x="74" y="445" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">Horário</text>
+<circle cx="330" cy="441" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="442" cy="441" r="5.5" fill="#447752"/>
+<circle cx="554" cy="441" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="666" cy="441" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="798" y="445" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">← o horário</text>
+<text x="74" y="474" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">Redes sociais</text>
+<circle cx="330" cy="470" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="442" cy="470" r="5.5" fill="#447752"/>
+<circle cx="554" cy="470" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="666" cy="470" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="798" y="474" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">← Facebook, Instagram</text>
+<rect x="60" y="484" width="1380" height="25" fill="#f4f5f1"/>
+<text x="74" y="503" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">Data de fundação</text>
+<circle cx="330" cy="499" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="442" cy="499" r="5.5" fill="#447752"/>
+<circle cx="554" cy="499" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="666" cy="499" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="798" y="503" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">← os anos de casa</text>
+<text x="74" y="532" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">Avaliações</text>
+<circle cx="330" cy="528" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="442" cy="528" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="554" cy="528" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="666" cy="528" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="798" y="532" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">← as estrelas do Google</text>
+<rect x="60" y="550" width="1380" height="46" rx="5" fill="#fbeee8" stroke="#b4532a" stroke-width="2"/>
+<text x="84" y="579" font-family="Archivo, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">Os quatro campos que faltam são as quatro coisas que ando a pedir ao Marco: o horário, os anos de casa, as redes e as avaliações.</text>
+<line x1="60" y1="624" x2="1440" y2="624" stroke="#dee1da"/>
+<text x="60" y="652" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">O RESTO DO QUE UM MOTOR DE BUSCA ENCONTROU HOJE</text>
+<rect x="60" y="668" width="440" height="208" rx="5" fill="#ffffff" stroke="#b4532a" stroke-width="2"/>
+<text x="80" y="698" font-family="Playfair Display, Georgia, serif" font-size="17" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">Três sites em baixo</text>
+<text x="80" y="716" font-family="Archivo, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.3">MEDIDO TRÊS VEZES CADA</text>
+<circle cx="86" cy="736" r="3" fill="#b4532a"/>
+<text x="98" y="740" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Neoturf e Landlab: erro de base de dados</text>
+<circle cx="86" cy="759" r="3" fill="#b4532a"/>
+<text x="98" y="763" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">E devolvem HTTP 200: o motor é informado de</text>
+<text x="98" y="778" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">que a página está bem, e indexa 147 bytes de</text>
+<text x="98" y="793" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">erro</text>
+<circle cx="86" cy="812" r="3" fill="#b4532a"/>
+<text x="98" y="816" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Land and Houses: HTTP 500, ao menos honesto</text>
+<rect x="530" y="668" width="440" height="208" rx="5" fill="#ffffff" stroke="#447752" stroke-width="2"/>
+<text x="550" y="698" font-family="Playfair Display, Georgia, serif" font-size="17" font-weight="600" fill="#447752" text-anchor="start" letter-spacing="0">Hreflang: 3 em 15</text>
+<text x="550" y="716" font-family="Archivo, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.3">E OS TRÊS SÃO DO ALGARVE</text>
+<circle cx="556" cy="736" r="3" fill="#447752"/>
+<text x="568" y="740" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Jardim Vista, Tavira Services, Gardener &amp; Co</text>
+<circle cx="556" cy="759" r="3" fill="#447752"/>
+<text x="568" y="763" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">São os que servem proprietários estrangeiros</text>
+<circle cx="556" cy="782" r="3" fill="#447752"/>
+<text x="568" y="786" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Nós temos zero em produção</text>
+<circle cx="556" cy="805" r="3" fill="#447752"/>
+<text x="568" y="809" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Temos três por página, à espera no PR #3</text>
+<rect x="1000" y="668" width="440" height="208" rx="5" fill="#ffffff" stroke="#5f6562" stroke-width="1"/>
+<text x="1020" y="698" font-family="Playfair Display, Georgia, serif" font-size="17" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="0">Zaask, Tavira</text>
+<text x="1020" y="716" font-family="Archivo, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.3">NOVE EMPRESAS, E NENHUMA É NOSSA</text>
+<circle cx="1026" cy="736" r="3" fill="#5f6562"/>
+<text x="1038" y="740" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">MyHomie · Stantchevibérica · Diana C</text>
+<circle cx="1026" cy="759" r="3" fill="#5f6562"/>
+<text x="1038" y="763" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Paraíso · Swift · Time is Money · Helder da</text>
+<text x="1038" y="778" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Silva</text>
+<circle cx="1026" cy="797" r="3" fill="#5f6562"/>
+<text x="1038" y="801" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">QGARDEN · Starclean</text>
+<circle cx="1026" cy="820" r="3" fill="#5f6562"/>
+<text x="1038" y="824" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Uma semana depois de o referir, continuamos</text>
+<text x="1038" y="839" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">fora</text>
+</svg>
