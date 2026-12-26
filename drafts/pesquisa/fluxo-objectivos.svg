@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1130" width="1500" height="1130">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M 0 0 L 10 5 L 0 10 z" fill="#447752"/>
+</marker></defs>
+<rect width="1500" height="1130" fill="#fbfbf8"/>
+<text x="60" y="62" font-family="Playfair Display, Georgia, serif" font-size="30" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">nunosantos.info</text>
+<text x="60" y="90" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Objetivos do site e caminhos principais</text>
+<text x="1440" y="62" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="end" letter-spacing="1.8">UM OBJETIVO</text>
+<text x="1440" y="90" font-family="Archivo, system-ui, sans-serif" font-size="17" font-weight="600" fill="#447752" text-anchor="end" letter-spacing="0">Um pedido de orçamento</text>
+<line x1="60" y1="118" x2="1440" y2="118" stroke="#dee1da" stroke-width="1"/>
+<text x="60" y="152" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">POR ONDE CHEGAM</text>
+<rect x="60" y="168" width="330" height="82" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<text x="78" y="196" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Pesquisa no Google</text>
+<text x="78" y="218" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">jardineiro + localidade.</text>
+<text x="78" y="235" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Quem procura já decidiu.</text>
+<line x1="225.0" y1="250" x2="225.0" y2="288" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="410" y="168" width="330" height="82" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<text x="428" y="196" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Redes sociais</text>
+<text x="428" y="218" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">post fixado, guias sazonais.</text>
+<text x="428" y="235" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Ainda não decidiu.</text>
+<line x1="575.0" y1="250" x2="575.0" y2="288" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="760" y="168" width="330" height="82" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<text x="778" y="196" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Boca a boca</text>
+<text x="778" y="218" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">vizinho, agente imobiliário,</text>
+<text x="778" y="235" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">gestor de propriedade.</text>
+<line x1="925.0" y1="250" x2="925.0" y2="288" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="1110" y="168" width="330" height="82" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<text x="1128" y="196" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Link partilhado</text>
+<text x="1128" y="218" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">alguém manda o link</text>
+<text x="1128" y="235" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">por WhatsApp. Vê o cartão.</text>
+<line x1="1275.0" y1="250" x2="1275.0" y2="288" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="60" y="290" width="1380" height="74" rx="5" fill="#eef3ee" stroke="#447752" stroke-width="1"/>
+<text x="84" y="320" font-family="Archivo, system-ui, sans-serif" font-size="17" font-weight="600" fill="#335b3e" text-anchor="start" letter-spacing="0">A página</text>
+<text x="84" y="344" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Uma só página, em duas línguas. Sem menu, sem subpáginas: tudo o que decide está no mesmo scroll.</text>
+<rect x="1120" y="306" width="140" height="42" rx="5" fill="#ffffff" stroke="#447752" stroke-width="1"/>
+<text x="1190" y="332" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="600" fill="#335b3e" text-anchor="middle" letter-spacing="0">EN  /  PT</text>
+<text x="1285" y="326" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">o seletor troca</text>
+<text x="1285" y="342" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">entre as duas</text>
+<line x1="750" y1="364" x2="750" y2="400" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="60" y="394" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">O QUE A PÁGINA TEM DE RESPONDER, POR ESTA ORDEM</text>
+<rect x="60" y="414" width="1380" height="92" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<circle cx="104" cy="448" r="17" fill="#447752"/>
+<text x="104" y="454" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">1</text>
+<text x="136" y="446" font-family="Playfair Display, Georgia, serif" font-size="18" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Trabalham onde eu tenho a casa?</text>
+<text x="136" y="470" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Se a resposta for não, quanto mais cedo souber melhor — para ele e para o Nuno.</text>
+<line x1="900" y1="430" x2="900" y2="490" stroke="#dee1da"/>
+<text x="926" y="444" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">O QUE A PÁGINA DÁ</text>
+<text x="926" y="466" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Título + as cinco localidades</text>
+<line x1="750" y1="506" x2="750" y2="520" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="60" y="520" width="1380" height="92" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<circle cx="104" cy="554" r="17" fill="#447752"/>
+<text x="104" y="560" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">2</text>
+<text x="136" y="552" font-family="Playfair Display, Georgia, serif" font-size="18" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Fazem aquilo de que preciso?</text>
+<text x="136" y="576" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Manutenção regular, plantação, limpeza. Três, não treze.</text>
+<line x1="900" y1="536" x2="900" y2="596" stroke="#dee1da"/>
+<text x="926" y="550" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">O QUE A PÁGINA DÁ</text>
+<text x="926" y="572" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Os três serviços, com uma linha cada</text>
+<line x1="750" y1="612" x2="750" y2="626" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="60" y="626" width="1380" height="104" rx="5" fill="#ffffff" stroke="#b4532a" stroke-width="2"/>
+<circle cx="104" cy="660" r="17" fill="#b4532a"/>
+<text x="104" y="666" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">3</text>
+<text x="136" y="658" font-family="Playfair Display, Georgia, serif" font-size="18" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Posso confiar nesta pessoa?</text>
+<text x="136" y="682" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Vai entregar a chave da casa a um desconhecido e estar a 2000 km. É a pergunta mais pesada</text>
+<text x="136" y="699" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">das quatro.</text>
+<line x1="900" y1="642" x2="900" y2="714" stroke="#dee1da"/>
+<text x="926" y="656" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">O QUE A PÁGINA DÁ HOJE</text>
+<text x="926" y="678" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">Nada. Zero anos de casa, zero clientes, zero</text>
+<text x="926" y="696" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">fotografias dele a trabalhar.</text>
+<text x="926" y="718" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">É o único dos quatro que falta. Precisa de factos do Nuno.</text>
+<line x1="750" y1="730" x2="750" y2="744" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="60" y="744" width="1380" height="92" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<circle cx="104" cy="778" r="17" fill="#447752"/>
+<text x="104" y="784" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">4</text>
+<text x="136" y="776" font-family="Playfair Display, Georgia, serif" font-size="18" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Como peço, sem complicação?</text>
+<text x="136" y="800" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Está fora do país. Não quer preencher formulários nem pagar chamada internacional.</text>
+<line x1="900" y1="760" x2="900" y2="820" stroke="#dee1da"/>
+<text x="926" y="774" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">O QUE A PÁGINA DÁ</text>
+<text x="926" y="796" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">WhatsApp com mensagem já escrita, telefone,</text>
+<text x="926" y="814" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">email</text>
+<line x1="750" y1="836" x2="750" y2="850" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="60" y="868" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">COMO SAI O CONTACTO</text>
+<rect x="60" y="884" width="330" height="84" rx="5" fill="#447752" stroke="#447752" stroke-width="1"/>
+<text x="78" y="914" font-family="Archivo, system-ui, sans-serif" font-size="17" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="0">WhatsApp</text>
+<text x="78" y="936" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#ffffff" text-anchor="start" letter-spacing="0">Mensagem já preenchida,</text>
+<text x="78" y="953" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#ffffff" text-anchor="start" letter-spacing="0">na língua da página.</text>
+<text x="300" y="914" font-family="Archivo, system-ui, sans-serif" font-size="10" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="1.5">PRINCIPAL</text>
+<rect x="410" y="884" width="330" height="84" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<text x="428" y="914" font-family="Archivo, system-ui, sans-serif" font-size="17" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Telefone</text>
+<text x="428" y="936" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Para quem prefere ligar.</text>
+<text x="428" y="953" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Link tel: direto.</text>
+<rect x="760" y="884" width="330" height="84" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<text x="778" y="914" font-family="Archivo, system-ui, sans-serif" font-size="17" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Email</text>
+<text x="778" y="936" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Para quem escreve longo</text>
+<text x="778" y="953" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">ou anexa fotografias.</text>
+<rect x="1120" y="884" width="320" height="84" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1138" y="912" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="0">Fora do site</text>
+<text x="1138" y="934" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Visita ao jardim  →  orçamento</text>
+<text x="1138" y="951" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">→  trabalho regular</text>
+<line x1="1050" y1="926" x2="1112" y2="926" stroke="#5f6562" stroke-width="1.2" marker-end="url(#a)" stroke-dasharray="3 3"/>
+<line x1="60" y1="992" x2="1440" y2="992" stroke="#dee1da"/>
+<text x="60" y="1018" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">COMO ESTÁ FEITO, EM RESUMO</text>
+<text x="60" y="1046" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Uma página por língua</text>
+<text x="60" y="1066" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">index.html e pt/index.html, a partilhar uma folha de estilos,</text>
+<text x="60" y="1082" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">para as duas não poderem divergir.</text>
+<text x="410" y="1046" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Sem servidor e sem build</text>
+<text x="410" y="1066" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">HTML estático no GitHub Pages. Não há base de dados,</text>
+<text x="410" y="1082" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">não há nada para atualizar nem para ser invadido.</text>
+<text x="760" y="1046" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Imagens cortadas por ecrã</text>
+<text x="760" y="1066" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">cada tamanho de ecrã recebe o ficheiro certo,</text>
+<text x="760" y="1082" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">em vez de um grande encolhido.</text>
+<text x="1110" y="1046" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Nada de terceiros</text>
+<text x="1110" y="1066" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">tipos de letra servidos pelo próprio site, sem Google,</text>
+<text x="1110" y="1082" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">sem rastreio, sem cookies. Zero pedidos para fora.</text>
+</svg>
