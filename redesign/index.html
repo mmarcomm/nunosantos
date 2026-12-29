@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuno Santos Landscaping</title>
+<meta name="claude:search" content="A website for a garden-care business in the eastern Algarve, Portugal, serving owners who are not there all year. It opens with a pruned carob tree, then runs a month-by-month almanac of the garden year in two columns: what the garden does on its own, and what the gardener does about it. Below are three services, how the work starts, and a WhatsApp contact. Editorial layout, deep green and off-white, a didone display face against condensed labels.">
+<meta name="description" content="Garden care from Vila Real de Santo António to Faro. Pruning, planting, clearing and regular upkeep for gardens in the eastern Algarve — including the ones whose owners are not here all year.">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://nunosantos.info/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nuno Santos Landscaping">
+<meta property="og:description" content="Garden care from Vila Real de Santo António to Faro, for gardens whose owners are not here all year.">
+<meta property="og:url" content="https://nunosantos.info/">
+<meta property="og:image" content="https://nunosantos.info/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nuno Santos Landscaping — garden care in the eastern Algarve">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=Playfair+Display:ital,wght@0,400..600;1,400&display=swap">
+
+<style>
+/* ------------------------------------------------------------------
+   Layout idea: a field ledger. A narrow left rail of condensed labels
+   runs down the page; the content sits in one asymmetric column.
+   ------------------------------------------------------------------ */
+:root{
+  color-scheme: light;
+  --paper:      #f7f7f3;
+  --paper-2:    #eceee7;
+  --ink:        #1b1e1c;
+  --muted:      #5d635c;
+  --green:      #447752;   /* the logo green: the only accent */
+  --green-deep: #2f5339;
+  --line:       #d7dbd2;
+
+  --display: "Playfair Display", "Iowan Old Style", Georgia, serif;
+  --body: "Archivo", "Helvetica Neue", Arial, sans-serif;
+
+  --gut: clamp(20px, 5vw, 64px);
+  --rail: 132px;
+  --sec: clamp(68px, 9vw, 132px);
+  --measure: 62ch;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --paper: #141714; --paper-2: #1b1f1b; --ink: #e8ebe4;
+    --muted: #9aa298; --green: #86b492; --green-deep: #a9cdb3;
+    --line: #2d332d;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --paper: #141714; --paper-2: #1b1f1b; --ink: #e8ebe4;
+  --muted: #9aa298; --green: #86b492; --green-deep: #a9cdb3;
+  --line: #2d332d;
+}
+
+*,*::before,*::after{ box-sizing: border-box; }
+html{ -webkit-text-size-adjust: 100%; }
+body{
+  margin:0; background: var(--paper); color: var(--ink);
+  font-family: var(--body); font-size: 17px; line-height: 1.62;
+  font-synthesis-weight: none;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg{ max-width: 100%; }
+img{ display:block; height:auto; }
+a{ color: inherit; }
+:focus-visible{ outline: 2.5px solid var(--green); outline-offset: 3px; border-radius: 2px; }
+
+h1,h2,h3{ margin:0; text-wrap: balance; font-weight: 500; }
+p{ margin:0; }
+
+.wrap{ max-width: 1280px; margin-inline:auto; padding-inline: var(--gut); }
+
+/* the rail -------------------------------------------------------- */
+.rail{ display:grid; grid-template-columns: 1fr; gap: 14px 40px; }
+@media (min-width: 940px){
+  .rail{ grid-template-columns: var(--rail) minmax(0,1fr); gap: 0 48px; }
+}
+.tag{
+  font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase;
+  font-weight: 600; font-stretch: 86%; color: var(--muted); margin:0;
+  font-variant-numeric: tabular-nums;
+}
+.tag--green{ color: var(--green-deep); }
+
+/* header ---------------------------------------------------------- */
+.skip{
+  position:absolute; width:1px; height:1px; overflow:hidden;
+  clip-path: inset(50%); white-space:nowrap;
+  background: var(--green); color:#fff; padding:12px 18px; z-index:50;
+}
+.skip:focus{ position:fixed; left:0; top:0; width:auto; height:auto; clip-path:none;
+  border-radius:0 0 4px 0; }
+
+.head{
+  position: sticky; top:0; z-index: 30;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.head-in{
+  display:flex; align-items:center; gap: 16px;
+  min-height: 66px; padding-block: 10px;
+}
+.mark{ display:flex; align-items:center; gap:10px; text-decoration:none; margin-right:auto; }
+.mark svg{ display:block; }
+.mark .icon{ width:28px; height:28px; flex:none; }
+.mark .word{ width: 166px; height: auto; }
+.mark .cls-1{ fill: var(--green); }
+.mark .cls-2{ fill: var(--ink); }
+@media (max-width: 460px){ .mark .word{ width: 132px; } }
+
+.lang{
+  font-size: 12.5px; font-weight: 600; font-stretch: 86%; letter-spacing:.06em;
+  text-transform: uppercase; color: var(--muted); text-decoration:none;
+  padding: 10px 8px; min-height: 44px; display:inline-flex; align-items:center;
+}
+.lang:hover{ color: var(--ink); }
+@media (max-width: 600px){
+  .head-in{ gap: 10px; }
+  .head-in .btn--sm{ padding: 9px 11px; }
+  .head-in .btn--sm .btn-label{
+    position:absolute; width:1px; height:1px; overflow:hidden; clip-path: inset(50%);
+  }
+  .lang{ padding-inline: 4px; }
+}
+@media (max-width: 380px){ .mark .word{ width: 112px; } .lang{ font-size: 11.5px; } }
+
+/* buttons --------------------------------------------------------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:9px;
+  min-height: 48px; padding: 12px 20px; border-radius: 2px;
+  font-family: var(--body); font-size: 15px; font-weight: 600; font-stretch: 92%;
+  letter-spacing: .005em; text-decoration:none; border: 1.5px solid transparent;
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease;
+}
+.btn svg{ width:18px; height:18px; flex:none; }
+.btn--solid{ background: var(--green); color: #fff; }
+.btn--solid:hover{ background: var(--green-deep); }
+:root[data-theme="dark"] .btn--solid,
+:root:not([data-theme="light"]) .btn--solid{ color: #10140f; }
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]) .btn--solid{ color:#fff; } }
+.btn--line{ border-color: var(--line); color: var(--ink); }
+.btn--line:hover{ border-color: var(--ink); }
+.btn--sm{ min-height: 42px; padding: 9px 15px; font-size: 14px; }
+.btn--onimage{ background: #fff; color: #1b1e1c; }
+.btn--onimage:hover{ background: #e9ece6; }
+.btn--ghostimage{ border-color: rgba(255,255,255,.55); color:#fff; }
+.btn--ghostimage:hover{ border-color:#fff; background: rgba(255,255,255,.1); }
+
+/* hero ------------------------------------------------------------ */
+.hero{ position: relative; isolation: isolate; }
+.hero picture, .hero img{ position:absolute; inset:0; width:100%; height:100%; }
+.hero img{ object-fit: cover; object-position: 50% 42%; }
+.hero::after{
+  content:""; position:absolute; inset:0; z-index:1;
+  background:
+    linear-gradient(183deg, rgba(12,18,13,.58) 0%, rgba(12,18,13,.34) 26%, rgba(12,18,13,.80) 78%, rgba(12,18,13,.88) 100%);
+}
+.hero-in{
+  position: relative; z-index:2; color:#fff;
+  display:flex; flex-direction:column; justify-content: space-between;
+  gap: 48px; min-height: 620px; padding-block: 24px clamp(34px, 5vw, 60px);
+}
+@media (min-width: 940px){ .hero-in{ min-height: 680px; } }
+.hero .tag{ color: rgba(255,255,255,.9); text-shadow: 0 1px 12px rgba(10,16,11,.6); }
+.hero h1{
+  font-family: var(--display); font-weight: 500;
+  font-size: clamp(37px, 6vw, 74px); line-height: 1.04; letter-spacing: -.018em;
+  max-width: 13ch; margin-bottom: 22px;
+  text-shadow: 0 1px 26px rgba(10,16,11,.42);
+}
+.hero h1 em{ font-style: italic; color: #d8e6d9; }
+.hero-grid{ display:grid; gap: 26px 48px; }
+@media (min-width: 940px){
+  .hero-grid{ grid-template-columns: minmax(0,1fr) minmax(320px,.86fr); gap: 26px 72px; align-items: end; }
+  .hero h1{ margin-bottom: 0; }
+}
+.hero-lead{ font-size: clamp(16px,1.5vw,18px); line-height: 1.6; color: #fff; max-width: 44ch;
+  text-shadow: 0 1px 18px rgba(10,16,11,.5); }
+.hero-acts{ display:flex; flex-wrap:wrap; gap:10px; margin-top: 22px; }
+.hero-meta{ margin-top: 16px; font-size: 13.5px; color: rgba(255,255,255,.78); }
+.hero-meta a{ color:#fff; text-underline-offset: 3px; }
+.credit{ font-size: 11.5px; letter-spacing:.1em; text-transform:uppercase; font-stretch:86%;
+  color: rgba(255,255,255,.86); text-shadow: 0 1px 12px rgba(10,16,11,.6); }
+
+/* reveal: one orchestrated moment on load */
+.rise{ opacity:0; transform: translateY(14px); animation: rise .9s cubic-bezier(.22,.7,.3,1) forwards; }
+.rise:nth-child(1){ animation-delay:.05s } .rise:nth-child(2){ animation-delay:.16s }
+@keyframes rise{ to{ opacity:1; transform:none; } }
+@media (prefers-reduced-motion: reduce){
+  .rise{ opacity:1; transform:none; animation:none; }
+}
+
+/* territory strip -------------------------------------------------- */
+.strip{ border-bottom:1px solid var(--line); background: var(--paper-2); }
+.strip-in{ display:flex; flex-wrap:wrap; align-items:baseline; gap: 8px 26px; padding-block: 18px; }
+.strip ul{ display:flex; flex-wrap:wrap; gap: 6px 22px; list-style:none; margin:0; padding:0;
+  font-size: 14.5px; font-weight:600; font-stretch: 90%; }
+.strip .note{ font-size: 13.5px; color: var(--muted); }
+
+/* sections --------------------------------------------------------- */
+section{ padding-block: var(--sec); }
+.sec-h{
+  font-family: var(--display); font-weight: 500;
+  font-size: clamp(27px, 3.5vw, 44px); line-height: 1.1; letter-spacing: -.016em;
+  max-width: 20ch;
+}
+.sec-intro{ margin-top: 18px; max-width: var(--measure); color: var(--muted); font-size: 16.5px; }
+
+/* the garden year --------------------------------------------------- */
+#year{ border-top: 1px solid var(--line); }
+.season{ border-top: 1px solid var(--line); padding-block: 34px; }
+.season:first-of-type{ border-top: 2px solid var(--ink); }
+.season-grid{ display:grid; gap: 22px 48px; }
+@media (min-width: 760px){ .season-grid{ grid-template-columns: 1fr 1fr; } }
+.season h3{
+  font-family: var(--display); font-size: clamp(22px,2.4vw,30px);
+  letter-spacing:-.012em; line-height:1.12;
+}
+.months{ display:flex; flex-wrap:wrap; gap:5px; margin-top: 12px; list-style:none; padding:0; }
+.months li{
+  font-size: 11px; letter-spacing:.1em; font-weight:600; font-stretch: 80%;
+  text-transform: uppercase; color: var(--muted);
+  border:1px solid var(--line); border-radius: 2px; padding: 4px 7px;
+  font-variant-numeric: tabular-nums;
+}
+.months li.now{
+  background: var(--green); border-color: var(--green); color:#fff;
+}
+:root[data-theme="dark"] .months li.now,
+:root:not([data-theme="light"]) .months li.now{ color:#10140f; }
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]) .months li.now{ color:#fff; } }
+.season.now h3{ color: var(--green-deep); }
+.now-flag{
+  display:none; font-size: 11px; letter-spacing:.12em; text-transform:uppercase;
+  font-weight:700; font-stretch:86%; color: var(--green-deep); margin-top: 10px;
+}
+.season.now .now-flag{ display:block; }
+.col-h{
+  font-size: 11.5px; letter-spacing:.14em; text-transform:uppercase; font-weight:700;
+  font-stretch:86%; color: var(--muted); margin-bottom: 9px;
+  padding-bottom: 7px; border-bottom: 1px solid var(--line);
+}
+.season p{ max-width: 48ch; }
+.season .mine .col-h{ color: var(--green-deep); border-color: var(--green); }
+
+/* services ---------------------------------------------------------- */
+#work{ background: var(--paper-2); border-block: 1px solid var(--line); }
+.svc{ display:grid; gap: 10px 40px; padding-block: 30px; border-top:1px solid var(--line); }
+.svc:first-of-type{ border-top: none; padding-top: 10px; }
+@media (min-width: 760px){ .svc{ grid-template-columns: 58px minmax(0,20ch) minmax(0,1fr); align-items: start; } }
+.svc-n{
+  font-family: var(--display); font-size: 30px; line-height:1; color: var(--green);
+  font-variant-numeric: tabular-nums;
+}
+.svc h3{ font-family: var(--display); font-size: 23px; letter-spacing:-.01em; line-height:1.15; }
+.svc p{ color: var(--muted); max-width: 52ch; }
+
+/* pull quote -------------------------------------------------------- */
+.quote-wrap{ position:relative; isolation:isolate; }
+.quote-wrap > img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 56%; }
+.quote-wrap::after{ content:""; position:absolute; inset:0; z-index:1;
+  background: linear-gradient(96deg, rgba(11,17,12,.84) 0%, rgba(11,17,12,.66) 46%, rgba(11,17,12,.30) 100%); }
+.quote-in{ position:relative; z-index:2; color:#fff; padding-block: clamp(72px,10vw,132px); }
+blockquote{
+  margin:0; font-family: var(--display); font-weight:400; text-shadow: 0 1px 22px rgba(8,13,9,.5);
+  font-size: clamp(23px, 3.3vw, 41px); line-height: 1.22; letter-spacing:-.014em;
+  max-width: 19ch;
+}
+.quote-in .tag{ color: rgba(255,255,255,.8); margin-bottom: 18px; }
+.quote-note{ margin-top: 22px; max-width: 42ch; color: rgba(255,255,255,.86); font-size:15.5px; }
+
+/* steps -------------------------------------------------------------- */
+.steps{ display:grid; gap: 30px; counter-reset: s; }
+@media (min-width: 820px){ .steps{ grid-template-columns: repeat(3,1fr); gap: 44px; } }
+.step{ border-top: 2px solid var(--green); padding-top: 16px; }
+.step h3{ font-size: 17px; font-weight:700; font-stretch:92%; margin-bottom: 7px; }
+.step p{ color: var(--muted); font-size: 15.5px; }
+
+/* facts ---------------------------------------------------------------- */
+.facts{ display:grid; gap: 1px; background: var(--line); border:1px solid var(--line); margin-top: 40px; }
+@media (min-width: 720px){ .facts{ grid-template-columns: repeat(3,1fr); } }
+.fact{ background: var(--paper); padding: 22px 24px; }
+.fact strong{ display:block; font-size: 16px; font-weight:700; font-stretch:92%; margin-bottom: 4px; }
+.fact span{ font-size: 14.5px; color: var(--muted); }
+
+/* contact ---------------------------------------------------------------- */
+#contact{ background: var(--green); color:#fff; }
+:root[data-theme="dark"] #contact,
+:root:not([data-theme="light"]) #contact{ background: var(--green-deep); color:#10140f; }
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]) #contact{ background: var(--green); color:#fff; } }
+#contact .tag{ color: rgba(255,255,255,.8); }
+#contact .sec-h{ color: inherit; }
+.contact-grid{ display:grid; gap: 32px 56px; }
+@media (min-width: 880px){ .contact-grid{ grid-template-columns: minmax(0,1fr) minmax(290px,.8fr); align-items:end; } }
+.contact-lead{ margin-top: 16px; max-width: 44ch; color: rgba(255,255,255,.92); }
+.contact-acts{ display:flex; flex-direction:column; gap:10px; align-items:flex-start; }
+.contact-acts .btn{ width:100%; }
+.lines{ margin-top: 20px; font-size: 15px; line-height: 2; }
+.lines a{ color:#fff; text-underline-offset: 3px; }
+:root[data-theme="dark"] #contact .tag,
+:root[data-theme="dark"] .contact-lead,
+:root[data-theme="dark"] .lines a{ color: #10140f; }
+:root[data-theme="dark"] .contact-lead{ opacity:.82; }
+
+/* footer ------------------------------------------------------------------ */
+.foot{ border-top: 1px solid var(--line); padding-block: 44px 56px; font-size: 14px; color: var(--muted); }
+.foot-grid{ display:grid; gap: 26px 48px; }
+@media (min-width: 760px){ .foot-grid{ grid-template-columns: 220px minmax(0,1fr) auto; } }
+.foot a{ color: var(--muted); text-underline-offset: 3px;
+  display:inline-block; min-height:24px; line-height:24px; }
+.foot a:hover{ color: var(--ink); }
+.foot .word{ width: 180px; }
+.foot .cls-1{ fill: var(--green); } .foot .cls-2{ fill: var(--ink); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head">
+  <div class="wrap head-in">
+    <a class="mark" href="/" aria-label="Nuno Santos Landscaping — home">
+      <span class="icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 39.13 39.09"> <path class="cls-1" d="M28.41,11.53c6.21-1.98,9.09,2.68,9.65,4.14,1.33,3.52-.97,6.8-.97,6.8,1.53.92,2.26,2.24,2,3.58-.25,1.26-1.24,3.03-3.38,3.21-.98.08-1.99-.38-2.83-.66s-1.04-.15-1.22-.02c-.25.17-.45.35-.76.48-1.28.55-2.3-.19-3.51-.33-1.97-.22-4.35.58-6.35.68-1.54.08-1.91.1-2.95,0-1.7-.08-3.66-.67-5.42-.71-.24,0-.49,0-.72.03-.94.1-1.78.57-2.7.52-.32,0-.65-.04-1-.19-.3-.13-.46-.42-.75-.48-.81-.16-2.93.84-4.03.68-1.48-.2-2.71-1.22-3.25-2.76s-.11-3.04,1.36-4.02c-.95-1.18-1.85-3.99.18-6.78,1.21-1.66,2.93-1.69,4.32-1.77-.61-1.36-.69-2.39.01-3.61.77-1.34,2.48-2.35,4.8-1.52.36-2,1.38-3.18,3.18-3.26,2.05-.1,2.97,1.05,3.48,1.74,1.58-2.21,5.58-3.83,8.79-2,2.91,1.66,2.58,4.3,2.08,6.24Z"/> <path class="cls-2" d="M14.98,26.68c-.76-.28-2.66-3.77-3.07-4.37-.17-.24-.45-.39-.74-.41-.28-.02-.66-.03-.92.04.52,1.24,2.73,4.78,3.23,6.04,1.04,2.66,2.27,5.34,1.07,8-.15.34-2.08,1.99-1.96,2.13,2.42.53,11.69.76,14.1.16-.39-.45-1.37-1.45-2.46-1.53-1.08-.08-1.63-1.42-1.81-2.06-1.01-3.65,3.51-11.44,5.62-14.38h-1.8c-.31.04-.6.2-.8.44,0,0-3.31,4.8-4.16,6.01-.67.95-2.14,2.2-2.14,2.2-1.53.46-3.62-5.35-2.68-6.04-.25-.05-.67.03-.98.11-.26.07-.47.24-.58.48-.4.92.03,2.52.08,3.17Z"/> <polygon class="cls-2" points="34.56 6.22 33.4 6.22 33.4 1.15 5.72 1.15 5.72 6.22 4.56 6.22 4.56 0 34.56 0 34.56 6.22"/> <polygon class="cls-2" points="34.56 39.09 4.56 39.09 4.56 32.87 5.72 32.87 5.72 37.93 33.4 37.93 33.4 32.87 34.56 32.87 34.56 39.09"/> </svg></span>
+      <span class="word" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 213.88 39.55"> <g> <path class="cls-2" d="M58.61.27h2.1l9.21,13.43V.27h1.71v16.23h-1.75l-9.53-13.89v13.84h-1.73V.27Z"/> <path class="cls-2" d="M74.74,10.36V.27h1.75v10.02c0,3.36,1.36,4.9,4.56,4.9s4.46-1.51,4.46-4.85V.27h1.73v10.07c0,4.34-2.12,6.39-6.17,6.39-4.26,0-6.34-2.12-6.34-6.36Z"/> <path class="cls-2" d="M90.36.27h2.1l9.21,13.43V.27h1.71v16.23h-1.75l-9.53-13.89v13.84h-1.73V.27Z"/> <path class="cls-2" d="M105.82,8.33c0-5.02,3.1-8.33,7.87-8.33s7.75,3.34,7.75,8.38-3.1,8.33-7.87,8.33-7.75-3.34-7.75-8.38ZM119.61,8.46v-.19c0-4.12-2.29-6.7-5.95-6.7s-6.02,2.53-6.02,6.68v.19c0,4.12,2.27,6.73,5.95,6.73s6.02-2.56,6.02-6.7Z"/> <path class="cls-2" d="M127.9,11.36h1.85c.58,2.8,2.14,3.83,4.83,3.83,2.49,0,3.92-1.27,3.92-3.22s-2.07-2.49-4.51-2.95c-2.71-.51-5.46-1.41-5.46-4.39,0-2.61,2.17-4.63,5.39-4.63,3.41,0,5.58,1.58,6.19,5.31h-1.85c-.49-2.88-2.1-3.8-4.36-3.8s-3.66,1.24-3.66,3.05c0,1.95,2.22,2.51,4.63,2.95,2.71.49,5.36,1.39,5.36,4.39,0,2.78-2.05,4.8-5.63,4.8-3.95,0-6-1.75-6.7-5.34Z"/> <path class="cls-2" d="M147.3.24h2.1l5.92,16.21h-1.88l-1.85-5.24h-6.6l-1.9,5.24h-1.8L147.3.24ZM151.05,9.68l-2.75-7.6-2.78,7.6h5.53Z"/> <path class="cls-2" d="M157.24.27h2.1l9.21,13.43V.27h1.71v16.23h-1.75l-9.53-13.89v13.84h-1.73V.27Z"/> <path class="cls-2" d="M177.37,1.8h-5.41V.27h12.58v1.54h-5.43v14.65h-1.73V1.8Z"/> <path class="cls-2" d="M184.32,8.33c0-5.02,3.1-8.33,7.87-8.33s7.75,3.34,7.75,8.38-3.1,8.33-7.87,8.33-7.75-3.34-7.75-8.38ZM198.11,8.46v-.19c0-4.12-2.29-6.7-5.95-6.7s-6.02,2.53-6.02,6.68v.19c0,4.12,2.27,6.73,5.95,6.73s6.02-2.56,6.02-6.7Z"/> <path class="cls-2" d="M201.55,11.36h1.85c.58,2.8,2.14,3.83,4.83,3.83,2.49,0,3.92-1.27,3.92-3.22s-2.07-2.49-4.51-2.95c-2.71-.51-5.46-1.41-5.46-4.39,0-2.61,2.17-4.63,5.39-4.63,3.41,0,5.58,1.58,6.19,5.31h-1.85c-.49-2.88-2.1-3.8-4.36-3.8s-3.66,1.24-3.66,3.05c0,1.95,2.22,2.51,4.63,2.95,2.71.49,5.36,1.39,5.36,4.39,0,2.78-2.05,4.8-5.63,4.8-3.95,0-6-1.75-6.7-5.34Z"/> </g> <g> <path class="cls-2" d="M58.61,26.75h1.37v11.36h6.18v1.23h-7.55v-12.59Z"/> <path class="cls-2" d="M75.4,26.73h1.63l4.61,12.61h-1.46l-1.44-4.08h-5.14l-1.48,4.08h-1.4l4.68-12.61ZM78.32,34.07l-2.14-5.91-2.16,5.91h4.3Z"/> <path class="cls-2" d="M86.85,26.75h1.63l7.17,10.45v-10.45h1.33v12.63h-1.37l-7.41-10.81v10.77h-1.35v-12.59Z"/> <path class="cls-2" d="M103.19,26.75h4.08c4.27,0,6.43,2.07,6.43,6.33s-2.26,6.26-6.6,6.26h-3.91v-12.59ZM112.27,33.14v-.15c0-3.51-1.59-5.04-4.99-5.04h-2.71v10.2h2.56c3.43,0,5.14-1.59,5.14-5Z"/> <path class="cls-2" d="M118.68,35.38h1.44c.45,2.18,1.67,2.98,3.75,2.98,1.93,0,3.05-.99,3.05-2.5s-1.61-1.93-3.51-2.29c-2.1-.4-4.25-1.1-4.25-3.41,0-2.03,1.69-3.6,4.19-3.6,2.65,0,4.34,1.23,4.82,4.13h-1.44c-.38-2.24-1.63-2.96-3.39-2.96s-2.84.97-2.84,2.37c0,1.52,1.73,1.95,3.6,2.29,2.1.38,4.17,1.08,4.17,3.41,0,2.16-1.59,3.73-4.38,3.73-3.07,0-4.66-1.37-5.21-4.15Z"/> <path class="cls-2" d="M133.43,33.06c0-4.02,2.5-6.52,5.8-6.52,2.67,0,4.89,1.33,5.42,4.83l-1.44.02c-.44-2.84-2.07-3.62-3.98-3.62-2.52,0-4.38,1.93-4.38,5.21v.11c0,3.3,1.86,5.21,4.36,5.21,1.9,0,3.62-.81,4.02-3.7l1.44.02c-.49,3.54-2.79,4.91-5.5,4.91-3.26,0-5.74-2.52-5.74-6.48Z"/> <path class="cls-2" d="M153.48,26.73h1.63l4.61,12.61h-1.46l-1.44-4.08h-5.14l-1.48,4.08h-1.4l4.68-12.61ZM156.4,34.07l-2.14-5.91-2.16,5.91h4.3Z"/> <path class="cls-2" d="M164.93,26.75h3.83c3.39,0,5.02,1.19,5.02,3.79s-1.65,3.87-5.1,3.87h-2.39v4.93h-1.37v-12.59ZM172.38,30.54c0-1.9-1.04-2.64-3.62-2.64h-2.46v5.35h2.39c2.6,0,3.7-.74,3.7-2.71Z"/> <path class="cls-2" d="M179.3,26.75h1.35v12.59h-1.35v-12.59Z"/> <path class="cls-2" d="M186.88,26.75h1.63l7.17,10.45v-10.45h1.33v12.63h-1.37l-7.41-10.81v10.77h-1.35v-12.59Z"/> <path class="cls-2" d="M202.65,33.14c0-4.06,2.33-6.6,5.82-6.6,2.82,0,4.64,1.42,5.14,4.28l-1.42.02c-.4-2.18-1.69-3.09-3.75-3.09-2.65,0-4.38,1.99-4.38,5.29v.13c0,3.2,1.71,5.16,4.4,5.16,2.26,0,3.77-1.59,3.77-3.64v-.06h-3.45v-1.18h4.83v5.88h-1.21v-2.18c-.66,1.46-2.05,2.39-4.04,2.39-3.45,0-5.71-2.46-5.71-6.41Z"/> </g> <g> <path class="cls-1" d="M28.41,11.78c6.21-1.98,9.09,2.68,9.65,4.14,1.33,3.52-.97,6.8-.97,6.8,1.53.92,2.26,2.24,2,3.58-.25,1.26-1.24,3.03-3.38,3.21-.98.08-1.99-.38-2.83-.66s-1.04-.15-1.22-.02c-.25.17-.45.35-.76.48-1.28.55-2.3-.19-3.51-.33-1.97-.22-4.35.58-6.35.68-1.54.08-1.91.1-2.95,0-1.7-.08-3.66-.67-5.42-.71-.24,0-.49,0-.72.03-.94.1-1.78.57-2.7.52-.32,0-.65-.04-1-.19-.3-.13-.46-.42-.75-.48-.81-.16-2.93.84-4.03.68-1.48-.2-2.71-1.22-3.25-2.76s-.11-3.04,1.36-4.02c-.95-1.18-1.85-3.99.18-6.78,1.21-1.66,2.93-1.69,4.32-1.77-.61-1.36-.69-2.39.01-3.61.77-1.34,2.48-2.35,4.8-1.52.36-2,1.38-3.18,3.18-3.26,2.05-.1,2.97,1.05,3.48,1.74,1.58-2.21,5.58-3.83,8.79-2,2.91,1.66,2.58,4.3,2.08,6.24Z"/> <path class="cls-2" d="M14.98,26.93c-.76-.28-2.66-3.77-3.07-4.37-.17-.24-.45-.39-.74-.41-.28-.02-.66-.03-.92.04.52,1.24,2.73,4.78,3.23,6.04,1.04,2.66,2.27,5.34,1.07,8-.15.34-2.08,1.99-1.96,2.13,2.42.53,11.69.76,14.1.16-.39-.45-1.37-1.45-2.46-1.53-1.08-.08-1.63-1.42-1.81-2.06-1.01-3.65,3.51-11.44,5.62-14.38h-1.8c-.31.04-.6.2-.8.44,0,0-3.31,4.8-4.16,6.01-.67.95-2.14,2.2-2.14,2.2-1.53.46-3.62-5.35-2.68-6.04-.25-.05-.67.03-.98.11-.26.07-.47.24-.58.48-.4.92.03,2.52.08,3.17Z"/> <polygon class="cls-2" points="34.56 6.47 33.4 6.47 33.4 1.4 5.72 1.4 5.72 6.47 4.56 6.47 4.56 .25 34.56 .25 34.56 6.47"/> <polygon class="cls-2" points="34.56 39.34 4.56 39.34 4.56 33.12 5.72 33.12 5.72 38.19 33.4 38.19 33.4 33.12 34.56 33.12 34.56 39.34"/> </g> </svg></span>
+    </a>
+    <a class="lang" href="/pt/" hreflang="pt" lang="pt">Português</a>
+    <a class="btn btn--solid btn--sm" aria-label="Message us on WhatsApp"
+       href="https://wa.me/351938586285?text=Hello%20Nuno%2C%20I%27d%20like%3A%20%0ALocation%3A%20"
+       target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.533 5.851L.057 23.885a.5.5 0 0 0 .606.606l6.104-1.464A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.885 9.885 0 0 1-5.034-1.376l-.36-.214-3.733.896.928-3.654-.235-.376A9.865 9.865 0 0 1 2.1 12C2.1 6.525 6.525 2.1 12 2.1S21.9 6.525 21.9 12 17.475 21.9 12 21.9z"/><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+      <span class="btn-label">WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <picture>
+      <source media="(max-width: 760px)" srcset="assets/work-tavira-carob.jpg" width="787" height="1400">
+      <img src="assets/hero-carob-1200.webp"
+           alt="A mature carob tree, cleared and pruned, above a gravel bed of ornamental grasses in a garden near Tavira"
+           width="1200" height="939" fetchpriority="high">
+    </picture>
+    <div class="wrap hero-in">
+      <div style="display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap;">
+        <p class="tag">Garden care · Eastern Algarve</p>
+        <p class="credit">Carob cleared and pruned · Tavira</p>
+      </div>
+      <div class="hero-grid">
+        <h1 class="rise">Your garden keeps growing <em>while you are away.</em></h1>
+        <div class="rise">
+          <p class="hero-lead">Pruning, planting, clearing and regular upkeep, from Vila Real de Santo António to Faro. Many of the gardens we look after belong to people who are not here all year. We keep yours in shape until you are back.</p>
+          <div class="hero-acts">
+            <a class="btn btn--onimage"
+               href="https://wa.me/351938586285?text=Hello%20Nuno%2C%20I%27d%20like%3A%20%0ALocation%3A%20"
+               target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.533 5.851L.057 23.885a.5.5 0 0 0 .606.606l6.104-1.464A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.885 9.885 0 0 1-5.034-1.376l-.36-.214-3.733.896.928-3.654-.235-.376A9.865 9.865 0 0 1 2.1 12C2.1 6.525 6.525 2.1 12 2.1S21.9 6.525 21.9 12 17.475 21.9 12 21.9z"/><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+              Tell us about your garden
+            </a>
+            <a class="btn btn--ghostimage" href="#year">The garden year</a>
+          </div>
+          <p class="hero-meta">Português &amp; English · <a href="tel:+351938586285">+351 938 586 285</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap strip-in">
+      <p class="tag tag--green">Where we work</p>
+      <ul>
+        <li>Vila Real de Santo António</li><li>Castro Marim</li><li>Tavira</li>
+        <li>Olhão</li><li>Faro</li>
+      </ul>
+      <p class="note">and the villages between them</p>
+    </div>
+  </div>
+
+  <section id="year">
+    <div class="wrap rail">
+      <p class="tag">01 — The year</p>
+      <div>
+        <h2 class="sec-h">If you are away, this happens anyway.</h2>
+        <p class="sec-intro">Here is the year as your garden runs it, and what we do in each part of it. The month you are reading this in is marked.</p>
+
+        <div class="season" data-months="11,0,1">
+          <div class="season-grid">
+            <div>
+              <h3>Winter</h3>
+              <ul class="months"><li data-m="11">Dec</li><li data-m="0">Jan</li><li data-m="1">Feb</li></ul>
+              <p class="now-flag">Happening now</p>
+            </div>
+            <div></div>
+          </div>
+          <div class="season-grid" style="margin-top:20px">
+            <div><p class="col-h">Your garden</p><p>Rain brings the weeds up faster than at any other time of year. Storms drop branches and block the places water needs to run. The deciduous trees are bare, which is when their shape is easiest to read.</p></div>
+            <div class="mine"><p class="col-h">What we do</p><p>Prune while the structure shows. Weed before any of it sets seed. Clear what the storms left, and check that the water still runs where it should.</p></div>
+          </div>
+        </div>
+
+        <div class="season" data-months="2,3,4">
+          <div class="season-grid">
+            <div>
+              <h3>Spring</h3>
+              <ul class="months"><li data-m="2">Mar</li><li data-m="3">Apr</li><li data-m="4">May</li></ul>
+              <p class="now-flag">Happening now</p>
+            </div>
+            <div></div>
+          </div>
+          <div class="season-grid" style="margin-top:20px">
+            <div><p class="col-h">Your garden</p><p>Everything moves at once. Growth that took three months in winter takes three weeks. The ground starts to dry, and the irrigation matters again.</p></div>
+            <div class="mine"><p class="col-h">What we do</p><p>Cut back, mow, and test every irrigation line before the heat arrives rather than after it.</p></div>
+          </div>
+        </div>
+
+        <div class="season" data-months="5,6,7">
+          <div class="season-grid">
+            <div>
+              <h3>Summer</h3>
+              <ul class="months"><li data-m="5">Jun</li><li data-m="6">Jul</li><li data-m="7">Aug</li></ul>
+              <p class="now-flag">Happening now</p>
+            </div>
+            <div></div>
+          </div>
+          <div class="season-grid" style="margin-top:20px">
+            <div><p class="col-h">Your garden</p><p>Heat, and no rain to speak of. Growth slows, dry material builds up underneath, and anything left unwatered shows it within days.</p></div>
+            <div class="mine"><p class="col-h">What we do</p><p>Watering checks, the ground kept clear, light trimming only. Hard pruning waits: summer is the wrong time to cut deep.</p></div>
+          </div>
+        </div>
+
+        <div class="season" data-months="8,9,10">
+          <div class="season-grid">
+            <div>
+              <h3>Autumn</h3>
+              <ul class="months"><li data-m="8">Sep</li><li data-m="9">Oct</li><li data-m="10">Nov</li></ul>
+              <p class="now-flag">Happening now</p>
+            </div>
+            <div></div>
+          </div>
+          <div class="season-grid" style="margin-top:20px">
+            <div><p class="col-h">Your garden</p><p>The first rains, and a second push of growth. This is the best planting window of the year: roots get the whole winter to settle before next summer asks anything of them.</p></div>
+            <div class="mine"><p class="col-h">What we do</p><p>Plant. Cut back what the summer put on. Clear before the rains, so nothing washes where it should not go.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap rail">
+      <p class="tag">02 — The work</p>
+      <div>
+        <h2 class="sec-h">Three kinds of job.</h2>
+        <p class="sec-intro">Most gardens need the first one. The other two happen when something changes.</p>
+        <div style="margin-top:40px">
+          <div class="svc">
+            <p class="svc-n">01</p>
+            <h3>Regular upkeep</h3>
+            <p>Pruning, weeding, irrigation checks, clearing and green-waste removal. Weekly, fortnightly or monthly, depending on what your garden needs rather than on a fixed plan.</p>
+          </div>
+          <div class="svc">
+            <p class="svc-n">02</p>
+            <h3>Planting</h3>
+            <p>Olive, carob, citrus, lavender and ornamental grasses — plants that take the summer here without needing water every day.</p>
+          </div>
+          <div class="svc">
+            <p class="svc-n">03</p>
+            <h3>Clearing and garden work</h3>
+            <p>Land cleared, new beds, gravel, irrigation lines and general tidying — before a season, or before a sale.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-wrap" style="padding:0">
+    <img src="assets/work-terrace-planting-1200.webp"
+         alt="A planted terrace with young shrubs and grasses between gravel and stone walls"
+         width="1200" height="848" loading="lazy">
+    <div class="wrap quote-in">
+      <p class="tag">03 — How we price</p>
+      <blockquote>We look at the garden before we price it.</blockquote>
+      <p class="quote-note">The number comes from the work in front of us, not from an estimate made at a distance. Then we agree what needs doing, how often, and we grow from there.</p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap rail">
+      <p class="tag">04 — Getting started</p>
+      <div>
+        <h2 class="sec-h">Three steps, and the first one is a message.</h2>
+        <div class="steps" style="margin-top:44px">
+          <div class="step">
+            <h3>Tell us about your garden</h3>
+            <p>A WhatsApp message with the town and a photo or two is enough to start.</p>
+          </div>
+          <div class="step">
+            <h3>We come and look</h3>
+            <p>We walk the garden with you, or on our own if you are not here, and agree what needs doing.</p>
+          </div>
+          <div class="step">
+            <h3>We start, and we keep going</h3>
+            <p>A regular round at the interval that suits the garden, changed whenever it needs changing.</p>
+          </div>
+        </div>
+
+        <div class="facts">
+          <div class="fact"><strong>Português &amp; English</strong><span>Both, spoken and written.</span></div>
+          <div class="fact"><strong>Based in Tavira</strong><span>From Vila Real de Santo António to Faro.</span></div>
+          <div class="fact"><strong>Seen before priced</strong><span>We look at the garden first.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       READY TO FILL — third-party proof
+       Research, 29 Dec 2026: 0 of 7 Algarve sites show reviews a stranger
+       can check. Nothing here is invented. Once there is a Google Business
+       profile with real reviews, un-comment this block, drop the real
+       quotes in, link the profile, and add aggregateRating to the JSON-LD
+       below. Not before.
+
+  <section id="said">
+    <div class="wrap rail">
+      <p class="tag">05 — What people say</p>
+      <div>
+        <h2 class="sec-h">In their words.</h2>
+        <blockquote>…</blockquote>
+        <p>— Name, town</p>
+        <a class="btn btn--line" href="GOOGLE_PROFILE_URL">Read the reviews on Google</a>
+      </div>
+    </div>
+  </section>
+  ==================================================================== -->
+
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="tag">Get in touch</p>
+        <h2 class="sec-h" style="margin-top:14px">Tell us about your garden.</h2>
+        <p class="contact-lead">Send the town and what the garden needs. A photo helps. We answer in Portuguese or English, whichever you write in.</p>
+        <p class="lines">
+          <a href="tel:+351938586285">+351 938 586 285</a><br>
+          <a href="mailto:landscaping@nunosantos.info">landscaping@nunosantos.info</a>
+        </p>
+      </div>
+      <div class="contact-acts">
+        <a class="btn btn--onimage"
+           href="https://wa.me/351938586285?text=Hello%20Nuno%2C%20I%27d%20like%3A%20%0ALocation%3A%20"
+           target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.533 5.851L.057 23.885a.5.5 0 0 0 .606.606l6.104-1.464A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.9a9.885 9.885 0 0 1-5.034-1.376l-.36-.214-3.733.896.928-3.654-.235-.376A9.865 9.865 0 0 1 2.1 12C2.1 6.525 6.525 2.1 12 2.1S21.9 6.525 21.9 12 17.475 21.9 12 21.9z"/><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+          Message on WhatsApp
+        </a>
+        <a class="btn btn--ghostimage" href="tel:+351938586285">Call +351 938 586 285</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <span class="word" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 213.88 39.55"> <g> <path class="cls-2" d="M58.61.27h2.1l9.21,13.43V.27h1.71v16.23h-1.75l-9.53-13.89v13.84h-1.73V.27Z"/> <path class="cls-2" d="M74.74,10.36V.27h1.75v10.02c0,3.36,1.36,4.9,4.56,4.9s4.46-1.51,4.46-4.85V.27h1.73v10.07c0,4.34-2.12,6.39-6.17,6.39-4.26,0-6.34-2.12-6.34-6.36Z"/> <path class="cls-2" d="M90.36.27h2.1l9.21,13.43V.27h1.71v16.23h-1.75l-9.53-13.89v13.84h-1.73V.27Z"/> <path class="cls-2" d="M105.82,8.33c0-5.02,3.1-8.33,7.87-8.33s7.75,3.34,7.75,8.38-3.1,8.33-7.87,8.33-7.75-3.34-7.75-8.38ZM119.61,8.46v-.19c0-4.12-2.29-6.7-5.95-6.7s-6.02,2.53-6.02,6.68v.19c0,4.12,2.27,6.73,5.95,6.73s6.02-2.56,6.02-6.7Z"/> <path class="cls-2" d="M127.9,11.36h1.85c.58,2.8,2.14,3.83,4.83,3.83,2.49,0,3.92-1.27,3.92-3.22s-2.07-2.49-4.51-2.95c-2.71-.51-5.46-1.41-5.46-4.39,0-2.61,2.17-4.63,5.39-4.63,3.41,0,5.58,1.58,6.19,5.31h-1.85c-.49-2.88-2.1-3.8-4.36-3.8s-3.66,1.24-3.66,3.05c0,1.95,2.22,2.51,4.63,2.95,2.71.49,5.36,1.39,5.36,4.39,0,2.78-2.05,4.8-5.63,4.8-3.95,0-6-1.75-6.7-5.34Z"/> <path class="cls-2" d="M147.3.24h2.1l5.92,16.21h-1.88l-1.85-5.24h-6.6l-1.9,5.24h-1.8L147.3.24ZM151.05,9.68l-2.75-7.6-2.78,7.6h5.53Z"/> <path class="cls-2" d="M157.24.27h2.1l9.21,13.43V.27h1.71v16.23h-1.75l-9.53-13.89v13.84h-1.73V.27Z"/> <path class="cls-2" d="M177.37,1.8h-5.41V.27h12.58v1.54h-5.43v14.65h-1.73V1.8Z"/> <path class="cls-2" d="M184.32,8.33c0-5.02,3.1-8.33,7.87-8.33s7.75,3.34,7.75,8.38-3.1,8.33-7.87,8.33-7.75-3.34-7.75-8.38ZM198.11,8.46v-.19c0-4.12-2.29-6.7-5.95-6.7s-6.02,2.53-6.02,6.68v.19c0,4.12,2.27,6.73,5.95,6.73s6.02-2.56,6.02-6.7Z"/> <path class="cls-2" d="M201.55,11.36h1.85c.58,2.8,2.14,3.83,4.83,3.83,2.49,0,3.92-1.27,3.92-3.22s-2.07-2.49-4.51-2.95c-2.71-.51-5.46-1.41-5.46-4.39,0-2.61,2.17-4.63,5.39-4.63,3.41,0,5.58,1.58,6.19,5.31h-1.85c-.49-2.88-2.1-3.8-4.36-3.8s-3.66,1.24-3.66,3.05c0,1.95,2.22,2.51,4.63,2.95,2.71.49,5.36,1.39,5.36,4.39,0,2.78-2.05,4.8-5.63,4.8-3.95,0-6-1.75-6.7-5.34Z"/> </g> <g> <path class="cls-2" d="M58.61,26.75h1.37v11.36h6.18v1.23h-7.55v-12.59Z"/> <path class="cls-2" d="M75.4,26.73h1.63l4.61,12.61h-1.46l-1.44-4.08h-5.14l-1.48,4.08h-1.4l4.68-12.61ZM78.32,34.07l-2.14-5.91-2.16,5.91h4.3Z"/> <path class="cls-2" d="M86.85,26.75h1.63l7.17,10.45v-10.45h1.33v12.63h-1.37l-7.41-10.81v10.77h-1.35v-12.59Z"/> <path class="cls-2" d="M103.19,26.75h4.08c4.27,0,6.43,2.07,6.43,6.33s-2.26,6.26-6.6,6.26h-3.91v-12.59ZM112.27,33.14v-.15c0-3.51-1.59-5.04-4.99-5.04h-2.71v10.2h2.56c3.43,0,5.14-1.59,5.14-5Z"/> <path class="cls-2" d="M118.68,35.38h1.44c.45,2.18,1.67,2.98,3.75,2.98,1.93,0,3.05-.99,3.05-2.5s-1.61-1.93-3.51-2.29c-2.1-.4-4.25-1.1-4.25-3.41,0-2.03,1.69-3.6,4.19-3.6,2.65,0,4.34,1.23,4.82,4.13h-1.44c-.38-2.24-1.63-2.96-3.39-2.96s-2.84.97-2.84,2.37c0,1.52,1.73,1.95,3.6,2.29,2.1.38,4.17,1.08,4.17,3.41,0,2.16-1.59,3.73-4.38,3.73-3.07,0-4.66-1.37-5.21-4.15Z"/> <path class="cls-2" d="M133.43,33.06c0-4.02,2.5-6.52,5.8-6.52,2.67,0,4.89,1.33,5.42,4.83l-1.44.02c-.44-2.84-2.07-3.62-3.98-3.62-2.52,0-4.38,1.93-4.38,5.21v.11c0,3.3,1.86,5.21,4.36,5.21,1.9,0,3.62-.81,4.02-3.7l1.44.02c-.49,3.54-2.79,4.91-5.5,4.91-3.26,0-5.74-2.52-5.74-6.48Z"/> <path class="cls-2" d="M153.48,26.73h1.63l4.61,12.61h-1.46l-1.44-4.08h-5.14l-1.48,4.08h-1.4l4.68-12.61ZM156.4,34.07l-2.14-5.91-2.16,5.91h4.3Z"/> <path class="cls-2" d="M164.93,26.75h3.83c3.39,0,5.02,1.19,5.02,3.79s-1.65,3.87-5.1,3.87h-2.39v4.93h-1.37v-12.59ZM172.38,30.54c0-1.9-1.04-2.64-3.62-2.64h-2.46v5.35h2.39c2.6,0,3.7-.74,3.7-2.71Z"/> <path class="cls-2" d="M179.3,26.75h1.35v12.59h-1.35v-12.59Z"/> <path class="cls-2" d="M186.88,26.75h1.63l7.17,10.45v-10.45h1.33v12.63h-1.37l-7.41-10.81v10.77h-1.35v-12.59Z"/> <path class="cls-2" d="M202.65,33.14c0-4.06,2.33-6.6,5.82-6.6,2.82,0,4.64,1.42,5.14,4.28l-1.42.02c-.4-2.18-1.69-3.09-3.75-3.09-2.65,0-4.38,1.99-4.38,5.29v.13c0,3.2,1.71,5.16,4.4,5.16,2.26,0,3.77-1.59,3.77-3.64v-.06h-3.45v-1.18h4.83v5.88h-1.21v-2.18c-.66,1.46-2.05,2.39-4.04,2.39-3.45,0-5.71-2.46-5.71-6.41Z"/> </g> <g> <path class="cls-1" d="M28.41,11.78c6.21-1.98,9.09,2.68,9.65,4.14,1.33,3.52-.97,6.8-.97,6.8,1.53.92,2.26,2.24,2,3.58-.25,1.26-1.24,3.03-3.38,3.21-.98.08-1.99-.38-2.83-.66s-1.04-.15-1.22-.02c-.25.17-.45.35-.76.48-1.28.55-2.3-.19-3.51-.33-1.97-.22-4.35.58-6.35.68-1.54.08-1.91.1-2.95,0-1.7-.08-3.66-.67-5.42-.71-.24,0-.49,0-.72.03-.94.1-1.78.57-2.7.52-.32,0-.65-.04-1-.19-.3-.13-.46-.42-.75-.48-.81-.16-2.93.84-4.03.68-1.48-.2-2.71-1.22-3.25-2.76s-.11-3.04,1.36-4.02c-.95-1.18-1.85-3.99.18-6.78,1.21-1.66,2.93-1.69,4.32-1.77-.61-1.36-.69-2.39.01-3.61.77-1.34,2.48-2.35,4.8-1.52.36-2,1.38-3.18,3.18-3.26,2.05-.1,2.97,1.05,3.48,1.74,1.58-2.21,5.58-3.83,8.79-2,2.91,1.66,2.58,4.3,2.08,6.24Z"/> <path class="cls-2" d="M14.98,26.93c-.76-.28-2.66-3.77-3.07-4.37-.17-.24-.45-.39-.74-.41-.28-.02-.66-.03-.92.04.52,1.24,2.73,4.78,3.23,6.04,1.04,2.66,2.27,5.34,1.07,8-.15.34-2.08,1.99-1.96,2.13,2.42.53,11.69.76,14.1.16-.39-.45-1.37-1.45-2.46-1.53-1.08-.08-1.63-1.42-1.81-2.06-1.01-3.65,3.51-11.44,5.62-14.38h-1.8c-.31.04-.6.2-.8.44,0,0-3.31,4.8-4.16,6.01-.67.95-2.14,2.2-2.14,2.2-1.53.46-3.62-5.35-2.68-6.04-.25-.05-.67.03-.98.11-.26.07-.47.24-.58.48-.4.92.03,2.52.08,3.17Z"/> <polygon class="cls-2" points="34.56 6.47 33.4 6.47 33.4 1.4 5.72 1.4 5.72 6.47 4.56 6.47 4.56 .25 34.56 .25 34.56 6.47"/> <polygon class="cls-2" points="34.56 39.34 4.56 39.34 4.56 33.12 5.72 33.12 5.72 38.19 33.4 38.19 33.4 33.12 34.56 33.12 34.56 39.34"/> </g> </svg></span>
+      <p style="margin-top:12px">Garden care and maintenance, based in Tavira, Algarve.</p>
+    </div>
+    <div>
+      <p class="tag" style="margin-bottom:8px">Where we work</p>
+      <p>Vila Real de Santo António · Castro Marim · Tavira · Olhão · Faro</p>
+    </div>
+    <div>
+      <p class="tag" style="margin-bottom:8px">Contact</p>
+      <p><a href="tel:+351938586285">+351 938 586 285</a><br>
+         <a href="mailto:landscaping@nunosantos.info">landscaping@nunosantos.info</a><br>
+         <a href="/pt/" hreflang="pt" lang="pt">Português</a></p>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LandscapingBusiness",
+  "name": "Nuno Santos Landscaping",
+  "description": "Pruning, planting, clearing and regular garden maintenance in the eastern Algarve, from Vila Real de Santo António to Faro.",
+  "url": "https://nunosantos.info/",
+  "email": "landscaping@nunosantos.info",
+  "telephone": "+351938586285",
+  "image": "https://nunosantos.info/assets/share.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Tavira",
+    "addressRegion": "Algarve",
+    "addressCountry": "PT"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "Vila Real de Santo António" },
+    { "@type": "City", "name": "Castro Marim" },
+    { "@type": "City", "name": "Tavira" },
+    { "@type": "City", "name": "Olhão" },
+    { "@type": "City", "name": "Faro" }
+  ],
+  "knowsLanguage": ["pt", "en"],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Regular garden maintenance" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Planting" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Clearing and garden work" } }
+  ],
+  "inLanguage": "en"
+}
+</script>
+
+<script>
+/* One live touch: mark the month you are reading this in, and the season
+   it belongs to. The page is complete without this; it only adds emphasis. */
+(function () {
+  var m = new Date().getMonth();
+  document.querySelectorAll('.months li[data-m="' + m + '"]').forEach(function (li) {
+    li.classList.add('now');
+    li.setAttribute('aria-current', 'date');
+  });
+  document.querySelectorAll('.season').forEach(function (s) {
+    if ((s.dataset.months || '').split(',').indexOf(String(m)) > -1) s.classList.add('now');
+  });
+})();
+</script>
+</body>
+</html>
