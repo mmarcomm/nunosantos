@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="916" viewBox="0 0 1240 916">
+<rect width="1240" height="916" fill="#fbfbf8"/>
+<text x="60" y="56" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="31" fill="#212427" text-anchor="start" font-weight="600" letter-spacing="-0.6">A prova que um estranho pode conferir</text>
+<text x="60" y="85" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="14.5" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">A 15 de dezembro contei a prova que cada site diz de si. Hoje conto a outra: a que existe fora do site, onde quem lê a pode ir ver</text>
+<text x="60" y="105" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="14.5" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">sem ter de acreditar em ninguém. Vinte páginas, dezanove negócios, cinco geografias, descarregadas a 29 de dezembro de 2026.</text>
+<text x="60" y="150" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6562" text-anchor="start" font-weight="600" letter-spacing="1.6">QUANTAS DAS VINTE PÁGINAS TÊM CADA COISA</text>
+<text x="436" y="194" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13.5" fill="#212427" text-anchor="end" font-weight="400" letter-spacing="0">Ligação ao Facebook</text>
+<rect x="452" y="178" width="430" height="22" rx="3" fill="#f3f5f0"/>
+<rect x="452" y="178" width="280" height="22" rx="3" fill="#c8ccc4"/>
+<text x="894" y="194" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="600" letter-spacing="0">13 de 20</text>
+<text x="452" y="217" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">Uma página de empresa. Não é um sítio onde se leiam avaliações de clientes.</text>
+<text x="436" y="250" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13.5" fill="#212427" text-anchor="end" font-weight="400" letter-spacing="0">Perfil de avaliações, aberto a qualquer um</text>
+<rect x="452" y="234" width="430" height="22" rx="3" fill="#f3f5f0"/>
+<rect x="452" y="234" width="108" height="22" rx="3" fill="#447752"/>
+<text x="894" y="250" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="600" letter-spacing="0">5 de 20</text>
+<text x="452" y="273" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">Garden Builders, Lifescape, Highlands, Lotus, Rolling Stone. Houzz, Yelp e Google.</text>
+<text x="436" y="306" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13.5" fill="#212427" text-anchor="end" font-weight="400" letter-spacing="0">Organismo ou certificação nomeada</text>
+<rect x="452" y="290" width="430" height="22" rx="3" fill="#f3f5f0"/>
+<rect x="452" y="290" width="43" height="22" rx="3" fill="#447752"/>
+<text x="894" y="306" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="600" letter-spacing="0">2 de 20</text>
+<text x="452" y="329" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">Garden Builders (RHS, Society of Garden Designers) e Lifescape (NALP, ALCC).</text>
+<text x="436" y="362" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13.5" fill="#212427" text-anchor="end" font-weight="400" letter-spacing="0">Avaliações embebidas na própria página</text>
+<rect x="452" y="346" width="430" height="22" rx="3" fill="#f3f5f0"/>
+<rect x="452" y="346" width="22" height="22" rx="3" fill="#447752"/>
+<text x="894" y="362" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="600" letter-spacing="0">1 de 20</text>
+<text x="452" y="385" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">Só a Anderson, com um widget que mostra as avaliações do Google.</text>
+<text x="436" y="418" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13.5" fill="#212427" text-anchor="end" font-weight="600" letter-spacing="0">Nº de registo da empresa, na página inicial</text>
+<rect x="452" y="402" width="430" height="22" rx="3" fill="#f3f5f0"/>
+<text x="894" y="418" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#9a5b2a" text-anchor="start" font-weight="600" letter-spacing="0">0 de 20</text>
+<text x="436" y="456" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13.5" fill="#212427" text-anchor="end" font-weight="600" letter-spacing="0">JSON-LD com classificação ou avaliação</text>
+<rect x="452" y="440" width="430" height="22" rx="3" fill="#f3f5f0"/>
+<text x="894" y="456" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#9a5b2a" text-anchor="start" font-weight="600" letter-spacing="0">0 de 20</text>
+<text x="452" y="479" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">Zero em vinte. É o campo que põe estrelas no resultado de pesquisa. Ninguém o tem.</text>
+<rect x="974" y="172" width="206" height="332" rx="6" fill="#ffffff" stroke="#dee1da"/>
+<rect x="974" y="172" width="206" height="4" rx="2" fill="#9a5b2a"/>
+<text x="996" y="206" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="18" fill="#212427" text-anchor="start" font-weight="600" letter-spacing="-0.2">No Algarve: sete, zero</text>
+<text x="996" y="227" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">Nenhum dos sete tem prova de terceiros.</text>
+<circle cx="1000" cy="253" r="4.5" fill="none" stroke="#9a5b2a" stroke-width="1.4"/>
+<text x="1014" y="258" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="400" letter-spacing="0">Tavira Services</text>
+<circle cx="1000" cy="282" r="4.5" fill="none" stroke="#9a5b2a" stroke-width="1.4"/>
+<text x="1014" y="287" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="400" letter-spacing="0">Land and Houses</text>
+<circle cx="1000" cy="311" r="4.5" fill="none" stroke="#9a5b2a" stroke-width="1.4"/>
+<text x="1014" y="316" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="400" letter-spacing="0">The Gardener &amp; Company</text>
+<circle cx="1000" cy="340" r="4.5" fill="none" stroke="#9a5b2a" stroke-width="1.4"/>
+<text x="1014" y="345" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="400" letter-spacing="0">Jardim Vista</text>
+<circle cx="1000" cy="369" r="4.5" fill="none" stroke="#9a5b2a" stroke-width="1.4"/>
+<text x="1014" y="374" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="400" letter-spacing="0">Family Garden</text>
+<rect x="986" y="386" width="214" height="25" rx="4" fill="#eef3ee"/>
+<circle cx="1000" cy="398" r="4.5" fill="none" stroke="#9a5b2a" stroke-width="1.4"/>
+<text x="1014" y="403" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#335b3e" text-anchor="start" font-weight="600" letter-spacing="0">nunosantos.info (ao vivo)</text>
+<rect x="986" y="415" width="214" height="25" rx="4" fill="#eef3ee"/>
+<circle cx="1000" cy="427" r="4.5" fill="none" stroke="#9a5b2a" stroke-width="1.4"/>
+<text x="1014" y="432" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#335b3e" text-anchor="start" font-weight="600" letter-spacing="0">nunosantos.info (PR #9)</text>
+<text x="996" y="462" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">O vizinho de Tavira também não tem.</text>
+<text x="996" y="477" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6562" text-anchor="start" font-weight="600" letter-spacing="0">Ninguém chegou lá primeiro.</text>
+<rect x="60" y="532" width="1120" height="214" rx="6" fill="#ffffff" stroke="#dee1da"/>
+<rect x="60" y="532" width="1120" height="4" rx="2" fill="#447752"/>
+<text x="88" y="568" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="19" fill="#212427" text-anchor="start" font-weight="600" letter-spacing="-0.3">Os dados estruturados: estamos entre os cinco melhores de vinte</text>
+<text x="88" y="590" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">Só cinco das vinte páginas declaram a empresa de forma legível por máquina. Duas dessas cinco são as nossas.</text>
+<text x="96" y="624" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="400" letter-spacing="0">Garden Builders</text>
+<text x="330" y="624" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="12" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">LandscapingBusiness, Organization</text>
+<text x="96" y="650" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="400" letter-spacing="0">Lifescape</text>
+<text x="330" y="650" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="12" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">LocalBusiness, Organization</text>
+<text x="96" y="676" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#212427" text-anchor="start" font-weight="400" letter-spacing="0">Rolling Stone</text>
+<text x="330" y="676" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="12" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">GeneralContractor, Organization</text>
+<rect x="80" y="684" width="560" height="26" rx="4" fill="#eef3ee"/>
+<text x="96" y="702" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#335b3e" text-anchor="start" font-weight="600" letter-spacing="0">nunosantos.info (ao vivo)</text>
+<text x="330" y="702" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="12" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">LandscapingBusiness</text>
+<rect x="80" y="710" width="560" height="26" rx="4" fill="#eef3ee"/>
+<text x="96" y="728" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13" fill="#335b3e" text-anchor="start" font-weight="600" letter-spacing="0">nunosantos.info (PR #9)</text>
+<text x="330" y="728" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="12" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">LandscapingBusiness</text>
+<line x1="672" y1="608" x2="672" y2="724" stroke="#dee1da"/>
+<text x="702" y="628" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13.5" fill="#212427" text-anchor="start" font-weight="600" letter-spacing="0">O que o nosso já declara</text>
+<text x="702" y="648" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="12" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">nome · descrição · telefone · email · imagem · morada ·</text>
+<text x="702" y="664" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="12" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">três concelhos servidos · três serviços oferecidos</text>
+<text x="702" y="692" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9a5b2a" text-anchor="start" font-weight="600" letter-spacing="0">O único campo que falta: aggregateRating</text>
+<text x="702" y="712" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="12" fill="#9a5b2a" text-anchor="start" font-weight="400" letter-spacing="0">É o que produz estrelas na pesquisa — e não se inventa: precisa de avaliações reais.</text>
+<rect x="60" y="776" width="1120" height="104" rx="6" fill="#eef3ee"/>
+<text x="88" y="812" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="18" fill="#335b3e" text-anchor="start" font-weight="600" letter-spacing="-0.3">A conclusão, que é boa e é incómoda ao mesmo tempo</text>
+<text x="88" y="838" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13.5" fill="#212427" text-anchor="start" font-weight="400" letter-spacing="0">Seis em vinte têm prova de terceiros. No Algarve, zero em sete. O mercado inteiro está fraco nisto, e por isso a vantagem está livre —</text>
+<text x="88" y="858" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="13.5" fill="#212427" text-anchor="start" font-weight="400" letter-spacing="0">mas não é trabalho de código: é um perfil no Google e meia dúzia de clientes a escrever. Dezanove dias de pesquisa não produzem uma avaliação.</text>
+<text x="60" y="900" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6562" text-anchor="start" font-weight="400" letter-spacing="0">Medido no HTML descarregado a 29 de dezembro de 2026. «Perfil de avaliações» conta só ligações a uma página de perfil (Houzz /pro, Yelp /biz, g.page, Google Maps place, BBB /profile); não conta mapas nem direcções.</text>
+</svg>
