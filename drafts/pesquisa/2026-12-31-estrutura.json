@@ -1,0 +1,1975 @@
+{
+ "medido_em": "2026-12-31",
+ "metodo": "Chromium 1440px, pagina descida ate ao fim; escolhido o contentor cujos filhos directos estao empilhados na vertical e cobrem mais altura; blocos classificados a mao",
+ "sequencias": {
+  "Nuno Santos (Algarve)": [
+   "hero",
+   "servicos",
+   "trabalhos",
+   "sobre",
+   "contacto"
+  ],
+  "Tavira Services (Algarve)": [
+   "hero",
+   "servicos",
+   "sobre",
+   "faq",
+   "trabalhos",
+   "contacto"
+  ],
+  "The Gardener & Co (Algarve)": [
+   "hero",
+   "servicos",
+   "sobre",
+   "servicos",
+   "trabalhos",
+   "contacto"
+  ],
+  "Jardim Vista (Algarve)": [
+   "hero",
+   "sobre",
+   "sobre",
+   "sobre",
+   "trabalhos",
+   "social"
+  ],
+  "Neoturf (Porto)": [
+   "hero",
+   "trabalhos",
+   "blog"
+  ],
+  "Like Garden (Portugal)": [
+   "hero",
+   "sobre",
+   "servicos",
+   "sobre",
+   "trabalhos",
+   "processo",
+   "sobre",
+   "blog",
+   "newsletter"
+  ],
+  "Evergreen (Dublin)": [
+   "noticia",
+   "servicos",
+   "contacto",
+   "sobre"
+  ],
+  "Lotus (Dublin)": [
+   "hero",
+   "sobre",
+   "servicos",
+   "prova",
+   "contacto"
+  ],
+  "Tully (Dublin)": [
+   "hero",
+   "servicos",
+   "trabalhos"
+  ],
+  "Garden Builders (Londres)": [
+   "hero",
+   "servicos",
+   "servicos",
+   "sobre",
+   "sobre",
+   "trabalhos",
+   "prova",
+   "faq",
+   "sobre",
+   "contacto"
+  ],
+  "Dan Pearson Studio (Londres)": [
+   "trabalhos",
+   "trabalhos",
+   "trabalhos",
+   "trabalhos",
+   "trabalhos"
+  ],
+  "Rolling Stone (UK/AU)": [
+   "hero",
+   "trabalhos",
+   "trabalhos",
+   "sobre",
+   "servicos",
+   "blog"
+  ],
+  "Anderson (Austin)": [
+   "contacto",
+   "servicos",
+   "sobre",
+   "prova",
+   "sobre",
+   "servicos",
+   "trabalhos",
+   "recurso",
+   "contacto",
+   "equipa",
+   "social",
+   "blog"
+  ],
+  "Chapel Valley (Maryland)": [
+   "hero",
+   "sobre",
+   "processo",
+   "servicos",
+   "trabalhos",
+   "carreiras",
+   "servicos",
+   "sobre",
+   "recurso",
+   "blog",
+   "blog",
+   "prova",
+   "social"
+  ],
+  "Highlands (Denver)": [
+   "hero",
+   "sobre",
+   "trabalhos",
+   "servicos",
+   "prova",
+   "contacto"
+  ],
+  "Lifescape (Denver)": [
+   "hero",
+   "sobre",
+   "trabalhos",
+   "servicos",
+   "sobre",
+   "processo",
+   "contacto",
+   "prova",
+   "carreiras",
+   "blog",
+   "prova"
+  ]
+ },
+ "menus": {
+  "Nuno Santos (Algarve)": [
+   "WhatsApp"
+  ],
+  "Tavira Services (Algarve)": [
+   "Homepage",
+   "Our Services",
+   "Contacts",
+   "Articles"
+  ],
+  "The Gardener & Co (Algarve)": [
+   "INÍCIO",
+   "SERVIÇOS",
+   "QUEM SOMOS",
+   "CONTACTOS"
+  ],
+  "Jardim Vista (Algarve)": [
+   "HOME",
+   "SERVICES",
+   "PROJECTS",
+   "TEAM",
+   "MEDIA",
+   "CLIENTS",
+   "CONTACTS & CAREERS"
+  ],
+  "Neoturf (Porto)": [
+   "HOME",
+   "EQUIPA",
+   "EMPRESA",
+   "SERVIÇOS",
+   "PROJETOS",
+   "INVESTIGAÇÃO",
+   "NOTÍCIAS",
+   "FAQS",
+   "CONTACTOS"
+  ],
+  "Like Garden (Portugal)": [
+   "QUEM SOMOS",
+   "SERVIÇOS",
+   "PORTFÓLIO",
+   "FRANCHISING",
+   "BLOG",
+   "CONTACTOS"
+  ],
+  "Evergreen (Dublin)": [
+   "Home",
+   "About",
+   "Our Services",
+   "Artificial Grass",
+   "Gallery",
+   "Contact Us"
+  ],
+  "Lotus (Dublin)": [
+   "HOME",
+   "WHO WE ARE",
+   "PORTFOLIO",
+   "CONTACT"
+  ],
+  "Tully (Dublin)": [
+   "Home",
+   "Services",
+   "Projects",
+   "Contact",
+   "Careers"
+  ],
+  "Garden Builders (Londres)": [
+   "Family Gardens",
+   "Contemporary Gardens",
+   "Small Gardens",
+   "Roof Gardens",
+   "Commercial",
+   "Award Winning Gardens",
+   "Water Gardens",
+   "Our Favourites",
+   "Archived Portfolio"
+  ],
+  "Dan Pearson Studio (Londres)": [
+   "Projects",
+   "Dan Pearson",
+   "Studio",
+   "Visual Journal"
+  ],
+  "Rolling Stone (UK/AU)": [
+   "Projects",
+   "Our Team",
+   "Services",
+   "Process",
+   "Awards",
+   "Books",
+   "News",
+   "Contact"
+  ],
+  "Anderson (Austin)": [
+   "Home",
+   "Services",
+   "Patios, Masonry & Hardscaping",
+   "Xeriscapes/Gardens",
+   "Outdoor Kitchen/Living",
+   "Water Features",
+   "Decks, Pergolas & Patio Covers",
+   "Artificial Turf/Hydromulch",
+   "Custom Design"
+  ],
+  "Chapel Valley (Maryland)": [
+   "ABOUT",
+   "HISTORY",
+   "LEADERSHIP TEAM",
+   "BUSINESS DEVELOPMENT",
+   "PORTFOLIO",
+   "COMMUNITY INVOLVEMENT",
+   "ASSOCIATIONS",
+   "AWARDS",
+   "BLOG",
+   "CAREERS"
+  ],
+  "Highlands (Denver)": [
+   "Home",
+   "Contact",
+   "(720) 884-6378",
+   "SCHEDULE A FREE ESTIMATE"
+  ],
+  "Lifescape (Denver)": [
+   "HOME",
+   "ABOUT",
+   "SERVICES",
+   "OUR WORK",
+   "NEWS",
+   "CAREERS",
+   "PAY MY BILL",
+   "CONTACT"
+  ]
+ },
+ "excluido": {
+  "Landlab (Porto)": "fornecedor de materiais; a pagina inicial e um catalogo de 120 produtos"
+ },
+ "blocos_lidos": {
+  "alg-nunosantos": {
+   "url": "https://nunosantos.info/",
+   "altura": 3606,
+   "contentor": "main#top",
+   "menu": [
+    "WhatsApp"
+   ],
+   "menu_oculto": [],
+   "blocos": [
+    {
+     "topo": 69,
+     "altura": 860,
+     "titulo": "We look after gardens in the eastern Algarve.",
+     "nivel": "H1",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "TAVIRA · EASTERN ALGARVE CAROB CLEARED AND UNDERPLANTED We look after gardens in the eastern Algarve. Pruning, planting, clearing and regular maintenance, from Vila Real de Santo António to Faro. Many"
+    },
+    {
+     "topo": 929,
+     "altura": 534,
+     "titulo": "WHAT WE DO",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "WHAT WE DO Regular maintenance Pruning, weeding, irrigation checks, clearing and taking the green waste away. Weekly, fortnightly or monthly — whatever the garden needs. Planting Olive, carob, citrus,"
+    },
+    {
+     "topo": 1463,
+     "altura": 531,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "New terrace bed, planted and irrigated Eastern Algarve"
+    },
+    {
+     "topo": 1994,
+     "altura": 788,
+     "titulo": "A small team, the same faces each visit.",
+     "nivel": "H2",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "Olive pruned and shaped Tavira HOW WE WORK A small team, the same faces each visit. We come and see the garden before quoting, so the price is based on the actual work and not a guess. After that it's"
+    },
+    {
+     "topo": 2782,
+     "altura": 518,
+     "titulo": "Ask for a quote.",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "GET IN TOUCH Ask for a quote. Send a message on WhatsApp or by email and we'll come and look at the garden. No charge for the visit. WhatsApp Email +351 938 586 285 · landscaping@nunosantos.info 01 Wh"
+    },
+    {
+     "topo": 3300,
+     "altura": 305,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "NUNO SANTOS Garden care and maintenance, based in Tavira, Algarve. CONTACT +351 938 586 285 landscaping@nunosantos.info AREA Vila Real de Santo António, Castro Marim, Tavira, Olhão and Faro. © 2026 Nu"
+    }
+   ]
+  },
+  "alg-taviraserv": {
+   "url": "https://taviraservices.pt/business-home-services-tavira/",
+   "altura": 5335,
+   "contentor": "div.elementor",
+   "menu": [
+    "Homepage",
+    "Our Services",
+    "Contacts",
+    "Articles"
+   ],
+   "menu_oculto": [
+    "Homepage",
+    "Our Services",
+    "Contacts",
+    "Articles"
+   ],
+   "blocos": [
+    {
+     "topo": 106,
+     "altura": 338,
+     "titulo": "Home and Property Services in Tavira",
+     "nivel": "H1",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "TAVIRA · CABANAS · SANTA LUZIA · EAST ALGARVE Home and Property Services in Tavira Tavira Services runs a family of specialist local brands covering the jobs every home and holiday property needs: plu"
+    },
+    {
+     "topo": 444,
+     "altura": 1198,
+     "titulo": "Every service, one trusted network",
+     "nivel": "H2",
+     "imagens": 6,
+     "campos": 0,
+     "texto": "Every service, one trusted network Plumbing Leaks, blocked drains, bathroom refits and water heaters, handled by Tavira Plumbing Pros with same-day slots for emergencies. Visit Tavira Plumbing Pros → "
+    },
+    {
+     "topo": 1642,
+     "altura": 642,
+     "titulo": "Why one network beats six phone numbers",
+     "nivel": "H2",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "Why one network beats six phone numbers Most problems at a property are not one trade. A leak turns into a repaint. A changeover clean reveals a broken hinge. Because our brands share one back office "
+    },
+    {
+     "topo": 2284,
+     "altura": 456,
+     "titulo": "Questions about our services in Tavira",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Questions about our services in Tavira What services does Tavira Services offer in Tavira? Do the teams speak English? How much do home services cost in Tavira? Are the teams insured and do they give "
+    },
+    {
+     "topo": 2740,
+     "altura": 549,
+     "titulo": "Recent work from our brands",
+     "nivel": "H2",
+     "imagens": 3,
+     "campos": 0,
+     "texto": "Recent work from our brands"
+    },
+    {
+     "topo": 3289,
+     "altura": 1100,
+     "titulo": "Tell us what your property needs",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 12,
+     "texto": "Tell us what your property needs Describe the job, or the list of jobs, and we will route it to the right team and come back with a written quote, usually within a few hours. Name Phone / WhatsApp Ema"
+    }
+   ]
+  },
+  "alg-gardenerco": {
+   "url": "https://www.thegardenerandcompany.pt/en/home",
+   "altura": 5652,
+   "contentor": "div.elementor",
+   "menu": [
+    "INÍCIO",
+    "SERVIÇOS",
+    "QUEM SOMOS",
+    "CONTACTOS"
+   ],
+   "menu_oculto": [
+    "INÍCIO",
+    "SERVIÇOS",
+    "QUEM SOMOS",
+    "CONTACTOS"
+   ],
+   "blocos": [
+    {
+     "topo": 125,
+     "altura": 919,
+     "titulo": "O SEU JARDIM CUIDADO, A SUA PISCINA PRONTA A DESFRUTAR",
+     "nivel": "H1",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "O SEU JARDIM CUIDADO, A SUA PISCINA PRONTA A DESFRUTAR Construção e manutenção de jardins, manutenção de piscinas e projetos de Arquitetura Paisagista no Sotavento Algarvio. Cuidados adaptados ao seu "
+    },
+    {
+     "topo": 1044,
+     "altura": 358,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 3,
+     "campos": 0,
+     "texto": "ARQUITETURA PAISAGISTA MANUTENÇÃO DE PISCINAS MANUTENÇÃO DE JARDINS"
+    },
+    {
+     "topo": 1401,
+     "altura": 616,
+     "titulo": "QUEM SOMOS",
+     "nivel": "H1",
+     "imagens": 3,
+     "campos": 0,
+     "texto": "QUEM SOMOS Somos uma equipa sediada no Sotavento Algarvio, dedicada à criação e ao cuidado de jardins e à manutenção de piscinas. Acompanhamos cada espaço de forma próxima, tendo em conta as suas cara"
+    },
+    {
+     "topo": 2017,
+     "altura": 1498,
+     "titulo": "SERVIÇOS",
+     "nivel": "H1",
+     "imagens": 5,
+     "campos": 0,
+     "texto": "SERVIÇOS CONSTRUÇÃO DE JARDINS Damos forma ao seu jardim, com soluções adaptadas ao espaço e à utilização que pretende dar-lhe. Planeamos consigo a escolha das plantas e a organização das áreas verdes"
+    },
+    {
+     "topo": 3515,
+     "altura": 610,
+     "titulo": "VEJA ALGUNS DOS NOSSOS TRABALHOS",
+     "nivel": "H1",
+     "imagens": 14,
+     "campos": 0,
+     "texto": "VEJA ALGUNS DOS NOSSOS TRABALHOS Conheça os jardins que ajudamos a criar e a manter. Inspire-se nos nossos trabalhos e descubra os detalhes que fazem de cada espaço um lugar especial."
+    },
+    {
+     "topo": 4125,
+     "altura": 520,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": ""
+    },
+    {
+     "topo": 4645,
+     "altura": 591,
+     "titulo": "VAMOS FALAR SOBRE O SEU JARDIM OU PISCINA?",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 5,
+     "texto": "VAMOS FALAR SOBRE O SEU JARDIM OU PISCINA? ENVIAR"
+    }
+   ]
+  },
+  "alg-jardimvista": {
+   "url": "https://www.jardimvista.com/",
+   "altura": 3540,
+   "contentor": "div.fl-builder-content",
+   "menu": [
+    "EN",
+    "PT"
+   ],
+   "menu_oculto": [
+    "HOME",
+    "SERVICES",
+    "PROJECTS",
+    "TEAM",
+    "MEDIA",
+    "CLIENTS",
+    "CONTACTS & CAREERS"
+   ],
+   "blocos": [
+    {
+     "topo": 0,
+     "altura": 787,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 4,
+     "campos": 0,
+     "texto": ""
+    },
+    {
+     "topo": 787,
+     "altura": 370,
+     "titulo": "JARDIM VISTA",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "JARDIM VISTA Inspired Landscape Design"
+    },
+    {
+     "topo": 1157,
+     "altura": 246,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Jardim Vista was founded on excellence in landscaping. With over 35 years of experience in landscape garden design, garden creation, landscaping services, and garden maintenance, Jardim Vista has a va"
+    },
+    {
+     "topo": 1403,
+     "altura": 900,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "... Every garden we create is made with love... care... thought... experience... empathy... and soul... Ultimately, it's a process of creation and learning..."
+    },
+    {
+     "topo": 2303,
+     "altura": 770,
+     "titulo": "VIEW OUR WORK",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "VIEW OUR WORK"
+    },
+    {
+     "topo": 3073,
+     "altura": 380,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 6,
+     "campos": 0,
+     "texto": "(opens in new tab) (opens in new tab) (opens in new tab) (opens in new tab) (opens in new tab)"
+    }
+   ]
+  },
+  "pt-neoturf": {
+   "url": "https://neoturf.pt/",
+   "altura": 2338,
+   "contentor": "div#conteudo",
+   "menu": [
+    "POR",
+    "ENG",
+    "HOME",
+    "EQUIPA",
+    "EMPRESA",
+    "SERVIÇOS",
+    "PROJETOS",
+    "INVESTIGAÇÃO",
+    "NOTÍCIAS",
+    "FAQS",
+    "CONTACTOS"
+   ],
+   "menu_oculto": [
+    "POR",
+    "ENG",
+    "HOME",
+    "EQUIPA",
+    "EMPRESA",
+    "Apresentação",
+    "Referências",
+    "SERVIÇOS",
+    "PROJETOS",
+    "INVESTIGAÇÃO",
+    "NOTÍCIAS",
+    "FAQS",
+    "CONTACTOS"
+   ],
+   "blocos": [
+    {
+     "topo": 100,
+     "altura": 580,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Não existe verdadeira criatividade sem o pleno conhecimento dos materiais, técnicas e custos Eng. Paulo Palha - CEO"
+    },
+    {
+     "topo": 710,
+     "altura": 953,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 9,
+     "campos": 0,
+     "texto": "JARDIM VERTICAL PORTO OFFICE PARK Projecto, instalação e manutenção: Neoturf. Sistema utili... Jardim em Ponte de Lima Projeto e obra Neoturf Neoturf É uma empresa dedicada à Arquitetura Paisagista qu"
+    },
+    {
+     "topo": 1741,
+     "altura": 376,
+     "titulo": "últimas Notícias",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "últimas Notícias Artigos Recrutamento Arquiteto/a Paisagista | 8 Julho, 2026 Estamos a recrutar Arquiteto/a Paisagista! Candidaturas para: recrutamento@neoturf.pt&nb... + info Artigos Neoturf marca pr"
+    }
+   ]
+  },
+  "pt-landlab": {
+   "url": "https://www.landlab.pt/",
+   "altura": 10351,
+   "contentor": "div#conteudo",
+   "menu": [
+    "INÍCIO",
+    "PRODUTOS",
+    "MANUAL DE SOLUÇÕES",
+    "FORMAÇÃO",
+    "NOTÍCIAS",
+    "FAQ",
+    "CONTACTOS"
+   ],
+   "menu_oculto": [
+    "INÍCIO",
+    "PRODUTOS",
+    "MANUAL DE SOLUÇÕES",
+    "FORMAÇÃO",
+    "NOTÍCIAS",
+    "FAQ",
+    "CONTACTOS"
+   ],
+   "blocos": [
+    {
+     "topo": 788,
+     "altura": 212,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "DESTAQUES NOVIDADES ACADEMIA LANDLAB | PROJETISTAS - 18 E 19 DE JANEIRO DE 2027 18 Janeiro, 2027 + Informações"
+    },
+    {
+     "topo": 1168,
+     "altura": 190,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "O objetivo da Landlab é o de disponibilizar para outros técnicos e empresas das áreas de construção e dos espaços verdes, sistemas e produtos que, comprovadamente, resolvem situações de projeto e de o"
+    },
+    {
+     "topo": 1388,
+     "altura": 384,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 10,
+     "campos": 0,
+     "texto": "Verde instantêneo! Substratos técnicos e vegetação técnica Sistema de drenagem de águas"
+    },
+    {
+     "topo": 1939,
+     "altura": 8116,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 120,
+     "campos": 0,
+     "texto": "Drainmax Green Screen LiveDivider PLUS Barreiras acústicas NoiStop Wood Documentos BIM da ZinCo Caixas de inspeção KS 6 Sistema \"Horta urbana\" PlantBox SoliDrip Milford Lancil metálico AluEdge Benefíc"
+    }
+   ]
+  },
+  "pt-likegarden": {
+   "url": "https://likegarden.pt/",
+   "altura": 5686,
+   "contentor": "div.elementor-section-wrap",
+   "menu": [
+    "QUEM SOMOS",
+    "SERVIÇOS",
+    "PORTFÓLIO",
+    "FRANCHISING",
+    "BLOG",
+    "CONTACTOS"
+   ],
+   "menu_oculto": [
+    "QUEM SOMOS",
+    "SERVIÇOS",
+    "Construção de Jardins",
+    "Manutenção de Jardins",
+    "Sistemas de Rega",
+    "Jardins de Condomínios",
+    "PORTFÓLIO",
+    "FRANCHISING",
+    "BLOG",
+    "CONTACTOS",
+    "Quem Somos",
+    "Serviços",
+    "Portfólio",
+    "Franchising",
+    "Blog",
+    "Contactos",
+    "220 992 483"
+   ],
+   "blocos": [
+    {
+     "topo": 0,
+     "altura": 1000,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Idealizamos o seu novo jardim O espaço verde dos seus sonhos é uma possibilidade. Seja na construção ou manutenção de jardins públicos ou privados, trabalhamos para tornar realidade o jardim que sempr"
+    },
+    {
+     "topo": 1000,
+     "altura": 585,
+     "titulo": "Criamos espaços verdes harmoniosos de acordo com o seu estilo",
+     "nivel": "H2",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "Criamos espaços verdes harmoniosos de acordo com o seu estilo Da paixão pela natureza, ao prazer de ver uma árvore crescer, nasce a Like Garden. A nossa equipa multidisciplinar é a escolha certa para "
+    },
+    {
+     "topo": 1585,
+     "altura": 751,
+     "titulo": "Os nossos serviços",
+     "nivel": "H2",
+     "imagens": 12,
+     "campos": 0,
+     "texto": "Os nossos serviços SERVIÇOS DE JARDINAGEM Sistemas de Rega É essencial que o seu espaço verde tenha o sistema de rega mais adequado. Na Like Garden aconselhamos-lhe o melhor sistema, de acordo com a d"
+    },
+    {
+     "topo": 2336,
+     "altura": 570,
+     "titulo": "Somos especialistas em",
+     "nivel": "H3",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Somos especialistas em Construção de jardins Na Like Garden somos especialistas em construção e manutenção de espaços verdes. Independentemente do seu tamanho e tipologia, a nossa equipa idealiza os e"
+    },
+    {
+     "topo": 2906,
+     "altura": 588,
+     "titulo": "Conheça os nossos projetos",
+     "nivel": "H2",
+     "imagens": 9,
+     "campos": 0,
+     "texto": "Conheça os nossos projetos Anterior Seguinte"
+    },
+    {
+     "topo": 3494,
+     "altura": 590,
+     "titulo": "O seu novo jardim, do planeamento à conceção",
+     "nivel": "H2",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "O seu novo jardim, do planeamento à conceção A nossa equipa envolve-se em todas as fases do projeto, aliando o conhecimento técnico aos seus desejos. O acompanhamento dos nossos especialistas, através"
+    },
+    {
+     "topo": 4084,
+     "altura": 570,
+     "titulo": "Ambientes perfeitos",
+     "nivel": "H3",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Ambientes perfeitos Qual o seu estilo? Nem todos os jardins têm de ser iguais! A verdade é que um jardim deve refletir um estilo que se enquadre no meio ambiente e ao seu gosto. Assim, na Like Garden "
+    },
+    {
+     "topo": 4654,
+     "altura": 357,
+     "titulo": "Descubra o nosso Blog",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Descubra o nosso Blog"
+    },
+    {
+     "topo": 5011,
+     "altura": 500,
+     "titulo": "Subscreva a nossa newsletter",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 5,
+     "texto": "Subscreva a nossa newsletter Li e Aceito a Política de Privacidade SABER MAIS"
+    }
+   ]
+  },
+  "ie-evergreen": {
+   "url": "https://evergreenlandscapes.ie/",
+   "altura": 4775,
+   "contentor": "div.layout-boxed",
+   "menu": [
+    "087 780 7754, (01) 493 2897",
+    "info@evergreenlandscapes.ie",
+    "Home",
+    "About",
+    "Our Services",
+    "Artificial Grass",
+    "Gallery",
+    "Contact Us"
+   ],
+   "menu_oculto": [
+    "Home",
+    "About",
+    "Our Services",
+    "Artificial Grass",
+    "Gallery",
+    "Contact Us"
+   ],
+   "blocos": [
+    {
+     "topo": 89,
+     "altura": 673,
+     "titulo": "Sponsored Display Area - Bookings are Required",
+     "nivel": "H1",
+     "imagens": 7,
+     "campos": 0,
+     "texto": "BALLYBODEN GAA CLUB AND EVERGREEN LANDSCAPES Sponsored Display Area - Bookings are Required FIND OUT MORE"
+    },
+    {
+     "topo": 821,
+     "altura": 3094,
+     "titulo": "Our Services",
+     "nivel": "H3",
+     "imagens": 31,
+     "campos": 13,
+     "texto": "Our Services Sponsored Display Area In Ballyboden GAA Club We are building a sponsored display area in Ballyboden GAA club which we are very excited about! As part of this upgrade, we will be installi"
+    },
+    {
+     "topo": 3916,
+     "altura": 413,
+     "titulo": "Get In Touch",
+     "nivel": "H3",
+     "imagens": 0,
+     "campos": 13,
+     "texto": "Get In Touch"
+    },
+    {
+     "topo": 4329,
+     "altura": 446,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Like Us on Facebook About Us We are a full-service garden design and construction company based in Dubin with over 20 years experience. Let us give your garden that 'outdoor room' feel! Our Services A"
+    }
+   ]
+  },
+  "ie-lotus": {
+   "url": "https://lotuslandscapedesign.ie/",
+   "altura": 4586,
+   "contentor": "div.page",
+   "menu": [
+    "HOME",
+    "WHO WE ARE",
+    "PORTFOLIO",
+    "CONTACT"
+   ],
+   "menu_oculto": [
+    "HOME",
+    "WHO WE ARE",
+    "PORTFOLIO",
+    "CONTACT"
+   ],
+   "blocos": [
+    {
+     "topo": 0,
+     "altura": 224,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "HOMEWHO WE AREPORTFOLIOCONTACT"
+    },
+    {
+     "topo": 224,
+     "altura": 720,
+     "titulo": "DESIGNING AWARD-WINNING GARDENS & LANDSCAPES",
+     "nivel": "H1",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "DESIGNING AWARD-WINNING GARDENS & LANDSCAPES BASED IN WICKLOW _____________________"
+    },
+    {
+     "topo": 980,
+     "altura": 572,
+     "titulo": "ABOUT US",
+     "nivel": "H2",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "ABOUT US Directed by garden designer Vyvian White, Lotus Landscape Design is a garden design and landscaping company in one. Lotus provides services that include garden design & drawings, site surveys"
+    },
+    {
+     "topo": 1552,
+     "altura": 856,
+     "titulo": "OUR AREAS OF SPECIALTY",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "OUR AREAS OF SPECIALTY GARDEN DESIGN GARDEN CONSTRUCTION GARDEN CONSULTATION"
+    },
+    {
+     "topo": 2407,
+     "altura": 753,
+     "titulo": "CLIENT TESTIMONIALS",
+     "nivel": "H2",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "CLIENT TESTIMONIALS I would highly recommend Vyvian and his team at Lotus Landscape. The attention to detail and care in their work was evident throughout the entire process, from the initial design t"
+    },
+    {
+     "topo": 3160,
+     "altura": 1208,
+     "titulo": "GET IN TOUCH",
+     "nivel": "H2",
+     "imagens": 1,
+     "campos": 6,
+     "texto": "GET IN TOUCH We would be delighted to provide you with a quote for landscaping, garden design, or garden renovation. Name (required) Email (required) Phone (required) International Afghanistan Åland I"
+    },
+    {
+     "topo": 4369,
+     "altura": 218,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Glenalla, Bahana, Enniskerry, Co. Wicklow 087 345 4605 vyvian@lotuslandscapedesign.ie Privacy PolicyCookies Setting"
+    }
+   ]
+  },
+  "ie-tully": {
+   "url": "https://www.tullylandscapes.ie/",
+   "altura": 1651,
+   "contentor": "div.container",
+   "menu": [
+    "Home",
+    "Services",
+    "Projects",
+    "Contact",
+    "Careers"
+   ],
+   "menu_oculto": [
+    "Home",
+    "Services",
+    "Projects",
+    "Contact",
+    "Careers"
+   ],
+   "blocos": [
+    {
+     "topo": 648,
+     "altura": 254,
+     "titulo": "GARDEN DESIGN",
+     "nivel": "H2",
+     "imagens": 3,
+     "campos": 0,
+     "texto": "GARDEN DESIGN GARDEN CONSTRUCTION PLANTING"
+    },
+    {
+     "topo": 902,
+     "altura": 151,
+     "titulo": "Garden design and landscaping services",
+     "nivel": "H1",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Garden design and landscaping services Tully Landscapes is one of Ireland's leading Landscaping Companies with over 40 years experience in the industry. We are based in Dublin and provide a complete r"
+    },
+    {
+     "topo": 1053,
+     "altura": 398,
+     "titulo": "Latest Projects",
+     "nivel": "H2",
+     "imagens": 3,
+     "campos": 0,
+     "texto": "Latest Projects Malahide - Dublin Road 05 December 2022 Malahide - Myra Manor 30 November 2022 Rush - Rogerstown 30 September 2022 Latest News"
+    }
+   ]
+  },
+  "uk-gardenbuilders": {
+   "url": "https://gardenbuilders.co.uk/",
+   "altura": 8287,
+   "contentor": "div#primary.uk-width-full",
+   "menu": [
+    "020 3982 7261",
+    "BOOK A FREE CONSULTATION"
+   ],
+   "menu_oculto": [
+    "Family Gardens",
+    "Contemporary Gardens",
+    "Small Gardens",
+    "Roof Gardens",
+    "Commercial",
+    "Award Winning Gardens",
+    "Water Gardens",
+    "Our Favourites",
+    "Archived Portfolio"
+   ],
+   "blocos": [
+    {
+     "topo": 0,
+     "altura": 1000,
+     "titulo": "30 Years of Award-Winning Garden Design in London",
+     "nivel": "H1",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "30 Years of Award-Winning Garden Design in London Start Planning Your 2027 Garden BOOK A FREE CONSULTATION EXPLORE MORE"
+    },
+    {
+     "topo": 1000,
+     "altura": 775,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 16,
+     "campos": 0,
+     "texto": "FAMILY GARDENS CONTEMPORARY GARDENS SMALL GARDENS ROOF GARDENS COMMERCIAL GARDENS AWARD WINNING GARDENS WATER GARDENS OUR FAVOURITES"
+    },
+    {
+     "topo": 1775,
+     "altura": 635,
+     "titulo": "A FULL GARDEN DESIGN & BUILD SERVICE.",
+     "nivel": "H2",
+     "imagens": 3,
+     "campos": 0,
+     "texto": "Everything in One Place A FULL GARDEN DESIGN & BUILD SERVICE. Locating a garden designer and a garden builder can be difficult. That’s why at Garden Builders, we offer garden design and garden buildin"
+    },
+    {
+     "topo": 2410,
+     "altura": 705,
+     "titulo": "Creating Award-winning Gardens Since 1998",
+     "nivel": "H2",
+     "imagens": 3,
+     "campos": 0,
+     "texto": "Creating Award-winning Gardens Since 1998 A HIGHLY SKILLED & TECHNICAL TEAM. We offer various; professionally crafted design packages that incorporate everything from the initial consultation and desi"
+    },
+    {
+     "topo": 3115,
+     "altura": 879,
+     "titulo": "AWARD WINNING GARDEN DESIGNERS & CONTRACTORS.",
+     "nivel": "H2",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "We Handle Everything AWARD WINNING GARDEN DESIGNERS & CONTRACTORS. Armed with an expert team of garden experts, horticulturalists, foreman and garden designers, you are in safe hands and with the know"
+    },
+    {
+     "topo": 3994,
+     "altura": 541,
+     "titulo": "AWARD WINNING GARDENS",
+     "nivel": "H2",
+     "imagens": 8,
+     "campos": 0,
+     "texto": "AWARD WINNING GARDENS CHELSEA 2022 GOLD MEDAL GOLD MEDAL GARDEN 2022 SILVER GILT CHELSEA 2021 CHELSEA GOLD MEDAL 2018"
+    },
+    {
+     "topo": 4535,
+     "altura": 578,
+     "titulo": "GARDEN DESIGN & LANDSCAPING ACCREDITATIONS & AWARDS",
+     "nivel": "H2",
+     "imagens": 23,
+     "campos": 0,
+     "texto": "GARDEN DESIGN & LANDSCAPING ACCREDITATIONS & AWARDS"
+    },
+    {
+     "topo": 5113,
+     "altura": 911,
+     "titulo": "FREQUENTLY ASKED QUESTIONS",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "FREQUENTLY ASKED QUESTIONS DO YOU WORK WITH SUSTAINABLE PRACTICES? WHAT IS THE BEST TIME OF YEAR TO LANDSCAPE A GARDEN? DO I NEED PLANNING PERMISSION FOR LANDSCAPING WORKS? WHAT AREAS DO YOU COVER? WH"
+    },
+    {
+     "topo": 6024,
+     "altura": 776,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 3,
+     "campos": 0,
+     "texto": "WHY CHOOSE THE GARDEN BUILDERS? THE TRUSTED GARDEN DESIGN COMPANY SINCE 1998 Formed in 1998, the Garden Builders specialises in the design and construction primarily of private domestic gardens, both "
+    },
+    {
+     "topo": 6870,
+     "altura": 600,
+     "titulo": "CONTACT THE GARDEN BUILDERS TODAY AND GET STARTED WITH A FREE CONSULTATION",
+     "nivel": "H2",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "GET STARTED TODAY CONTACT THE GARDEN BUILDERS TODAY AND GET STARTED WITH A FREE CONSULTATION BOOK A FREE CONSULTATION"
+    }
+   ]
+  },
+  "uk-danpearson": {
+   "url": "https://www.danpearsonstudio.com/",
+   "altura": 5383,
+   "contentor": "div.row",
+   "menu": [],
+   "menu_oculto": [
+    "Projects",
+    "Dan Pearson",
+    "Studio",
+    "Visual Journal"
+   ],
+   "blocos": [
+    {
+     "topo": 300,
+     "altura": 950,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Play Earth Park"
+    },
+    {
+     "topo": 1250,
+     "altura": 950,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Lambeth Green"
+    },
+    {
+     "topo": 2200,
+     "altura": 950,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Goodwood Art Foundation"
+    },
+    {
+     "topo": 3150,
+     "altura": 950,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Community Garden at Old Paradise Gardens"
+    },
+    {
+     "topo": 4100,
+     "altura": 950,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Delos at Sissinghurst"
+    }
+   ]
+  },
+  "uk-rollingstone": {
+   "url": "https://rollingstonelandscapes.com/",
+   "altura": 4308,
+   "contentor": "main",
+   "menu": [],
+   "menu_oculto": [
+    "Projects",
+    "Our Team",
+    "Services",
+    "Process",
+    "Awards",
+    "Books",
+    "News",
+    "Contact"
+   ],
+   "blocos": [
+    {
+     "topo": 0,
+     "altura": 1000,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "Enquire Now"
+    },
+    {
+     "topo": 1000,
+     "altura": 720,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 6,
+     "campos": 0,
+     "texto": ""
+    },
+    {
+     "topo": 1720,
+     "altura": 1022,
+     "titulo": "LATEST PROJECTS",
+     "nivel": "H3",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "LATEST PROJECTS QUIET LUXURY | NSW AMONGST THE TREES | NSW WATERSIDE LIVING | NSW FORMAL LIVING | EASTWOOD FAMILY RETREAT | NSW OLIVE GROVE | NSW MORE PROJECTS"
+    },
+    {
+     "topo": 2742,
+     "altura": 800,
+     "titulo": "Experience, Service & Value is our difference.",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Experience, Service & Value is our difference."
+    },
+    {
+     "topo": 3542,
+     "altura": 1000,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": ""
+    },
+    {
+     "topo": 3542,
+     "altura": 518,
+     "titulo": "RECENT NEWS",
+     "nivel": "H3",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "RECENT NEWS NEW PROJECT COMPLETE - QUITE LUXURY New project under way WE WON - Landscape Excellence Awards for Eastwood Project NEW PROJECT - OLIVE GROVE MORE NEWS"
+    }
+   ]
+  },
+  "us-anderson": {
+   "url": "https://www.andersonlandscape.com/",
+   "altura": 10238,
+   "contentor": "div.wpb-content-wrapper",
+   "menu": [
+    "×",
+    "Home",
+    "Services",
+    "Patios, Masonry & Hardscaping",
+    "Xeriscapes/Gardens",
+    "Outdoor Kitchen/Living",
+    "Water Features",
+    "Decks, Pergolas & Patio Covers",
+    "Artificial Turf/Hydromulch",
+    "Custom Design",
+    "Design Questionnaire",
+    "About Us",
+    "Recent Projects",
+    "Blogs",
+    "(512) 577-2345"
+   ],
+   "menu_oculto": [
+    "×",
+    "Home",
+    "Services",
+    "Patios, Masonry & Hardscaping",
+    "Xeriscapes/Gardens",
+    "Outdoor Kitchen/Living",
+    "Water Features",
+    "Decks, Pergolas & Patio Covers",
+    "Artificial Turf/Hydromulch",
+    "Custom Design",
+    "Design Questionnaire",
+    "About Us",
+    "Recent Projects",
+    "Blogs",
+    "(512) 577-2345"
+   ],
+   "blocos": [
+    {
+     "topo": 90,
+     "altura": 844,
+     "titulo": "Request For Quote",
+     "nivel": "H2",
+     "imagens": 6,
+     "campos": 17,
+     "texto": "★ 27 + Years Of Experience Outdoor living with patios, decks, shade & more Professional landscaper, design and installation contractor services See What We Offer Get My Free Quote 5.0 Request For Quot"
+    },
+    {
+     "topo": 809,
+     "altura": 275,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "Custom 3D Landscape Design See Your Dream in 3D. We perfect every detail of your landscape design in Austin TX, before the first stone is laid. Horticulture Expertise We combine horticultural expertis"
+    },
+    {
+     "topo": 1084,
+     "altura": 699,
+     "titulo": "About Anderson Landscape",
+     "nivel": "H2",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "About Anderson Landscape 26+ years of experience delivering expert landscaping that keeps your property beautiful, functional, and sustainable year-round. Anderson Landscapes is a design-build firm wi"
+    },
+    {
+     "topo": 1783,
+     "altura": 422,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "27 + Years Of Experience 500 + Custom Projects 2 Degreed Professionals 7 Times Best of Service Houzz Award"
+    },
+    {
+     "topo": 2205,
+     "altura": 531,
+     "titulo": "Austin Landscaping Built On Quality, Not Shortcuts",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Austin Landscaping Built On Quality, Not Shortcuts At Anderson Landscapes, quality is more than a slogan. It defines how we deliver Austin landscaping and outdoor living construction across Travis, Wi"
+    },
+    {
+     "topo": 2736,
+     "altura": 877,
+     "titulo": "Feature Services",
+     "nivel": "H2",
+     "imagens": 6,
+     "campos": 0,
+     "texto": "Feature Services Artificial Turf/Hydromulch Anderson Landscapes specializes in providing professional hydroseeding solutions... Decks, Pergolas & Patio Covers We offer full deck, custom fence an pavil"
+    },
+    {
+     "topo": 3613,
+     "altura": 978,
+     "titulo": "Latest Projects",
+     "nivel": "H2",
+     "imagens": 140,
+     "campos": 0,
+     "texto": "Latest Projects View Service Area Keyboard shortcuts Map data ©2026 Google, INEGI Terms Report a map error Powered by I would highly recommend Anderson for all of your landscape needs. They brought to"
+    },
+    {
+     "topo": 4591,
+     "altura": 2207,
+     "titulo": "Financing Available",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Facebook Twitter Instagram YouTube Financing Available Customer Feedback I hired Anderson Landscapes to install an irrigation system and sod in our backyard. The challenge was that I was going to be o"
+    },
+    {
+     "topo": 6797,
+     "altura": 644,
+     "titulo": "Claim My Free Consultation",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 17,
+     "texto": "Claim My Free Consultation Select Service Manonry and Hardscape Xeriscapes and Gardens Outdoor Kitchen and Living Water Features Arbors, Decks, Fencing Hydromulch Address: Austin, Texas, USA Phone: (5"
+    },
+    {
+     "topo": 7441,
+     "altura": 640,
+     "titulo": "Team Members",
+     "nivel": "H2",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "Team Members Chris Anderson Owner/President Chris Anderson Owner/President Owner/President/Project Manager Amy Office Manager/ Design & Marketing Amy Office Manager/ Design & Marketing Landscape Offic"
+    },
+    {
+     "topo": 8161,
+     "altura": 757,
+     "titulo": "austinluxurylandscapes",
+     "nivel": "H3",
+     "imagens": 9,
+     "campos": 0,
+     "texto": "austinluxurylandscapes 26 years of #landscapedesign & #landscapeconstruction here in #austintx & surrounding area. When quality is your first priority, we are the authority! Actual Anderson landscape "
+    },
+    {
+     "topo": 8917,
+     "altura": 767,
+     "titulo": "Latest News",
+     "nivel": "H2",
+     "imagens": 3,
+     "campos": 0,
+     "texto": "Latest News More Tips & News 21 DEC Patio Covers in Austin TX: Custom Shade and Screened Room Options for Central Texas Homes Summary Patio covers in Austin give you shade from intense sun,… Continue "
+    }
+   ]
+  },
+  "us-chapel": {
+   "url": "https://www.chapelvalley.com/",
+   "altura": 9635,
+   "contentor": "main.Index",
+   "menu": [
+    "ABOUT",
+    "HISTORY",
+    "LEADERSHIP TEAM",
+    "BUSINESS DEVELOPMENT",
+    "PORTFOLIO",
+    "COMMUNITY INVOLVEMENT",
+    "ASSOCIATIONS",
+    "AWARDS",
+    "BLOG",
+    "CAREERS",
+    "WHY CHAPEL VALLEY",
+    "OPEN POSITIONS",
+    "SNOW MANAGEMENT CONTRACTORS",
+    "SERVICES",
+    "LANDSCAPE MANAGEMENT",
+    "SNOW & ICE MANAGEMENT",
+    "IRRIGATION & WATER MANAGEMENT",
+    "LANDSCAPE CONSTRUCTION & INSTALLATION"
+   ],
+   "menu_oculto": [
+    "ABOUT",
+    "HISTORY",
+    "LEADERSHIP TEAM",
+    "BUSINESS DEVELOPMENT",
+    "PORTFOLIO",
+    "COMMUNITY INVOLVEMENT",
+    "ASSOCIATIONS",
+    "AWARDS",
+    "BLOG",
+    "CAREERS",
+    "WHY CHAPEL VALLEY",
+    "OPEN POSITIONS",
+    "SNOW MANAGEMENT CONTRACTORS",
+    "SERVICES",
+    "LANDSCAPE MANAGEMENT",
+    "SNOW & ICE MANAGEMENT",
+    "IRRIGATION & WATER MANAGEMENT",
+    "LANDSCAPE CONSTRUCTION & INSTALLATION"
+   ],
+   "blocos": [
+    {
+     "topo": 0,
+     "altura": 955,
+     "titulo": "PRISTINE LANDSCAPES FOR PREMIUM PROPERTIES",
+     "nivel": "H1",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "PRISTINE LANDSCAPES FOR PREMIUM PROPERTIES Increase your commercial property value REQUEST A PROPOSAL →"
+    },
+    {
+     "topo": 955,
+     "altura": 428,
+     "titulo": "If you need landscape management for your commercial property, we partner with you to tran",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "If you need landscape management for your commercial property, we partner with you to transform spaces into assets that maximize your investments and generate more revenue."
+    },
+    {
+     "topo": 1382,
+     "altura": 831,
+     "titulo": "Step 1: Schedule a complimentary conversation",
+     "nivel": "H3",
+     "imagens": 3,
+     "campos": 0,
+     "texto": "Step 1: Schedule a complimentary conversation Step 2: Watch your landscape transform Step 3: Enjoy increased property value REQUEST A PROPOSAL"
+    },
+    {
+     "topo": 2213,
+     "altura": 617,
+     "titulo": "LANDSCAPE MANAGEMENT SOLUTIONS",
+     "nivel": "H1",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "LANDSCAPE MANAGEMENT SOLUTIONS ✅ Over 50 years of experience ✅ Exceptional individual communication ✅ Diverse portfolio of satisfied partners ✅ Adhering to expectations ✅ Long-tenured employees"
+    },
+    {
+     "topo": 2830,
+     "altura": 1880,
+     "titulo": "Corporate",
+     "nivel": "H3",
+     "imagens": 9,
+     "campos": 0,
+     "texto": "Corporate Education Healthcare Hospitality Houses of Worship Multi Family Parks & Monuments Retail Estate REQUEST A PROPOSAL"
+    },
+    {
+     "topo": 4710,
+     "altura": 739,
+     "titulo": "Field Team Positions are available.",
+     "nivel": "H2",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "Field Team Positions are available. Chapel Valley is looking for field team positions for our branch locations. CLICK HERE TO GET STARTED"
+    },
+    {
+     "topo": 5449,
+     "altura": 221,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 1,
+     "campos": 0,
+     "texto": ""
+    },
+    {
+     "topo": 5670,
+     "altura": 430,
+     "titulo": "TRANSFORMING SPACES, MAXIMIZING RETURNS",
+     "nivel": "H1",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "TRANSFORMING SPACES, MAXIMIZING RETURNS"
+    },
+    {
+     "topo": 6099,
+     "altura": 641,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "FREE Download Maximizing Property Value: The Essential Guide to Commercial Landscape Management FREE DOWNLOAD"
+    },
+    {
+     "topo": 6740,
+     "altura": 540,
+     "titulo": "Aeration and overseeding are essential lawn management practices that can significantly en",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Aeration and overseeding are essential lawn management practices that can significantly enhance the health and appearance of your lawn. DOWNLOAD A QUICK GUIDE"
+    },
+    {
+     "topo": 7280,
+     "altura": 737,
+     "titulo": "RECENT BLOG ARTICLES",
+     "nivel": "H1",
+     "imagens": 4,
+     "campos": 0,
+     "texto": "RECENT BLOG ARTICLES 5 Often-Overlooked Fall Property Maintenance Issues October 27, 2026 Changing Seasons, Changing Landscape Priorities September 7, 2026 Summer to Fall Transition August 6, 2026 You"
+    },
+    {
+     "topo": 8016,
+     "altura": 927,
+     "titulo": "Jennifer F",
+     "nivel": "H3",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "Jennifer F \"Chapel Valley Landscape Company consistently delivers high-quality, reliable service. Their team is considerate, professional, and quick to address any concerns, even going above and beyon"
+    },
+    {
+     "topo": 0,
+     "altura": 1000,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "WELCOME ONE LINER STEPS SOLUTIONS BUSINESSES FIELD TEAM POSITIONS ICON TRANSFORMATION PDF DOWNLOAD AERATION AND OVERSEEDING BLOG ARTICLES TESTIMONY"
+    }
+   ]
+  },
+  "us-highlands": {
+   "url": "https://highlandslandscaping.com/",
+   "altura": 6962,
+   "contentor": "section.region",
+   "menu": [
+    "SKIP TO CONTENT",
+    "Home",
+    "Contact",
+    "(720) 884-6378",
+    "SCHEDULE A FREE ESTIMATE"
+   ],
+   "menu_oculto": [
+    "Home",
+    "About",
+    "Blog",
+    "Team",
+    "Testimonials",
+    "FAQs",
+    "Prepare For Your Estimate",
+    "Portfolio",
+    "Project Highlights",
+    "Before & After",
+    "Our Services",
+    "Landscaping",
+    "Xeriscaping",
+    "Hardscaping",
+    "Fencing",
+    "Lighting",
+    "Drainage",
+    "Irrigation"
+   ],
+   "blocos": [
+    {
+     "topo": 0,
+     "altura": 1043,
+     "titulo": "Highlands Landscaping & Fencing",
+     "nivel": "H1",
+     "imagens": 5,
+     "campos": 0,
+     "texto": "Highlands Landscaping & Fencing VOTED 3X GOLD IN THE DENVER POST’S BEST OF THE FRONT RANGE 2026 SCHEDULE A FREE ESTIMATE"
+    },
+    {
+     "topo": 1043,
+     "altura": 1482,
+     "titulo": "Providing premium landscaping since 2011",
+     "nivel": "H2",
+     "imagens": 4,
+     "campos": 2,
+     "texto": "Providing premium landscaping since 2011 Highlands Landscaping opened in 2011 and is a locally owned company in the Denver area. Our team is equipped with creative landscape designers and highly skill"
+    },
+    {
+     "topo": 2524,
+     "altura": 500,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 45,
+     "campos": 0,
+     "texto": ""
+    },
+    {
+     "topo": 3024,
+     "altura": 2057,
+     "titulo": "Enhance Your Home with Our Custom Landscaping Services",
+     "nivel": "H2",
+     "imagens": 14,
+     "campos": 0,
+     "texto": "Enhance Your Home with Our Custom Landscaping Services SEE ALL SERVICES XERISCAPING LANDSCAPING HARDSCAPING LIGHTING SOLUTIONS IRRIGATION FENCING DRAINAGE SOLUTIONS Bring Your Outdoor Vision to Life w"
+    },
+    {
+     "topo": 5082,
+     "altura": 580,
+     "titulo": "We had such a fantastic experience with Highlands Landscaping & Fencing. We found the comp",
+     "nivel": "H2",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "We had such a fantastic experience with Highlands Landscaping & Fencing. We found the company representatives and crew to communicate promptly, they showed up on time, and even came in under budget. A"
+    },
+    {
+     "topo": 5662,
+     "altura": 786,
+     "titulo": "Transform your yard into the ultimate outdoor living space, today.",
+     "nivel": "H2",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "Transform your yard into the ultimate outdoor living space, today. We’re excited to work with you, and to create a landscape that fits your lifestyle! Whether you’re looking for a small patio or a ful"
+    }
+   ]
+  },
+  "us-lifescape": {
+   "url": "https://lifescapecolorado.com/",
+   "altura": 9913,
+   "contentor": "div.entry-content",
+   "menu": [
+    "HOME",
+    "ABOUT",
+    "SERVICES",
+    "OUR WORK",
+    "NEWS",
+    "CAREERS",
+    "PAY MY BILL",
+    "CONTACT"
+   ],
+   "menu_oculto": [
+    "HOME",
+    "ABOUT",
+    "SERVICES",
+    "OUR WORK",
+    "NEWS",
+    "CAREERS",
+    "PAY MY BILL",
+    "CONTACT"
+   ],
+   "blocos": [
+    {
+     "topo": 0,
+     "altura": 950,
+     "titulo": "Landscape Architecture in Denver, CO for Luxury Outdoor Living",
+     "nivel": "H1",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "Landscape Architecture in Denver, CO for Luxury Outdoor Living LEARN MORE ABOUT LIFESCAPE COLORADO"
+    },
+    {
+     "topo": 950,
+     "altura": 444,
+     "titulo": "TRANSFORMING COLORADO LANDSCAPES WITH TIMELESS DESIGN & EXPERT CRAFTSMANSHIP",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "TRANSFORMING COLORADO LANDSCAPES WITH TIMELESS DESIGN & EXPERT CRAFTSMANSHIP Since 1976, Lifescape Colorado has been at the forefront of luxury landscape design, construction, and maintenance. Our awa"
+    },
+    {
+     "topo": 1394,
+     "altura": 1080,
+     "titulo": "",
+     "nivel": "H2",
+     "imagens": 6,
+     "campos": 0,
+     "texto": "Evergreen Estate Next slide Go to slide 1 Go to slide 2 Go to slide 3 Go to slide 4 Go to slide 5 Go to slide 6"
+    },
+    {
+     "topo": 2474,
+     "altura": 1285,
+     "titulo": "Our Denver Landscape Design Services",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Our Denver Landscape Design Services CUSTOM LANDSCAPE DESIGN BUILD We create bespoke outdoor environments that blend artistry with functionality. From lush gardens to structured hardscapes, our landsc"
+    },
+    {
+     "topo": 3759,
+     "altura": 647,
+     "titulo": "Colorado Outdoor Living Designed for Every Season",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Colorado Outdoor Living Designed for Every Season A thoughtfully designed landscape should do more than look beautiful in the summer. At Lifescape Colorado, we design outdoor living spaces around Colo"
+    },
+    {
+     "topo": 4405,
+     "altura": 1207,
+     "titulo": "Our Process",
+     "nivel": "H2",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "Our Process INITIAL ON-SITE CONSULTATION This initial discussion occurs at the project site and gives us an opportunity to listen to our clients’ vision for their landscape. We see the site and review"
+    },
+    {
+     "topo": 5613,
+     "altura": 375,
+     "titulo": "Let Our Landscape Architects Create Your Dream Landscape",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Let Our Landscape Architects Create Your Dream Landscape Ready to transform your outdoor space? Contact Lifescape Colorado today to schedule a consultation. Let’s build something extraordinary togethe"
+    },
+    {
+     "topo": 5988,
+     "altura": 1400,
+     "titulo": "Award-Winning Landscape Excellence",
+     "nivel": "H2",
+     "imagens": 7,
+     "campos": 0,
+     "texto": "Award-Winning Landscape Excellence Lifescape has been recognized as a leader in the landscaping industry, receiving regional and national awards for landscape design, construction, and property care. "
+    },
+    {
+     "topo": 7388,
+     "altura": 435,
+     "titulo": "Career Opportunities with Lifescape",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "Career Opportunities with Lifescape Lifescape Colorado, a respected Denver-based company specializing in landscape design, construction, and property maintenance, provides diverse career paths such as"
+    },
+    {
+     "topo": 7822,
+     "altura": 1063,
+     "titulo": "Landscaping Tips",
+     "nivel": "H2",
+     "imagens": 3,
+     "campos": 0,
+     "texto": "Landscaping Tips HOW TO INSULATE OUTDOOR STRUCTURES AND EQUIPMENT FOR WINTER As winter approaches and temperatures plummet, outdoor structures and equipment face the harsh reality of freezing conditio"
+    },
+    {
+     "topo": 8886,
+     "altura": 360,
+     "titulo": "Accreditation & Affiliations",
+     "nivel": "H2",
+     "imagens": 7,
+     "campos": 0,
+     "texto": "Accreditation & Affiliations"
+    }
+   ]
+  },
+  "nosso-main": {
+   "url": "https://nunosantos.info/",
+   "altura": 3606,
+   "contentor": "main#top",
+   "menu": [
+    "WhatsApp"
+   ],
+   "menu_oculto": [],
+   "blocos": [
+    {
+     "topo": 69,
+     "altura": 860,
+     "titulo": "We look after gardens in the eastern Algarve.",
+     "nivel": "H1",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "TAVIRA · EASTERN ALGARVE CAROB CLEARED AND UNDERPLANTED We look after gardens in the eastern Algarve. Pruning, planting, clearing and regular maintenance, from Vila Real de Santo António to Faro. Many"
+    },
+    {
+     "topo": 929,
+     "altura": 534,
+     "titulo": "WHAT WE DO",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "WHAT WE DO Regular maintenance Pruning, weeding, irrigation checks, clearing and taking the green waste away. Weekly, fortnightly or monthly — whatever the garden needs. Planting Olive, carob, citrus,"
+    },
+    {
+     "topo": 1463,
+     "altura": 531,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "New terrace bed, planted and irrigated Eastern Algarve"
+    },
+    {
+     "topo": 1994,
+     "altura": 788,
+     "titulo": "A small team, the same faces each visit.",
+     "nivel": "H2",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "Olive pruned and shaped Tavira HOW WE WORK A small team, the same faces each visit. We come and see the garden before quoting, so the price is based on the actual work and not a guess. After that it's"
+    },
+    {
+     "topo": 2782,
+     "altura": 518,
+     "titulo": "Ask for a quote.",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "GET IN TOUCH Ask for a quote. Send a message on WhatsApp or by email and we'll come and look at the garden. No charge for the visit. WhatsApp Email +351 938 586 285 · landscaping@nunosantos.info 01 Wh"
+    },
+    {
+     "topo": 3300,
+     "altura": 305,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "NUNO SANTOS Garden care and maintenance, based in Tavira, Algarve. CONTACT +351 938 586 285 landscaping@nunosantos.info AREA Vila Real de Santo António, Castro Marim, Tavira, Olhão and Faro. © 2026 Nu"
+    }
+   ]
+  },
+  "nosso-pr9": {
+   "url": "http://127.0.0.1:8731/pr9/index.html",
+   "altura": 3568,
+   "contentor": "main#top",
+   "menu": [
+    "Português",
+    "WhatsApp"
+   ],
+   "menu_oculto": [],
+   "blocos": [
+    {
+     "topo": 69,
+     "altura": 860,
+     "titulo": "We look after gardens in the eastern Algarve.",
+     "nivel": "H1",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "TAVIRA · EASTERN ALGARVE CAROB CLEARED AND PRUNED We look after gardens in the eastern Algarve. Pruning, planting, clearing and regular maintenance, from Vila Real de Santo António to Faro. Many of th"
+    },
+    {
+     "topo": 929,
+     "altura": 534,
+     "titulo": "WHAT WE DO",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "WHAT WE DO Regular maintenance Pruning, weeding, irrigation checks, clearing and taking the green waste away. Weekly, fortnightly or monthly — whatever the garden needs. Planting Olive, carob, citrus,"
+    },
+    {
+     "topo": 1463,
+     "altura": 531,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "New terrace bed, planted and irrigated Eastern Algarve"
+    },
+    {
+     "topo": 1994,
+     "altura": 788,
+     "titulo": "A small team, the same faces each visit.",
+     "nivel": "H2",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "Olive pruned and shaped Tavira HOW WE WORK A small team, the same faces each visit. We come and see the garden before quoting, so the price is based on the actual work and not a guess. After that it's"
+    },
+    {
+     "topo": 2782,
+     "altura": 480,
+     "titulo": "Ask for a quote.",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "GET IN TOUCH Ask for a quote. Send a message on WhatsApp or by email and we'll come and look at the garden. No charge for the visit. WhatsApp +351 938 586 285 Email 01 Where the garden is 02 Roughly h"
+    },
+    {
+     "topo": 3262,
+     "altura": 305,
+     "titulo": "NUNO SANTOS LANDSCAPING",
+     "nivel": "H3",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "NUNO SANTOS LANDSCAPING Garden care and maintenance, based in Tavira, Algarve. CONTACT +351 938 586 285 landscaping@nunosantos.info AREA Vila Real de Santo António, Castro Marim, Tavira, Olhão and Far"
+    }
+   ]
+  },
+  "nosso-redesenho": {
+   "url": "http://127.0.0.1:8731/redes/index.html",
+   "altura": 5402,
+   "contentor": "main#main",
+   "menu": [
+    "PORTUGUÊS",
+    "WhatsApp"
+   ],
+   "menu_oculto": [],
+   "blocos": [
+    {
+     "topo": 67,
+     "altura": 939,
+     "titulo": "Your garden keeps growing while you are away.",
+     "nivel": "H1",
+     "imagens": 2,
+     "campos": 0,
+     "texto": "GARDEN CARE · EASTERN ALGARVE CAROB CLEARED AND PRUNED · TAVIRA Your garden keeps growing while you are away. Pruning, planting, clearing and regular upkeep, from Vila Real de Santo António to Faro. M"
+    },
+    {
+     "topo": 1067,
+     "altura": 1665,
+     "titulo": "If you are away, this happens anyway.",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "01 — THE YEAR If you are away, this happens anyway. Here is the year as your garden runs it, and what we do in each part of it. The month you are reading this in is marked. Winter DEC JAN FEB HAPPENIN"
+    },
+    {
+     "topo": 2732,
+     "altura": 776,
+     "titulo": "Three kinds of job.",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "02 — THE WORK Three kinds of job. Most gardens need the first one. The other two happen when something changes. 01 Regular upkeep Pruning, weeding, irrigation checks, clearing and green-waste removal."
+    },
+    {
+     "topo": 3508,
+     "altura": 498,
+     "titulo": "",
+     "nivel": "",
+     "imagens": 1,
+     "campos": 0,
+     "texto": "03 — HOW WE PRICE We look at the garden before we price it. The number comes from the work in front of us, not from an estimate made at a distance. Then we agree what needs doing, how often, and we gr"
+    },
+    {
+     "topo": 4006,
+     "altura": 671,
+     "titulo": "Three steps, and the first one is a message.",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "04 — GETTING STARTED Three steps, and the first one is a message. Tell us about your garden A WhatsApp message with the town and a photo or two is enough to start. We come and look We walk the garden "
+    },
+    {
+     "topo": 4677,
+     "altura": 519,
+     "titulo": "Tell us about your garden.",
+     "nivel": "H2",
+     "imagens": 0,
+     "campos": 0,
+     "texto": "GET IN TOUCH Tell us about your garden. Send the town and what the garden needs. A photo helps. We answer in Portuguese or English, whichever you write in. +351 938 586 285 landscaping@nunosantos.info"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1335" viewBox="0 0 1280 1335">
+<rect width="1280" height="1335" fill="#fbfbf8"/>
+<text x="64" y="86" font-family='"Playfair Display", Georgia, serif' font-size="42" fill="#212427" font-weight="500" text-anchor="start" letter-spacing="0">A ordem por que as páginas se montam</text>
+<text x="64" y="124" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#5f6562" font-weight="600" text-anchor="start" letter-spacing="1.6">ESTRUTURA E NAVEGAÇÃO  ·  31 DE DEZEMBRO DE 2026</text>
+<line x1="64" y1="150" x2="1216" y2="150" stroke="#dee1da"/>
+<text x="64" y="186" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="17" fill="#5f6562" font-weight="400" text-anchor="start" letter-spacing="0">16 páginas iniciais abertas no Chromium, descidas até ao fim, e a sequência de blocos lida do contentor</text>
+<text x="64" y="212" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="17" fill="#5f6562" font-weight="400" text-anchor="start" letter-spacing="0">que de facto empilha a página. Cada bloco classificado à mão pelo que faz.</text>
+<text x="64" y="288" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#212427" font-weight="700" text-anchor="start" letter-spacing="1.4">ONDE CADA TIPO DE BLOCO COSTUMA ESTAR, E QUANTAS PÁGINAS O TÊM</text>
+<line x1="120" y1="396" x2="1140" y2="396" stroke="#dee1da" stroke-width="2"/>
+<circle cx="304" cy="396" r="24" fill="#447752" stroke="#2f5339" stroke-width="1"/>
+<text x="303.6" y="350.1" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="15" fill="#212427" font-weight="600" text-anchor="middle" letter-spacing="0">Abertura</text>
+<text x="303.6" y="332.1" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="12" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">13/16</text>
+<circle cx="579" cy="396" r="24" fill="#447752" stroke="#2f5339" stroke-width="1"/>
+<text x="579.0" y="451.9" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="15" fill="#212427" font-weight="600" text-anchor="middle" letter-spacing="0">Serviços</text>
+<text x="579.0" y="469.9" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="12" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">13/16</text>
+<circle cx="610" cy="396" r="11" fill="#ffffff" stroke="#2f5339" stroke-width="2"/>
+<text x="609.6" y="363.1" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="15" fill="#212427" font-weight="600" text-anchor="middle" letter-spacing="0">Como trabalham</text>
+<text x="609.6" y="345.1" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="12" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">3/16</text>
+<circle cx="630" cy="396" r="24" fill="#447752" stroke="#2f5339" stroke-width="1"/>
+<path d="M 630 420 L 703 436" stroke="#dee1da" stroke-width="1" fill="none"/>
+<text x="703.0" y="451.9" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="15" fill="#212427" font-weight="600" text-anchor="middle" letter-spacing="0">Quem somos</text>
+<text x="703.0" y="469.9" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="12" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">13/16</text>
+<circle cx="742" cy="396" r="25" fill="#447752" stroke="#2f5339" stroke-width="1"/>
+<path d="M 742 371 L 754 359" stroke="#dee1da" stroke-width="1" fill="none"/>
+<text x="753.6" y="348.8" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="15" fill="#212427" font-weight="600" text-anchor="middle" letter-spacing="0">Trabalhos</text>
+<text x="753.6" y="330.8" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="12" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">14/16</text>
+<circle cx="895" cy="396" r="15" fill="#ffffff" stroke="#2f5339" stroke-width="2"/>
+<text x="895.2" y="442.8" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="15" fill="#212427" font-weight="600" text-anchor="middle" letter-spacing="0">Prova</text>
+<text x="895.2" y="460.8" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="12" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">6/16</text>
+<circle cx="956" cy="396" r="19" fill="#447752" stroke="#2f5339" stroke-width="1"/>
+<text x="956.4" y="355.3" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="15" fill="#212427" font-weight="600" text-anchor="middle" letter-spacing="0">Contacto</text>
+<text x="956.4" y="337.3" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="12" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">9/16</text>
+<circle cx="1058" cy="396" r="15" fill="#ffffff" stroke="#2f5339" stroke-width="2"/>
+<text x="1058.4" y="442.8" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="15" fill="#212427" font-weight="600" text-anchor="middle" letter-spacing="0">Blogue</text>
+<text x="1058.4" y="460.8" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="12" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">6/16</text>
+<text x="64" y="401" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="12" fill="#5f6562" font-weight="400" text-anchor="end" letter-spacing="0">topo</text>
+<text x="1154" y="401" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="12" fill="#5f6562" font-weight="400" text-anchor="start" letter-spacing="0">fim</text>
+<text x="64" y="520" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#5f6562" font-weight="400" text-anchor="start" letter-spacing="0">Círculo cheio: mais de metade das páginas tem. Círculo vazio: menos de metade.</text>
+<text x="64" y="564" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#212427" font-weight="700" text-anchor="start" letter-spacing="1.4">AS NOSSAS TRÊS VERSÕES, MEDIDAS COM A MESMA RÉGUA</text>
+<text x="64" y="632" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="16" fill="#212427" font-weight="600" text-anchor="start" letter-spacing="0">nunosantos.info — no ar hoje</text>
+<rect x="420" y="610" width="78" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="458.8" y="639" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Abertura</text>
+<rect x="508" y="610" width="78" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="546.4" y="639" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Serviços</text>
+<rect x="595" y="610" width="127" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="658.6" y="639" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Uma fotografia</text>
+<rect x="732" y="610" width="143" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="803.6" y="639" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Como trabalhamos</text>
+<rect x="885" y="610" width="78" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="924.0" y="639" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Contacto</text>
+<text x="64" y="708" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="16" fill="#212427" font-weight="600" text-anchor="start" letter-spacing="0">PR #9 — por integrar</text>
+<rect x="420" y="686" width="78" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="458.8" y="715" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Abertura</text>
+<rect x="508" y="686" width="78" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="546.4" y="715" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Serviços</text>
+<rect x="595" y="686" width="127" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="658.6" y="715" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Uma fotografia</text>
+<rect x="732" y="686" width="143" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="803.6" y="715" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Como trabalhamos</text>
+<rect x="885" y="686" width="78" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="924.0" y="715" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Contacto</text>
+<text x="64" y="784" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="16" fill="#212427" font-weight="600" text-anchor="start" letter-spacing="0">PR #31 — o redesenho</text>
+<rect x="420" y="762" width="78" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="458.8" y="791" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Abertura</text>
+<rect x="508" y="762" width="135" height="46" rx="3" fill="#e2ecdd" stroke="#2f5339"/>
+<text x="575.1" y="791" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">O ano do jardim</text>
+<rect x="653" y="762" width="78" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="691.4" y="791" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Serviços</text>
+<rect x="740" y="762" width="110" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="795.4000000000001" y="791" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Como orçamos</text>
+<rect x="861" y="762" width="102" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="911.7" y="791" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Três passos</text>
+<rect x="973" y="762" width="53" height="46" rx="3" fill="#ffffff" stroke="#8c4a3f" stroke-dasharray="4 3"/>
+<text x="999.3" y="791" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#5f6562" font-weight="500" text-anchor="middle" letter-spacing="0">Prova</text>
+<rect x="1036" y="762" width="78" height="46" rx="3" fill="#eef3ee" stroke="#dee1da"/>
+<text x="1074.6" y="791" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13.5" fill="#212427" font-weight="500" text-anchor="middle" letter-spacing="0">Contacto</text>
+<rect x="64" y="844" width="1152" height="128" rx="3" fill="#eef3ee"/>
+<text x="88" y="878" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="12" fill="#2f5339" font-weight="700" text-anchor="start" letter-spacing="1.4">O BLOCO QUE NENHUMA DAS TRÊS VERSÕES TEM</text>
+<text x="88" y="916" font-family='"Playfair Display", Georgia, serif' font-size="21" fill="#212427" font-weight="500" text-anchor="start" letter-spacing="0">«Quem somos» — um bloco próprio a dizer quem é o negócio. 13 das 16 têm.</text>
+<text x="88" y="948" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="15" fill="#5f6562" font-weight="400" text-anchor="start" letter-spacing="0">Nós temos uma frase sobre isso dentro do bloco «Como trabalhamos». Nenhuma das três lhe dá um bloco.</text>
+<text x="64" y="1020" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#212427" font-weight="700" text-anchor="start" letter-spacing="1.4">O MENU: AS PALAVRAS, E QUANTOS DOS 16 MENUS AS USAM</text>
+<rect x="64" y="1060" width="150" height="74" rx="3" fill="#ffffff" stroke="#dee1da"/>
+<text x="139.0" y="1092" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="26" fill="#2f5339" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<text x="139.0" y="1116" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">Contacto</text>
+<rect x="226" y="1060" width="150" height="74" rx="3" fill="#ffffff" stroke="#dee1da"/>
+<text x="301.0" y="1092" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="26" fill="#2f5339" font-weight="600" text-anchor="middle" letter-spacing="0">11</text>
+<text x="301.0" y="1116" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">Trabalhos</text>
+<rect x="388" y="1060" width="150" height="74" rx="3" fill="#ffffff" stroke="#dee1da"/>
+<text x="463.0" y="1092" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="26" fill="#2f5339" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="463.0" y="1116" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">Início</text>
+<rect x="550" y="1060" width="150" height="74" rx="3" fill="#ffffff" stroke="#dee1da"/>
+<text x="625.0" y="1092" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="26" fill="#2f5339" font-weight="600" text-anchor="middle" letter-spacing="0">10</text>
+<text x="625.0" y="1116" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">Serviços</text>
+<rect x="712" y="1060" width="150" height="74" rx="3" fill="#ffffff" stroke="#dee1da"/>
+<text x="787.0" y="1092" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="26" fill="#2f5339" font-weight="600" text-anchor="middle" letter-spacing="0">7</text>
+<text x="787.0" y="1116" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">Quem somos</text>
+<rect x="874" y="1060" width="150" height="74" rx="3" fill="#ffffff" stroke="#dee1da"/>
+<text x="949.0" y="1092" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="26" fill="#2f5339" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<text x="949.0" y="1116" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#5f6562" font-weight="400" text-anchor="middle" letter-spacing="0">Blogue</text>
+<text x="64" y="1164" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="16" fill="#212427" font-weight="500" text-anchor="start" letter-spacing="0">O nosso menu tem um item: «WhatsApp». É o único da amostra que é uma acção e não um destino.</text>
+<text x="64" y="1190" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="15" fill="#5f6562" font-weight="400" text-anchor="start" letter-spacing="0">Quatro dos dezasseis escondem o menu atrás de um botão — à primeira leitura pareciam não ter nenhum.</text>
+<line x1="64" y1="1261" x2="1216" y2="1261" stroke="#dee1da"/>
+<text x="64" y="1291" font-family='Archivo, Inter, "Helvetica Neue", Arial, sans-serif' font-size="13" fill="#5f6562" font-weight="400" text-anchor="start" letter-spacing="0">nunosantos.info  ·  pesquisa do dia  ·  16 páginas iniciais; a Landlab foi excluída por ser catálogo de fornecedor</text>
+</svg>
