@@ -1,0 +1,289 @@
+{
+ "medido_em": "2027-01-01",
+ "metodo": "pagina separada em title, meta description, h1, h2h3, alt, corpo e rodape; rodape descontado do corpo; acentos normalizados; Tavira descontado de Cabanas de Tavira e Luz de Tavira",
+ "cidade_propria_por_zona": {
+  "anderson": {
+   "titulo": [
+    "Austin"
+   ],
+   "h1": [],
+   "descricao": [
+    "Austin"
+   ],
+   "url": []
+  },
+  "chapel": {
+   "titulo": [],
+   "h1": [],
+   "descricao": [],
+   "url": []
+  },
+  "danpearson": {
+   "titulo": [],
+   "h1": [],
+   "descricao": [],
+   "url": []
+  },
+  "evergreen": {
+   "titulo": [
+    "Dublin"
+   ],
+   "h1": [],
+   "descricao": [
+    "Dublin"
+   ],
+   "url": []
+  },
+  "gardenbuild": {
+   "titulo": [
+    "London"
+   ],
+   "h1": [
+    "London"
+   ],
+   "descricao": [
+    "London"
+   ],
+   "url": []
+  },
+  "gardenerco": {
+   "titulo": [
+    "Algarve"
+   ],
+   "h1": [],
+   "descricao": [],
+   "url": []
+  },
+  "highlands": {
+   "titulo": [
+    "Denver"
+   ],
+   "h1": [],
+   "descricao": [
+    "Denver"
+   ],
+   "url": []
+  },
+  "jardimvista": {
+   "titulo": [
+    "Algarve",
+    "Lisboa"
+   ],
+   "h1": [],
+   "descricao": [
+    "Algarve"
+   ],
+   "url": []
+  },
+  "landlab": {
+   "titulo": [],
+   "h1": [],
+   "descricao": [],
+   "url": []
+  },
+  "lifescape": {
+   "titulo": [
+    "Denver"
+   ],
+   "h1": [
+    "Denver"
+   ],
+   "descricao": [
+    "Denver",
+    "Colorado"
+   ],
+   "url": [
+    "Colorado"
+   ]
+  },
+  "likegarden": {
+   "titulo": [],
+   "h1": [],
+   "descricao": [],
+   "url": []
+  },
+  "lotus": {
+   "titulo": [],
+   "h1": [],
+   "descricao": [],
+   "url": []
+  },
+  "neoturf": {
+   "titulo": [],
+   "h1": [],
+   "descricao": [],
+   "url": []
+  },
+  "nunosantos": {
+   "titulo": [
+    "Algarve"
+   ],
+   "h1": [
+    "Algarve"
+   ],
+   "descricao": [
+    "Tavira"
+   ],
+   "url": []
+  },
+  "rollingstone": {
+   "titulo": [
+    "Sydney"
+   ],
+   "h1": [],
+   "descricao": [],
+   "url": []
+  },
+  "taviraserv": {
+   "titulo": [],
+   "h1": [
+    "Tavira"
+   ],
+   "descricao": [
+    "Tavira"
+   ],
+   "url": [
+    "Tavira"
+   ]
+  },
+  "tully": {
+   "titulo": [],
+   "h1": [],
+   "descricao": [
+    "Ireland"
+   ],
+   "url": []
+  }
+ },
+ "sotavento": {
+  "anderson": {},
+  "chapel": {},
+  "danpearson": {},
+  "evergreen": {},
+  "gardenbuild": {},
+  "gardenerco": {
+   "Tavira": {
+    "corpo": 1
+   },
+   "Algarve": {
+    "titulo": 1,
+    "corpo": 1
+   },
+   "Sotavento": {
+    "corpo": 2
+   }
+  },
+  "highlands": {},
+  "jardimvista": {
+   "Algarve": {
+    "titulo": 1,
+    "descricao": 1,
+    "corpo": 2
+   }
+  },
+  "landlab": {},
+  "lifescape": {},
+  "likegarden": {},
+  "lotus": {},
+  "neoturf": {},
+  "nunosantos": {
+   "Vila Real de Santo António": {
+    "descricao": 1,
+    "corpo": 1,
+    "rodape": 1
+   },
+   "Castro Marim": {
+    "rodape": 1
+   },
+   "Tavira": {
+    "descricao": 1,
+    "alt": 2,
+    "corpo": 2,
+    "rodape": 2
+   },
+   "Olhão": {
+    "rodape": 1
+   },
+   "Faro": {
+    "descricao": 1,
+    "corpo": 1,
+    "rodape": 1
+   },
+   "Algarve": {
+    "titulo": 1,
+    "h1": 1,
+    "corpo": 4,
+    "rodape": 1
+   }
+  },
+  "rollingstone": {},
+  "taviraserv": {
+   "Cabanas de Tavira": {
+    "corpo": 3
+   },
+   "Tavira": {
+    "descricao": 1,
+    "h1": 1,
+    "h2h3": 1,
+    "alt": 4,
+    "corpo": 30
+   },
+   "Santa Luzia": {
+    "descricao": 1,
+    "corpo": 4
+   },
+   "Luz de Tavira": {
+    "corpo": 4
+   },
+   "Santo Estêvão": {
+    "corpo": 3
+   },
+   "Conceição": {
+    "corpo": 2
+   },
+   "Algarve": {
+    "alt": 5,
+    "corpo": 4
+   }
+  },
+  "tully": {}
+ },
+ "titulos": {
+  "anderson": "Austin Landscaping & Landscape Design | Anderson Landscapes",
+  "chapel": "Chapel Valley",
+  "danpearson": "home - Dan Pearson Studio",
+  "evergreen": "Landscape Design & Construction Dublin | Garden Design & Construction",
+  "gardenbuild": "Garden Design in London The Garden Builders Landscape Design",
+  "gardenerco": "The Gardener & Company – Manutenção de Jardins no Algarve",
+  "highlands": "Denver Landscaping Company – Highlands Landscaping",
+  "jardimvista": "Jardim Vista – Excellence in Landscaping – Algarve, Lisboa, Dubai",
+  "landlab": "Landlab",
+  "lifescape": "Landscape Architecture Denver CO | Luxury Outdoor Living Experts",
+  "likegarden": "Construção e Manutenção de Jardins | Like Garden | likegarden.pt",
+  "lotus": "Home",
+  "neoturf": "Neoturf",
+  "nunosantos": "Nuno Santos — Garden care in the eastern Algarve",
+  "rollingstone": "Rolling Stone Landscapes | Best Sydney Landscapers",
+  "taviraserv": "Home & Property Services | Cleaning, Plumbing, Pools & More",
+  "tully": "Tully Landscapes | Landscaping & Garden Design Services"
+ },
+ "descricoes": {
+  "anderson": "Looking for landscapers in Austin, TX? Anderson Landscapes offers custom 3D landscape design, patios, outdoor kitchens & xeriscapes. 27+ years. Free quote.",
+  "chapel": "",
+  "danpearson": "Dan Pearson Studio -",
+  "evergreen": "We are a landscaping company that provide garden design and construction services in the greater Dublin area. Call today on 01 493 2897.",
+  "gardenbuild": "We design and build award winning landscaped gardens, contemporary gardens, small city gardens, roof terraces, beautiful gardens in London.",
+  "gardenerco": "",
+  "highlands": "Highlands Landscaping is a Denver Landscaping company offering installation of flagstone patios, sprinkler systems, pavers, retaining walls, and more.",
+  "jardimvista": "The Jardim Vista homepage highlights its expertise and experience in landscaping, garden design, creation, and maintenance. It introduces the company’s origins in the Algarve, Portugal, under founder Richard Westcott, and its global project portfolio. The page emphasises the philosophy of gardens as outdoor living spaces and showcases a range of styles, reflecting Jardim Vista’s commitment to quality, creativity, and sustainability, appealing to those seeking exceptional landscape solutions",
+  "landlab": "A Landlab surge em 2008, fruto do trabalho de pesquisa mundial e de projetos e obras de vários técnicos ligados Ã construção sustentável, aos espaços verdes, Ã Arquitetura e Ã Arquitetura Paisagista.",
+  "lifescape": "Award-winning landscape architecture in Denver, CO. We design and build luxury outdoor living spaces tailored to Colorado homes.",
+  "likegarden": "Somos a empresa certa para dar vida ao seu jardim de sonho! Contrate-nos para a Construção e Manutenção dos seus jardins!",
+  "lotus": "",
+  "neoturf": "A Neoturf disponibiliza serviços de consultoria / projecto, construção / instalação, e manutenção, perfeitamente adaptáveis ás necessidades dos nossos clientes.",
+  "nunosantos": "Pruning, planting, clearing and regular garden maintenance between Vila Real de Santo António and Faro. Based in Tavira. English spoken.",
+  "rollingstone": "At Rolling Stone Landscapes we believe beautiful spaces start with thoughtful design, the selections of quality materials, plant life, and implemented by a skilled team who are connected to the visions of each project.",
+  "taviraserv": "One trusted local network for plumbing, cleaning, pool care, repairs & more in Tavira, Cabanas and Santa Luzia. English speakers, Local experts.",
+  "tully": "Tully Landscapes is one of Ireland"
+ }
+}

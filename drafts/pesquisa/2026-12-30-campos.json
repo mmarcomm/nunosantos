@@ -1,0 +1,1441 @@
+{
+ "medido_em": "2026-12-30",
+ "metodo": "DOM lido com Chromium, iframes incluidos, desduplicado por nome de campo; so campos visiveis no primeiro ecra",
+ "classificacao": {
+  "nome": {
+   "pede": 13,
+   "obrig": 11,
+   "oculto": 0
+  },
+  "email": {
+   "pede": 13,
+   "obrig": 12,
+   "oculto": 0
+  },
+  "telefone": {
+   "pede": 11,
+   "obrig": 9,
+   "oculto": 0
+  },
+  "onde": {
+   "pede": 10,
+   "obrig": 6,
+   "oculto": 1
+  },
+  "trabalho": {
+   "pede": 8,
+   "obrig": 2,
+   "oculto": 0
+  },
+  "orcamento": {
+   "pede": 4,
+   "obrig": 1,
+   "oculto": 1
+  },
+  "prazo": {
+   "pede": 1,
+   "obrig": 1,
+   "oculto": 0
+  },
+  "como_soube": {
+   "pede": 4,
+   "obrig": 3,
+   "oculto": 0
+  },
+  "fotos": {
+   "pede": 3,
+   "obrig": 0,
+   "oculto": 0
+  },
+  "mensagem": {
+   "pede": 13,
+   "obrig": 3,
+   "oculto": 1
+  }
+ },
+ "por_negocio": {
+  "Jardim Vista (Algarve)": {
+   "nome": "*",
+   "email": "*",
+   "telefone": "*",
+   "onde": "x",
+   "mensagem": "x"
+  },
+  "Tavira Services (Algarve)": {
+   "nome": "*",
+   "email": "*",
+   "telefone": "*",
+   "onde": "*",
+   "mensagem": "x"
+  },
+  "The Gardener & Co (Algarve)": {
+   "nome": "*",
+   "email": "*",
+   "trabalho": "x",
+   "mensagem": "x"
+  },
+  "Landlab (Porto)": {
+   "nome": "*",
+   "email": "*",
+   "telefone": "*",
+   "onde": "o",
+   "trabalho": "*",
+   "mensagem": "*"
+  },
+  "Like Garden (Portugal)": {
+   "nome": "*",
+   "email": "*",
+   "mensagem": "x"
+  },
+  "Evergreen (Dublin)": {
+   "nome": "*",
+   "email": "*",
+   "telefone": "x",
+   "mensagem": "*"
+  },
+  "Lotus (Dublin)": {
+   "nome": "x",
+   "email": "x",
+   "telefone": "x",
+   "onde": "x",
+   "mensagem": "x"
+  },
+  "Tully (Dublin)": {
+   "nome": "*",
+   "email": "*",
+   "telefone": "*",
+   "onde": "*",
+   "trabalho": "x",
+   "orcamento": "x",
+   "como_soube": "x",
+   "fotos": "x",
+   "mensagem": "o"
+  },
+  "Rolling Stone (UK/AU)": {
+   "nome": "*",
+   "email": "*",
+   "telefone": "*",
+   "onde": "*",
+   "trabalho": "x",
+   "orcamento": "*",
+   "prazo": "*",
+   "como_soube": "*",
+   "mensagem": "x"
+  },
+  "Anderson (Austin)": {
+   "nome": "*",
+   "email": "*",
+   "telefone": "*",
+   "onde": "*",
+   "trabalho": "x",
+   "orcamento": "o",
+   "mensagem": "x"
+  },
+  "Chapel Valley (Maryland)": {
+   "nome": "*",
+   "email": "*",
+   "telefone": "*",
+   "onde": "*",
+   "trabalho": "x",
+   "fotos": "x",
+   "mensagem": "x"
+  },
+  "Highlands (Denver)": {
+   "nome": "*",
+   "email": "*",
+   "telefone": "*",
+   "onde": "*",
+   "trabalho": "x",
+   "orcamento": "x",
+   "como_soube": "*",
+   "fotos": "x",
+   "mensagem": "*"
+  },
+  "Lifescape (Denver)": {
+   "nome": "x",
+   "email": "*",
+   "telefone": "*",
+   "onde": "x",
+   "trabalho": "*",
+   "como_soube": "*",
+   "mensagem": "x"
+  }
+ },
+ "sem_formulario": [
+  "Nuno Santos (Algarve)",
+  "Neoturf (Porto)",
+  "Garden Builders (Londres)",
+  "Dan Pearson Studio (Londres)"
+ ],
+ "campos_lidos": {
+  "alg-jardimvista": {
+   "url": "https://jardimvista.com/contacts/",
+   "visiveis": [
+    {
+     "tipo": "text",
+     "nome": "nome",
+     "etiqueta": "Name*",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "clientemail",
+     "etiqueta": "Email:*",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "telefone",
+     "etiqueta": "Phone:*",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "country",
+     "etiqueta": "Country",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "textarea",
+     "nome": "Mensagem",
+     "etiqueta": "Message:*",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "enews[]",
+     "etiqueta": "Message:*",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "acceptance-rgpd",
+     "etiqueta": "I consent Jardim Vista to collect my data.",
+     "obrigatorio": false,
+     "opcoes": []
+    }
+   ],
+   "ocultos": [
+    {
+     "tipo": "checkbox",
+     "nome": "ckySwitchfunctional",
+     "etiqueta": "Enable Functional"
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "ckySwitchanalytics",
+     "etiqueta": "Enable Analytics"
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "ckySwitchperformance",
+     "etiqueta": "Enable Performance"
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "ckySwitchother",
+     "etiqueta": "Enable Uncategorized"
+    }
+   ]
+  },
+  "alg-landhouses": {
+   "url": "https://www.landandhousesalgarve.com/contact_us.aspx",
+   "visiveis": [
+    {
+     "tipo": "select-one",
+     "nome": "idPType",
+     "etiqueta": "All Property Types",
+     "obrigatorio": false,
+     "opcoes": [
+      "All Property Types",
+      "Villa",
+      "Townhouse",
+      "Apartment",
+      "Building Land",
+      "Commercial",
+      "Special Properties"
+     ]
+    },
+    {
+     "tipo": "select-one",
+     "nome": "idAlgarve",
+     "etiqueta": "All Areas",
+     "obrigatorio": false,
+     "opcoes": [
+      "All Areas",
+      "Western Algarve",
+      "Central Algarve",
+      "Eastern Algarve",
+      "Alentejo"
+     ]
+    },
+    {
+     "tipo": "select-one",
+     "nome": "idLocation",
+     "etiqueta": "All Locations",
+     "obrigatorio": false,
+     "opcoes": [
+      "All Locations",
+      "North Alentejo",
+      "S. Alentejo"
+     ]
+    },
+    {
+     "tipo": "select-one",
+     "nome": "idPrice",
+     "etiqueta": "All Prices",
+     "obrigatorio": false,
+     "opcoes": [
+      "All Prices",
+      "Up to €200.000",
+      "€200.000 - €400.000",
+      "€400.000 - €700.000",
+      "€700.000 - €1.000.000",
+      "Over €1.000.000"
+     ]
+    },
+    {
+     "tipo": "text",
+     "nome": "contNameTxt",
+     "etiqueta": "",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "contAdr",
+     "etiqueta": "",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "contCity",
+     "etiqueta": "",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "contZIP",
+     "etiqueta": "",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "select-one",
+     "nome": "idCountry",
+     "etiqueta": "Afghanistan",
+     "obrigatorio": false,
+     "opcoes": [
+      "Afghanistan",
+      "Åland Islands",
+      "Albania",
+      "Algeria",
+      "American Samoa",
+      "Andorra",
+      "Angola",
+      "Anguilla",
+      "Antarctica",
+      "Antigua and Barbuda",
+      "Argentina",
+      "Armenia",
+      "Aruba",
+      "Australia",
+      "Austria",
+      "Azerbaijan",
+      "Bahamas",
+      "Bahrain",
+      "Bangladesh",
+      "Barbados"
+     ]
+    },
+    {
+     "tipo": "text",
+     "nome": "contPhone",
+     "etiqueta": "",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "contEmail",
+     "etiqueta": "",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "select-one",
+     "nome": "infoTime",
+     "etiqueta": "Morning (9h to 12h)",
+     "obrigatorio": false,
+     "opcoes": [
+      "Morning (9h to 12h)",
+      "Lunch (12h to 15h)",
+      "Afternoon (15h to 18h)",
+      "Evening (after 18:00)",
+      "No Info about time"
+     ]
+    },
+    {
+     "tipo": "select-one",
+     "nome": "infoMkt",
+     "etiqueta": "Website",
+     "obrigatorio": false,
+     "opcoes": [
+      "Website",
+      "E-Mail",
+      "Search Engine",
+      "Advert",
+      "Signage",
+      "Other Agency",
+      "Other Person",
+      "Walk in"
+     ]
+    },
+    {
+     "tipo": "textarea",
+     "nome": "contMsg",
+     "etiqueta": "",
+     "obrigatorio": false,
+     "opcoes": []
+    }
+   ],
+   "ocultos": []
+  },
+  "alg-taviraserv": {
+   "url": "https://taviraservices.pt/contacts/",
+   "visiveis": [
+    {
+     "tipo": "text",
+     "nome": "your-name",
+     "etiqueta": "Name",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "tel",
+     "nome": "your-phone",
+     "etiqueta": "Phone / WhatsApp",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "your-email",
+     "etiqueta": "Email",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "select-one",
+     "nome": "job-area",
+     "etiqueta": "Where is the job? Tavira Cabanas de Tavira Santa Luzia Conceição Luz de Tavira Santo Estêvão Other",
+     "obrigatorio": true,
+     "opcoes": [
+      "Tavira",
+      "Cabanas de Tavira",
+      "Santa Luzia",
+      "Conceição",
+      "Luz de Tavira",
+      "Santo Estêvão",
+      "Other"
+     ]
+    },
+    {
+     "tipo": "textarea",
+     "nome": "your-message",
+     "etiqueta": "What do you need?",
+     "obrigatorio": false,
+     "opcoes": []
+    }
+   ],
+   "ocultos": [
+    {
+     "tipo": "checkbox",
+     "nome": "cookieadmin-functional",
+     "etiqueta": "Functional Cookies"
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "cookieadmin-analytics",
+     "etiqueta": "Analytical Cookies"
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "cookieadmin-marketing",
+     "etiqueta": "Advertisement Cookies"
+    }
+   ]
+  },
+  "alg-gardenerco": {
+   "url": "https://www.thegardenerandcompany.pt/en/home",
+   "visiveis": [
+    {
+     "tipo": "text",
+     "nome": "nome",
+     "etiqueta": "NOME",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "email",
+     "etiqueta": "EMAIL",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "assunto",
+     "etiqueta": "ASSUNTO",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "tipo_trabalho",
+     "etiqueta": "TIPO DE TRABALHO",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "textarea",
+     "nome": "mensagem",
+     "etiqueta": "MENSAGEM",
+     "obrigatorio": false,
+     "opcoes": []
+    }
+   ],
+   "ocultos": []
+  },
+  "ie-evergreen": {
+   "url": "https://evergreenlandscapes.ie/contact/",
+   "visiveis": [
+    {
+     "tipo": "text",
+     "nome": "your-name",
+     "etiqueta": "Full Name",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "your-email",
+     "etiqueta": "E-mail Address",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "tel",
+     "nome": "phone-number",
+     "etiqueta": "Phone Number",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "textarea",
+     "nome": "your-message",
+     "etiqueta": "Type your message...",
+     "obrigatorio": true,
+     "opcoes": []
+    }
+   ],
+   "ocultos": [
+    {
+     "tipo": "search",
+     "nome": "jetpack-instant-search__box-input-1",
+     "etiqueta": "Search…"
+    }
+   ]
+  },
+  "ie-lotus": {
+   "url": "https://lotuslandscapedesign.ie/contact",
+   "visiveis": [
+    {
+     "tipo": "text",
+     "nome": "name",
+     "etiqueta": "Name (required)",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "email",
+     "etiqueta": "Email (required)",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "select-one",
+     "nome": "phoneCountry",
+     "etiqueta": "Phone number country",
+     "obrigatorio": false,
+     "opcoes": [
+      "International",
+      "Afghanistan",
+      "Åland Islands",
+      "Albania",
+      "Algeria",
+      "American Samoa",
+      "Andorra",
+      "Angola",
+      "Anguilla",
+      "Antigua and Barbuda",
+      "Argentina",
+      "Armenia",
+      "Aruba",
+      "Ascension Island",
+      "Australia",
+      "Austria",
+      "Azerbaijan",
+      "Bahamas",
+      "Bahrain",
+      "Bangladesh"
+     ]
+    },
+    {
+     "tipo": "tel",
+     "nome": "phone",
+     "etiqueta": "Phone (required) International Afghanistan Åland Islands Albania Algeria American Samoa Andorra Angola Anguilla Antigua and Barbuda Argentin",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "zip",
+     "etiqueta": "Eircode",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "textarea",
+     "nome": "message",
+     "etiqueta": "Message (required)",
+     "obrigatorio": false,
+     "opcoes": []
+    }
+   ],
+   "ocultos": []
+  },
+  "ie-tully": {
+   "url": "https://www.tullylandscapes.ie/contact/",
+   "visiveis": [
+    {
+     "tipo": "checkbox",
+     "nome": "where_did_you_hear[]",
+     "etiqueta": "Referral",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "Name",
+     "etiqueta": "Your Name *",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "Email",
+     "etiqueta": "Your Email *",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "Phone",
+     "etiqueta": "Phone Number *",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "Eircode",
+     "etiqueta": "Eircode *",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "Garden_type[]",
+     "etiqueta": "Semi-D or Detached Urban Garden",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "Area_of_garden[]",
+     "etiqueta": "Entire Garden",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "Services_for_now[]",
+     "etiqueta": "Site visit & Consultation",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "file",
+     "nome": "File_upload",
+     "etiqueta": "Upload some photos of your garden or space (max 2)",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "file",
+     "nome": "Plans_site_Uploads",
+     "etiqueta": "Upload any plans of your site and house",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "Budget[]",
+     "etiqueta": "50-100K",
+     "obrigatorio": false,
+     "opcoes": []
+    }
+   ],
+   "ocultos": [
+    {
+     "tipo": "textarea",
+     "nome": "Message",
+     "etiqueta": "Message / Enquiry"
+    }
+   ]
+  },
+  "pt-landlab": {
+   "url": "https://www.landlab.pt/pt/contactos",
+   "visiveis": [
+    {
+     "tipo": "select-one",
+     "nome": "assuntoR",
+     "etiqueta": "Assunto",
+     "obrigatorio": true,
+     "opcoes": [
+      "Selecione o assunto",
+      "Apoio técnico",
+      "Instalador"
+     ]
+    },
+    {
+     "tipo": "text",
+     "nome": "nameR",
+     "etiqueta": "Nome",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "emailR",
+     "etiqueta": "E-mail",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "telefoneR",
+     "etiqueta": "Telefone",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "textarea",
+     "nome": "mensagemR",
+     "etiqueta": "Mensagem",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "emailR",
+     "etiqueta": "O seu e-mail",
+     "obrigatorio": true,
+     "opcoes": []
+    }
+   ],
+   "ocultos": [
+    {
+     "tipo": "text",
+     "nome": "pesquisaR",
+     "etiqueta": "Pesquisar..."
+    },
+    {
+     "tipo": "select-one",
+     "nome": "localizacaoR",
+     "etiqueta": "Localização"
+    }
+   ]
+  },
+  "pt-likegarden": {
+   "url": "https://likegarden.pt/contactos/",
+   "visiveis": [
+    {
+     "tipo": "text",
+     "nome": "form_fields[name]",
+     "etiqueta": "Nome",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "form_fields[email]",
+     "etiqueta": "E-mail",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "textarea",
+     "nome": "form_fields[message]",
+     "etiqueta": "Li e Aceito a Política de Privacidade",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "form_fields[field_e6986f9]",
+     "etiqueta": "LI E ACEITO A POLÍTICA DE PRIVACIDADE",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "form_fields[message]",
+     "etiqueta": "Li e Aceito a Política de Privacidade",
+     "obrigatorio": true,
+     "opcoes": []
+    }
+   ],
+   "ocultos": [
+    {
+     "tipo": "search",
+     "nome": "s",
+     "etiqueta": "Pesquisa"
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "wt-cli-checkbox-necessary",
+     "etiqueta": "Necessary"
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "wt-cli-checkbox-non-necessary",
+     "etiqueta": ""
+    }
+   ]
+  },
+  "pt-neoturf": {
+   "url": "https://neoturf.pt/pt/contactos",
+   "visiveis": [],
+   "ocultos": []
+  },
+  "uk-danpearson": {
+   "url": "https://www.danpearsonstudio.com/",
+   "visiveis": [],
+   "ocultos": []
+  },
+  "uk-gardenbuilders": {
+   "url": "https://gardenbuilders.co.uk/contact/",
+   "visiveis": [],
+   "ocultos": []
+  },
+  "uk-rollingstone": {
+   "url": "https://rollingstonelandscapes.com/contact",
+   "visiveis": [
+    {
+     "tipo": "text",
+     "nome": "fields[formContactName]",
+     "etiqueta": "Name *",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "tel",
+     "nome": "fields[phone][number]",
+     "etiqueta": "Phone *",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "fields[formEmail]",
+     "etiqueta": "Email *",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "fields[address][address1]",
+     "etiqueta": "Street Address *",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "fields[address][city]",
+     "etiqueta": "Suburb *",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "radio",
+     "nome": "fields[formTimeline]",
+     "etiqueta": "2 - 6 Months",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "radio",
+     "nome": "fields[projectBudget]",
+     "etiqueta": "250k-500k",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "fields[formProposedServices][]",
+     "etiqueta": "Swimming Pool",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "textarea",
+     "nome": "fields[formMessage]",
+     "etiqueta": "Any further details or comments?",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "radio",
+     "nome": "fields[howDidYouHearAboutUs]",
+     "etiqueta": "Past Client or Friend Referral",
+     "obrigatorio": true,
+     "opcoes": []
+    }
+   ],
+   "ocultos": []
+  },
+  "us-anderson": {
+   "url": "https://www.andersonlandscape.com/design-questionnaire/",
+   "visiveis": [
+    {
+     "tipo": "text",
+     "nome": "full-name",
+     "etiqueta": "Enter your name",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "tel",
+     "nome": "phone-number",
+     "etiqueta": "(512) 577-2345",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "your-email",
+     "etiqueta": "example@mail.com",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "street-address",
+     "etiqueta": "Street Address",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "your-city",
+     "etiqueta": "City",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "your-state",
+     "etiqueta": "State",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "your-pincode",
+     "etiqueta": "123456",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "services[]",
+     "etiqueta": "Front Yard Renovation",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "radio",
+     "nome": "budget-check",
+     "etiqueta": "YesNo",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "textarea",
+     "nome": "additional-details",
+     "etiqueta": "Share your ideas, timeline, or any specific features...",
+     "obrigatorio": false,
+     "opcoes": []
+    }
+   ],
+   "ocultos": [
+    {
+     "tipo": "select-one",
+     "nome": "budget-range",
+     "etiqueta": "Estimated Budget Range —Please choose an option—Under $10,000$10,000 – $25,000$25,000 – $50,000$50,000+"
+    }
+   ]
+  },
+  "us-chapel": {
+   "url": "https://www.chapelvalley.com/contact",
+   "visiveis": [
+    {
+     "tipo": "text",
+     "nome": "fname",
+     "etiqueta": "First Name (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "lname",
+     "etiqueta": "Last Name (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "email-yui_3_17_2_1_1710442589805_2625-field",
+     "etiqueta": "Email (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "email-yui_3_17_2_1_1710442589805_2625-field",
+     "etiqueta": "Sign up for news and updates",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "phone-bdbd9f3a-fcf6-417c-ac6d-5b9fd0eeffdd-input-field",
+     "etiqueta": "Phone (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "text-275371d5-b855-4bd8-835a-dfbb57813672-field",
+     "etiqueta": "Company Name (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "select-one",
+     "nome": "select-d1290f1b-38c3-48fe-b9f1-781d03e41f29-field",
+     "etiqueta": "Location / Region (required)",
+     "obrigatorio": true,
+     "opcoes": [
+      "Select an option",
+      "Woodbine, MD",
+      "Baltimore, MD",
+      "Alexandria, VA",
+      "Sterling, VA",
+      "Richmond, VA",
+      "Norfolk, VA",
+      "Alpharetta, GA"
+     ]
+    },
+    {
+     "tipo": "select-one",
+     "nome": "select-d30298d4-5680-4130-8fe8-4478caeb8214-field",
+     "etiqueta": "Property Type",
+     "obrigatorio": false,
+     "opcoes": [
+      "Select an option",
+      "Corporate",
+      "Educational",
+      "Healthcare",
+      "Hospitality",
+      "Houses of Worship",
+      "Multi Family",
+      "Parks & Monuments",
+      "Retail",
+      "Estate"
+     ]
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "checkbox-7d322e58-88b8-4b29-bfcd-f4bca9a0adf4-field",
+     "etiqueta": "Landscape Maintenance",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "textarea",
+     "nome": "textarea-yui_3_17_2_1_1710442589805_2627-field",
+     "etiqueta": "Message",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "file",
+     "nome": "",
+     "etiqueta": "Add a File",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "message-yui_e40c4f8d-111e-4128-85bb-2839bea3db4e-field",
+     "etiqueta": "",
+     "obrigatorio": false,
+     "opcoes": []
+    }
+   ],
+   "ocultos": []
+  },
+  "us-highlands": {
+   "url": "https://highlandslandscaping.com/contact",
+   "visiveis": [
+    {
+     "tipo": "text",
+     "nome": "fname",
+     "etiqueta": "First Name (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "lname",
+     "etiqueta": "Last Name (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "phone-262ff1cd-21e8-431a-8c8d-fc95b36f5fea-input-field",
+     "etiqueta": "Phone (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "email-yui_3_17_2_1_1553888888520_3745-field",
+     "etiqueta": "Email (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "select-one",
+     "nome": "address-3e2ece18-d450-44c8-a97a-d642fd402d0f-country-field",
+     "etiqueta": "Country",
+     "obrigatorio": false,
+     "opcoes": [
+      "Afghanistan",
+      "Åland Islands",
+      "Albania",
+      "Algeria",
+      "American Samoa",
+      "Andorra",
+      "Angola",
+      "Anguilla",
+      "Antigua & Barbuda",
+      "Argentina",
+      "Armenia",
+      "Aruba",
+      "Ascension Island",
+      "Australia",
+      "Austria",
+      "Azerbaijan",
+      "Bahamas",
+      "Bahrain",
+      "Bangladesh",
+      "Barbados"
+     ]
+    },
+    {
+     "tipo": "text",
+     "nome": "address-3e2ece18-d450-44c8-a97a-d642fd402d0f-line1-field",
+     "etiqueta": "Address Line 1 (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "address-3e2ece18-d450-44c8-a97a-d642fd402d0f-line2-field",
+     "etiqueta": "Address Line 2",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "address-3e2ece18-d450-44c8-a97a-d642fd402d0f-city-field",
+     "etiqueta": "City (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "address-3e2ece18-d450-44c8-a97a-d642fd402d0f-state-field",
+     "etiqueta": "State (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "address-3e2ece18-d450-44c8-a97a-d642fd402d0f-zip-field",
+     "etiqueta": "ZIP Code (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "textarea",
+     "nome": "textarea-yui_3_17_2_1_1553888888520_3747-field",
+     "etiqueta": "Message (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "text-f05fcf7b-d27c-4ac5-b244-f8e4350acaf4-field",
+     "etiqueta": "Desired design style?",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "file",
+     "nome": "",
+     "etiqueta": "Add a File",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "checkbox-d634e739-f58d-4b6c-82e9-cb0edff5b01c-field",
+     "etiqueta": "Landscaping: Sod, Mulch, Planting",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "text-d25df55a-c462-4166-ab02-dfd0b76a807c-field",
+     "etiqueta": "Other service:",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "text-cebc7648-bcb9-4bdd-9616-eca1b9f89ec7-field",
+     "etiqueta": "How did you hear about us? (required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "text-9cce1d55-7a1d-4717-9270-f849efac1e43-field",
+     "etiqueta": "What is your budget?",
+     "obrigatorio": false,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "message-yui_ecbbc17f-7917-437e-a592-51cdead15640-field",
+     "etiqueta": "",
+     "obrigatorio": false,
+     "opcoes": []
+    }
+   ],
+   "ocultos": []
+  },
+  "us-lifescape": {
+   "url": "https://lifescapecolorado.com/contact-us/",
+   "visiveis": [
+    {
+     "tipo": "text",
+     "nome": "input_1.3",
+     "etiqueta": "First",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "text",
+     "nome": "input_1.6",
+     "etiqueta": "Last",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "email",
+     "nome": "input_3",
+     "etiqueta": "Email Address(Required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "tel",
+     "nome": "input_5",
+     "etiqueta": "Phone(Required)",
+     "obrigatorio": true,
+     "opcoes": []
+    },
+    {
+     "tipo": "select-one",
+     "nome": "input_6",
+     "etiqueta": "Where did you hear about us?(Required)",
+     "obrigatorio": true,
+     "opcoes": [
+      "Where did you hear about us? *",
+      "Direct Mail",
+      "Internet Search",
+      "Print/Ad",
+      "Referral",
+      "Yard/Truck Signage",
+      "Social Media",
+      "Other"
+     ]
+    },
+    {
+     "tipo": "select-one",
+     "nome": "input_7",
+     "etiqueta": "Interested In(Required)",
+     "obrigatorio": true,
+     "opcoes": [
+      "Interested In *",
+      "Design/Build",
+      "Maintenance",
+      "Other"
+     ]
+    }
+   ],
+   "ocultos": [
+    {
+     "tipo": "select-multiple",
+     "nome": "input_9[]",
+     "etiqueta": "What features of your landscape project are you looking for?(Required)"
+    },
+    {
+     "tipo": "select-multiple",
+     "nome": "input_10[]",
+     "etiqueta": "What services are you interest in?(Required)"
+    },
+    {
+     "tipo": "textarea",
+     "nome": "input_11",
+     "etiqueta": "Please let us know how we can assist you(Required)"
+    },
+    {
+     "tipo": "text",
+     "nome": "input_12.1",
+     "etiqueta": "Street Address"
+    },
+    {
+     "tipo": "text",
+     "nome": "input_12.3",
+     "etiqueta": "City"
+    },
+    {
+     "tipo": "select-one",
+     "nome": "input_12.4",
+     "etiqueta": "State"
+    },
+    {
+     "tipo": "text",
+     "nome": "input_12.5",
+     "etiqueta": "ZIP Code"
+    },
+    {
+     "tipo": "text",
+     "nome": "input_13.1",
+     "etiqueta": "Street Address"
+    },
+    {
+     "tipo": "text",
+     "nome": "input_13.3",
+     "etiqueta": "City"
+    },
+    {
+     "tipo": "select-one",
+     "nome": "input_13.4",
+     "etiqueta": "State"
+    },
+    {
+     "tipo": "text",
+     "nome": "input_13.5",
+     "etiqueta": "ZIP Code"
+    },
+    {
+     "tipo": "textarea",
+     "nome": "input_14",
+     "etiqueta": "Additional Details"
+    },
+    {
+     "tipo": "textarea",
+     "nome": "input_15",
+     "etiqueta": "Additional Details"
+    },
+    {
+     "tipo": "text",
+     "nome": "apbct__email_id__gravity_form",
+     "etiqueta": "apbct__label_id__gravity_form"
+    },
+    {
+     "tipo": "text",
+     "nome": "input_24",
+     "etiqueta": "Full Name"
+    },
+    {
+     "tipo": "email",
+     "nome": "input_5",
+     "etiqueta": "Email(Required)"
+    },
+    {
+     "tipo": "tel",
+     "nome": "input_6",
+     "etiqueta": "Phone"
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "input_10.1",
+     "etiqueta": "LANDSCAPE DESIGN/TRENDS"
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "input_10.2",
+     "etiqueta": "CONSTRUCTION/BUILD"
+    },
+    {
+     "tipo": "checkbox",
+     "nome": "input_10.3",
+     "etiqueta": "MAINTENANCE AND GARDEN TIPS"
+    }
+   ]
+  },
+  "us-chapel-quote": {
+   "url": "https://www.chapelvalley.com/request-a-quote",
+   "visiveis": [],
+   "ocultos": []
+  }
+ }
+}

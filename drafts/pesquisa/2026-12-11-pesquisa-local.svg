@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 960" width="1500" height="960">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#447752"/></marker>
+<marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#b4532a"/></marker></defs>
+<rect width="1500" height="960" fill="#fbfbf8"/>
+<text x="60" y="60" font-family="Playfair Display, Georgia, serif" font-size="29" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Quem está entre o cliente e o Nuno</text>
+<text x="60" y="88" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">SEO local no Sotavento — o que aparece quando alguém procura, a 11 de dezembro de 2026</text>
+<line x1="60" y1="112" x2="1440" y2="112" stroke="#dee1da"/>
+<text x="60" y="146" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">AS TRÊS PESQUISAS QUE UM CLIENTE FAZ</text>
+<rect x="60" y="162" width="440" height="56" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<text x="78" y="190" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">«empresas de jardinagem Tavira»</text>
+<text x="78" y="208" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">em português</text>
+<line x1="280.0" y1="218" x2="280.0" y2="240" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="60" y="242" width="440" height="136" rx="5" fill="#eef3ee" stroke="#447752" stroke-width="1"/>
+<text x="78" y="266" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#335b3e" text-anchor="start" letter-spacing="1.8">QUEM OCUPA</text>
+<text x="78" y="290" font-family="Archivo, system-ui, sans-serif" font-size="17" font-weight="600" fill="#335b3e" text-anchor="start" letter-spacing="0">Zaask</text>
+<text x="78" y="312" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Uma página só de Tavira, com NOVE concorrentes</text>
+<text x="78" y="328" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">listados: MyHomie, Stantchevibérica, Diana C,</text>
+<text x="78" y="344" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Paraíso Jardinagem, Swift Property Maintenance, Time</text>
+<text x="78" y="360" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">is Money, Helder da Silva, QGARDEN, Starclean.</text>
+<line x1="280.0" y1="378" x2="280.0" y2="400" stroke="#b4532a" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="280.0" y1="378" x2="280.0" y2="400" stroke="#b4532a" stroke-width="1.6" marker-end="url(#w)"/>
+<rect x="60" y="402" width="440" height="46" rx="5" fill="#fbeee8" stroke="#b4532a" stroke-width="1"/>
+<text x="78" y="431" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">O Nuno não aparece</text>
+<rect x="530" y="162" width="440" height="56" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<text x="548" y="190" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">«quanto custa jardinagem Tavira»</text>
+<text x="548" y="208" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">em português</text>
+<line x1="750.0" y1="218" x2="750.0" y2="240" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="530" y="242" width="440" height="136" rx="5" fill="#eef3ee" stroke="#447752" stroke-width="1"/>
+<text x="548" y="266" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#335b3e" text-anchor="start" letter-spacing="1.8">QUEM OCUPA</text>
+<text x="548" y="290" font-family="Archivo, system-ui, sans-serif" font-size="17" font-weight="600" fill="#335b3e" text-anchor="start" letter-spacing="0">Fixando</text>
+<text x="548" y="312" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Uma página de preços de Tavira. Publica a mediana da</text>
+<text x="548" y="328" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">hora: 20 € — igual no 2.º e no 3.º trimestre de</text>
+<text x="548" y="344" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">2026. Intervalo do trabalho: 18 € a 164 €.</text>
+<line x1="750.0" y1="378" x2="750.0" y2="400" stroke="#b4532a" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="750.0" y1="378" x2="750.0" y2="400" stroke="#b4532a" stroke-width="1.6" marker-end="url(#w)"/>
+<rect x="530" y="402" width="440" height="46" rx="5" fill="#fbeee8" stroke="#b4532a" stroke-width="1"/>
+<text x="548" y="431" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">O Nuno não aparece</text>
+<rect x="1000" y="162" width="440" height="56" rx="5" fill="#ffffff" stroke="#dee1da" stroke-width="1"/>
+<text x="1018" y="190" font-family="Archivo, system-ui, sans-serif" font-size="16" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">«garden maintenance Tavira»</text>
+<text x="1018" y="208" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">em inglês — o público-alvo</text>
+<line x1="1220.0" y1="218" x2="1220.0" y2="240" stroke="#447752" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="1000" y="242" width="440" height="136" rx="5" fill="#eef3ee" stroke="#447752" stroke-width="1"/>
+<text x="1018" y="266" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#335b3e" text-anchor="start" letter-spacing="1.8">QUEM OCUPA</text>
+<text x="1018" y="290" font-family="Archivo, system-ui, sans-serif" font-size="17" font-weight="600" fill="#335b3e" text-anchor="start" letter-spacing="0">Gestoras de propriedade</text>
+<text x="1018" y="312" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Tavira Services, Happy Homes, Homekeys, Portugal</text>
+<text x="1018" y="328" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Accommodation. Não são jardineiros: o jardim é uma</text>
+<text x="1018" y="344" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">linha num pacote com piscina, chaves e inspeções.</text>
+<line x1="1220.0" y1="378" x2="1220.0" y2="400" stroke="#b4532a" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="1220.0" y1="378" x2="1220.0" y2="400" stroke="#b4532a" stroke-width="1.6" marker-end="url(#w)"/>
+<rect x="1000" y="402" width="440" height="46" rx="5" fill="#fbeee8" stroke="#b4532a" stroke-width="1"/>
+<text x="1018" y="431" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">O Nuno não aparece</text>
+<line x1="60" y1="486" x2="1440" y2="486" stroke="#dee1da"/>
+<text x="60" y="514" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">O QUE O SITE JÁ FAZ MELHOR DO QUE A CONCORRÊNCIA LOCAL</text>
+<rect x="60" y="530" width="680" height="230" rx="5" fill="#ffffff" stroke="#447752" stroke-width="2"/>
+<text x="84" y="562" font-family="Playfair Display, Georgia, serif" font-size="18" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Dados estruturados</text>
+<text x="84" y="586" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Dos cinco concorrentes do Algarve que medi, NENHUM</text>
+<text x="84" y="603" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">declara ao Google que é um negócio local. O Nuno</text>
+<text x="84" y="620" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">declara.</text>
+<text x="84" y="660" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#335b3e" text-anchor="start" letter-spacing="0">nunosantos.info</text>
+<text x="280" y="660" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#335b3e" text-anchor="start" letter-spacing="0">LandscapingBusiness  ·  morada, área servida, telefone</text>
+<text x="84" y="676" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Tavira Services</text>
+<text x="280" y="676" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">FAQPage</text>
+<text x="84" y="692" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Land and Houses</text>
+<text x="280" y="692" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">nenhum</text>
+<text x="84" y="708" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Homekeys</text>
+<text x="280" y="708" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">nenhum</text>
+<text x="84" y="724" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">The Gardener &amp; Company</text>
+<text x="280" y="724" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">nenhum</text>
+<text x="84" y="740" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Portugal Accommodation</text>
+<text x="280" y="740" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">WebSite, WebPage</text>
+<rect x="770" y="530" width="670" height="230" rx="5" fill="#fbeee8" stroke="#b4532a" stroke-width="2"/>
+<text x="794" y="562" font-family="Playfair Display, Georgia, serif" font-size="18" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">E porque é invisível na mesma</text>
+<text x="794" y="586" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Metade do trabalho nunca chegou a produção. Isto é o que</text>
+<text x="794" y="603" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">o Google vê hoje em nunosantos.info:</text>
+<text x="794" y="660" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">sitemap.xml</text>
+<text x="1180" y="660" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">404</text>
+<text x="794" y="676" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">robots.txt</text>
+<text x="1180" y="676" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">404</text>
+<text x="794" y="692" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">página em português /pt/</text>
+<text x="1180" y="692" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">404</text>
+<text x="794" y="708" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">etiquetas hreflang</text>
+<text x="1180" y="708" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">0</text>
+<text x="794" y="724" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">página de erro própria</text>
+<text x="1180" y="724" font-family="Archivo, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">404</text>
+<text x="794" y="748" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">Para uma pesquisa em português, o site não existe.</text>
+<line x1="60" y1="786" x2="1440" y2="786" stroke="#dee1da"/>
+<text x="60" y="814" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">POR ORDEM DE RETORNO</text>
+<circle cx="76" cy="844" r="15" fill="#447752"/>
+<text x="76" y="849" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">1</text>
+<text x="102" y="849" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Integrar a fila</text>
+<text x="102" y="870" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Enquanto /pt/ e o sitemap derem 404,</text>
+<text x="102" y="885" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">tudo o resto é teoria. Um clique.</text>
+<circle cx="434" cy="844" r="15" fill="#447752"/>
+<text x="434" y="849" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">2</text>
+<text x="460" y="849" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Perfil do Google</text>
+<text x="460" y="870" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Gratuito, e o maior fator isolado num</text>
+<text x="460" y="885" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">negócio ao domicílio. Não consigo</text>
+<text x="460" y="900" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">verificar daqui se já existe.</text>
+<circle cx="792" cy="844" r="15" fill="#447752"/>
+<text x="792" y="849" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">3</text>
+<text x="818" y="849" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Pedir avaliações</text>
+<text x="818" y="870" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">A notoriedade mede-se nelas. Resolve o</text>
+<text x="818" y="885" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">SEO local e a confiança ao mesmo tempo.</text>
+<circle cx="1150" cy="844" r="15" fill="#447752"/>
+<text x="1150" y="849" font-family="Archivo, system-ui, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">4</text>
+<text x="1176" y="849" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Entrar nos directórios</text>
+<text x="1176" y="870" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">O Zaask tem nove concorrentes numa</text>
+<text x="1176" y="885" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">página de Tavira, e não o tem a ele.</text>
+</svg>

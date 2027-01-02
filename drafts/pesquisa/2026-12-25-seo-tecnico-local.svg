@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 869" width="1500" height="869">
+<rect width="1500" height="869" fill="#fbfbf8"/>
+<text x="60" y="60" font-family="Playfair Display, Georgia, serif" font-size="29" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Tudo o que nos falta está num pedido</text>
+<text x="60" y="88" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">O quadro técnico dos oito sites do Sotavento, medido hoje</text>
+<line x1="60" y1="112" x2="1440" y2="112" stroke="#dee1da"/>
+<text x="452.0" y="162" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="middle" letter-spacing="0">dados do</text>
+<text x="452.0" y="176" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="middle" letter-spacing="0">negócio</text>
+<text x="550.0" y="162" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="middle" letter-spacing="0">hreflang</text>
+<text x="645.0" y="162" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="middle" letter-spacing="0">robots.txt</text>
+<text x="738.0" y="162" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="middle" letter-spacing="0">sitemap</text>
+<text x="830.0" y="162" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="middle" letter-spacing="0">canonical</text>
+<text x="930.0" y="162" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="middle" letter-spacing="0">cartão com</text>
+<text x="930.0" y="176" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="middle" letter-spacing="0">imagem</text>
+<rect x="60" y="189" width="1380" height="30" fill="#f4f5f1"/>
+<rect x="54" y="189" width="3" height="30" fill="#b4532a"/>
+<text x="74" y="209" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">nunosantos.info</text>
+<circle cx="452.0" cy="204" r="5.5" fill="#b4532a"/>
+<circle cx="550.0" cy="204" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="645.0" cy="204" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="738.0" cy="204" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="830.0" cy="204" r="5.5" fill="#b4532a"/>
+<circle cx="930.0" cy="204" r="5.5" fill="none" stroke="#b4532a" stroke-width="2.5"/>
+<path d="M 927.0 201 L 933.0 207 M 933.0 201 L 927.0 207" stroke="#b4532a" stroke-width="2"/>
+<text x="1006" y="209" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">imagem errada · #9 corrige</text>
+<text x="74" y="243" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Tavira Services</text>
+<circle cx="452.0" cy="238" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="550.0" cy="238" r="5.5" fill="#447752"/>
+<circle cx="645.0" cy="238" r="5.5" fill="#447752"/>
+<circle cx="738.0" cy="238" r="5.5" fill="#447752"/>
+<circle cx="830.0" cy="238" r="5.5" fill="#447752"/>
+<circle cx="930.0" cy="238" r="5.5" fill="#447752"/>
+<rect x="60" y="257" width="1380" height="30" fill="#f4f5f1"/>
+<text x="74" y="277" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Jardim Vista</text>
+<circle cx="452.0" cy="272" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="550.0" cy="272" r="5.5" fill="#447752"/>
+<circle cx="645.0" cy="272" r="5.5" fill="#447752"/>
+<circle cx="738.0" cy="272" r="5.5" fill="#447752"/>
+<circle cx="830.0" cy="272" r="5.5" fill="#447752"/>
+<circle cx="930.0" cy="272" r="5.5" fill="#447752"/>
+<text x="74" y="311" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Tagus Property</text>
+<circle cx="452.0" cy="306" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="550.0" cy="306" r="5.5" fill="#447752"/>
+<circle cx="645.0" cy="306" r="5.5" fill="#447752"/>
+<circle cx="738.0" cy="306" r="5.5" fill="#447752"/>
+<circle cx="830.0" cy="306" r="5.5" fill="#447752"/>
+<circle cx="930.0" cy="306" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="1006" y="311" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">cartão sem imagem</text>
+<rect x="60" y="325" width="1380" height="30" fill="#f4f5f1"/>
+<text x="74" y="345" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">The Gardener &amp; Co</text>
+<circle cx="452.0" cy="340" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="550.0" cy="340" r="5.5" fill="#447752"/>
+<circle cx="645.0" cy="340" r="5.5" fill="#447752"/>
+<circle cx="738.0" cy="340" r="5.5" fill="#447752"/>
+<circle cx="830.0" cy="340" r="5.5" fill="#447752"/>
+<circle cx="930.0" cy="340" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="1006" y="345" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">nenhuma etiqueta og</text>
+<text x="74" y="379" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Family Garden</text>
+<circle cx="452.0" cy="374" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="550.0" cy="374" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="645.0" cy="374" r="5.5" fill="#447752"/>
+<circle cx="738.0" cy="374" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="830.0" cy="374" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="930.0" cy="374" r="5.5" fill="#447752"/>
+<text x="1006" y="379" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">sem domínio próprio</text>
+<rect x="60" y="393" width="1380" height="30" fill="#f4f5f1"/>
+<text x="74" y="413" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Algarve Property Shops</text>
+<circle cx="452.0" cy="408" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="550.0" cy="408" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="645.0" cy="408" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="738.0" cy="408" r="5.5" fill="#447752"/>
+<circle cx="830.0" cy="408" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="930.0" cy="408" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="1006" y="413" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">cartão sem imagem</text>
+<text x="74" y="447" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Land and Houses</text>
+<circle cx="452.0" cy="442" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="550.0" cy="442" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="645.0" cy="442" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="738.0" cy="442" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="830.0" cy="442" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<circle cx="930.0" cy="442" r="5.5" fill="none" stroke="#dee1da" stroke-width="1.5"/>
+<text x="1006" y="447" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#b4532a" text-anchor="start" letter-spacing="0">nada de nada</text>
+<text x="74" y="482" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="0">de oito</text>
+<text x="452.0" y="482" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="700" fill="#b4532a" text-anchor="middle" letter-spacing="0">1/8</text>
+<text x="550.0" y="482" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="700" fill="#212427" text-anchor="middle" letter-spacing="0">4/8</text>
+<text x="645.0" y="482" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="700" fill="#212427" text-anchor="middle" letter-spacing="0">5/8</text>
+<text x="738.0" y="482" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="700" fill="#212427" text-anchor="middle" letter-spacing="0">5/8</text>
+<text x="830.0" y="482" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="700" fill="#212427" text-anchor="middle" letter-spacing="0">5/8</text>
+<text x="930.0" y="482" font-family="Archivo, system-ui, sans-serif" font-size="13" font-weight="700" fill="#212427" text-anchor="middle" letter-spacing="0">4/8</text>
+<rect x="60" y="500" width="1380" height="46" rx="5" fill="#eef3ee" stroke="#447752" stroke-width="2"/>
+<text x="84" y="529" font-family="Archivo, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#447752" text-anchor="start" letter-spacing="0">Nenhum concorrente do Sotavento declara o negócio em dados estruturados. O único que o faz somos nós.</text>
+<line x1="60" y1="576" x2="1440" y2="576" stroke="#dee1da"/>
+<text x="60" y="604" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">O CARTÃO QUE SAI NO WHATSAPP</text>
+<rect x="60" y="620" width="440" height="189" rx="5" fill="#ffffff" stroke="#b4532a" stroke-width="2"/>
+<text x="80" y="650" font-family="Playfair Display, Georgia, serif" font-size="17" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">O nosso está errado</text>
+<text x="80" y="668" font-family="Archivo, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.3">AO VIVO, HOJE</text>
+<circle cx="86" cy="688" r="3" fill="#b4532a"/>
+<text x="98" y="692" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">O site declara work-tavira-carob.jpg</text>
+<circle cx="86" cy="709" r="3" fill="#b4532a"/>
+<text x="98" y="713" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">787 × 1400 — uma fotografia em retrato</text>
+<circle cx="86" cy="730" r="3" fill="#b4532a"/>
+<text x="98" y="734" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Cortada para 1,91:1 perde 71% da altura</text>
+<circle cx="86" cy="751" r="3" fill="#b4532a"/>
+<text x="98" y="755" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Quem partilha vê uma tira de copa de árvore</text>
+<circle cx="86" cy="772" r="3" fill="#b4532a"/>
+<text x="98" y="776" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Sem logótipo, sem frase, sem número</text>
+<rect x="530" y="620" width="440" height="189" rx="5" fill="#ffffff" stroke="#447752" stroke-width="2"/>
+<text x="550" y="650" font-family="Playfair Display, Georgia, serif" font-size="17" font-weight="600" fill="#447752" text-anchor="start" letter-spacing="0">E está corrigido desde 3 dez</text>
+<text x="550" y="668" font-family="Archivo, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.3">NO PEDIDO #9</text>
+<circle cx="556" cy="688" r="3" fill="#447752"/>
+<text x="568" y="692" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">share-en.jpg e share-pt.jpg</text>
+<circle cx="556" cy="709" r="3" fill="#447752"/>
+<text x="568" y="713" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">1200 × 630 — rácio 1,90:1</text>
+<circle cx="556" cy="730" r="3" fill="#447752"/>
+<text x="568" y="734" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Cortado para 1,91:1 perde 0%</text>
+<circle cx="556" cy="751" r="3" fill="#447752"/>
+<text x="568" y="755" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Com og:image:width, height e alt</text>
+<circle cx="556" cy="772" r="3" fill="#447752"/>
+<text x="568" y="776" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Um cartão por idioma</text>
+<rect x="1000" y="620" width="440" height="189" rx="5" fill="#ffffff" stroke="#5f6562" stroke-width="1"/>
+<text x="1020" y="650" font-family="Playfair Display, Georgia, serif" font-size="17" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="0">Metade não tem imagem</text>
+<text x="1020" y="668" font-family="Archivo, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.3">QUATRO EM OITO</text>
+<circle cx="1026" cy="688" r="3" fill="#5f6562"/>
+<text x="1038" y="692" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Sem og:image: Tagus Property, Land and</text>
+<circle cx="1026" cy="709" r="3" fill="#5f6562"/>
+<text x="1038" y="713" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Houses, Algarve Property Shops e</text>
+<circle cx="1026" cy="730" r="3" fill="#5f6562"/>
+<text x="1038" y="734" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">The Gardener &amp; Company</text>
+<circle cx="1026" cy="751" r="3" fill="#5f6562"/>
+<text x="1038" y="755" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">A Gardener &amp; Co não tem etiqueta og nenhuma:</text>
+<circle cx="1026" cy="772" r="3" fill="#5f6562"/>
+<text x="1038" y="776" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">o cartão sai só com o endereço</text>
+</svg>

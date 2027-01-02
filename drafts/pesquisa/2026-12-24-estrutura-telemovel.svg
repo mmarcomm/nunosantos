@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 837" width="1500" height="837">
+<rect width="1500" height="837" fill="#fbfbf8"/>
+<text x="60" y="60" font-family="Playfair Display, Georgia, serif" font-size="29" font-weight="600" fill="#212427" text-anchor="start" letter-spacing="0">Treze pixéis, ou sessenta ecrãs</text>
+<text x="60" y="88" font-family="Archivo, system-ui, sans-serif" font-size="15" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Oito sites do Sotavento, abertos num telemóvel de 390px: a altura da página e onde está o contacto</text>
+<line x1="60" y1="112" x2="1440" y2="112" stroke="#dee1da"/>
+<text x="60" y="142" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">ALTURA DA PÁGINA EM ECRÃS DE TELEMÓVEL · O LOSANGO MARCA O PRIMEIRO CANAL ONDE SE PODE CARREGAR</text>
+<text x="350.0" y="165" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="400" fill="#5f6562" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="350.0" y1="172" x2="350.0" y2="450" stroke="#dee1da" stroke-dasharray="2 4"/>
+<text x="476.0" y="165" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="400" fill="#5f6562" text-anchor="middle" letter-spacing="0">10</text>
+<line x1="476.0" y1="172" x2="476.0" y2="450" stroke="#dee1da" stroke-dasharray="2 4"/>
+<text x="602.0" y="165" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="400" fill="#5f6562" text-anchor="middle" letter-spacing="0">20</text>
+<line x1="602.0" y1="172" x2="602.0" y2="450" stroke="#dee1da" stroke-dasharray="2 4"/>
+<text x="728.0" y="165" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="400" fill="#5f6562" text-anchor="middle" letter-spacing="0">30</text>
+<line x1="728.0" y1="172" x2="728.0" y2="450" stroke="#dee1da" stroke-dasharray="2 4"/>
+<text x="854.0" y="165" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="400" fill="#5f6562" text-anchor="middle" letter-spacing="0">40</text>
+<line x1="854.0" y1="172" x2="854.0" y2="450" stroke="#dee1da" stroke-dasharray="2 4"/>
+<text x="980.0" y="165" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="400" fill="#5f6562" text-anchor="middle" letter-spacing="0">50</text>
+<line x1="980.0" y1="172" x2="980.0" y2="450" stroke="#dee1da" stroke-dasharray="2 4"/>
+<text x="1106.0" y="165" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="400" fill="#5f6562" text-anchor="middle" letter-spacing="0">60</text>
+<line x1="1106.0" y1="172" x2="1106.0" y2="450" stroke="#dee1da" stroke-dasharray="2 4"/>
+<text x="1180.4" y="165" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.2">ONDE ESTÁ O CONTACTO</text>
+<rect x="60" y="169" width="1380" height="31" fill="#f4f5f1"/>
+<text x="74" y="188" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Family Garden</text>
+<text x="246" y="188" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">VRSA → Olhão</text>
+<rect x="350" y="176" width="798.8" height="21" rx="2" fill="#5f6562"/>
+<text x="1138.84" y="188" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="end" letter-spacing="0">63,4</text>
+<text x="1180.4" y="188" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">só em texto, a 8%</text>
+<text x="74" y="224" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Algarve Property Shops</text>
+<text x="246" y="224" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Cabanas</text>
+<rect x="350" y="212" width="381.8" height="21" rx="2" fill="#ccd5ca"/>
+<text x="740.78" y="224" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">30,3</text>
+<path d="M 731.78 212 L 738.78 219 L 731.78 226 L 724.78 219 Z" fill="#b4532a" stroke="#fff" stroke-width="1.5"/>
+<text x="1180.4" y="224" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">telefone no fim</text>
+<rect x="60" y="241" width="1380" height="31" fill="#f4f5f1"/>
+<text x="74" y="260" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Tagus Property</text>
+<text x="246" y="260" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Tavira</text>
+<rect x="350" y="248" width="288.5" height="21" rx="2" fill="#ccd5ca"/>
+<text x="647.54" y="260" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">22,9</text>
+<path d="M 621.2275999999999 248 L 628.2275999999999 255 L 621.2275999999999 262 L 614.2275999999999 255 Z" fill="#b4532a" stroke="#fff" stroke-width="1.5"/>
+<text x="1180.4" y="260" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">e-mail no fim</text>
+<text x="74" y="296" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">The Gardener &amp; Co</text>
+<text x="246" y="296" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Algarve</text>
+<rect x="350" y="284" width="121.0" height="21" rx="2" fill="#ccd5ca"/>
+<text x="479.96" y="296" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">9,6</text>
+<path d="M 463.7024 284 L 470.7024 291 L 463.7024 298 L 456.7024 291 Z" fill="#b4532a" stroke="#fff" stroke-width="1.5"/>
+<text x="1180.4" y="296" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">telefone no fim</text>
+<rect x="60" y="313" width="1380" height="31" fill="#f4f5f1"/>
+<text x="74" y="332" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Tavira Services</text>
+<text x="246" y="332" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Tavira e arredores</text>
+<rect x="350" y="320" width="121.0" height="21" rx="2" fill="#ccd5ca"/>
+<text x="479.96" y="332" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">9,6</text>
+<path d="M 451.6064 320 L 458.6064 327 L 451.6064 334 L 444.6064 327 Z" fill="#b4532a" stroke="#fff" stroke-width="1.5"/>
+<text x="1180.4" y="332" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">e-mail a 84%</text>
+<rect x="54" y="349" width="3" height="31" fill="#b4532a"/>
+<text x="74" y="368" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">nunosantos.info</text>
+<text x="246" y="368" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Tavira → Faro</text>
+<rect x="350" y="356" width="61.7" height="21" rx="2" fill="#b4532a"/>
+<text x="420.74" y="368" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">4,9</text>
+<path d="M 350.18522 356 L 357.18522 363 L 350.18522 370 L 343.18522 363 Z" fill="#447752" stroke="#fff" stroke-width="1.5"/>
+<text x="1180.4" y="368" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#447752" text-anchor="start" letter-spacing="0">WhatsApp a 13px</text>
+<rect x="60" y="385" width="1380" height="31" fill="#f4f5f1"/>
+<text x="74" y="404" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Jardim Vista</text>
+<text x="246" y="404" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Algarve · Lisboa</text>
+<rect x="350" y="392" width="37.8" height="21" rx="2" fill="#ccd5ca"/>
+<text x="396.8" y="404" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">3,0</text>
+<text x="1180.4" y="404" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">nenhum, em lado nenhum</text>
+<text x="74" y="440" font-family="Archivo, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#212427" text-anchor="start" letter-spacing="0">Land and Houses</text>
+<text x="246" y="440" font-family="Archivo, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Algarve</text>
+<rect x="350" y="428" width="32.8" height="21" rx="2" fill="#ccd5ca"/>
+<text x="391.76" y="440" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">2,6</text>
+<path d="M 350.13104 428 L 357.13104 435 L 350.13104 442 L 343.13104 435 Z" fill="#447752" stroke="#fff" stroke-width="1.5"/>
+<text x="1180.4" y="440" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="600" fill="#447752" text-anchor="start" letter-spacing="0">e-mail a 9px</text>
+<rect x="60" y="468" width="1380" height="46" rx="5" fill="#eef3ee" stroke="#447752" stroke-width="2"/>
+<text x="84" y="497" font-family="Archivo, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#447752" text-anchor="start" letter-spacing="0">O nosso WhatsApp está a 13 pixéis do topo. Nos quatro que têm contacto onde carregar, ele fica entre os 84% e os 100% da página.</text>
+<line x1="60" y1="544" x2="1440" y2="544" stroke="#dee1da"/>
+<text x="60" y="572" font-family="Archivo, system-ui, sans-serif" font-size="11" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.8">O QUE MAIS SE MEDIU NO TELEMÓVEL</text>
+<rect x="60" y="588" width="440" height="189" rx="5" fill="#ffffff" stroke="#b4532a" stroke-width="2"/>
+<text x="80" y="618" font-family="Playfair Display, Georgia, serif" font-size="17" font-weight="600" fill="#b4532a" text-anchor="start" letter-spacing="0">Sessenta e três ecrãs</text>
+<text x="80" y="636" font-family="Archivo, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.3">FAMILY GARDEN, VRSA → OLHÃO</text>
+<circle cx="86" cy="656" r="3" fill="#b4532a"/>
+<text x="98" y="660" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">53 499 pixéis de altura num telemóvel</text>
+<circle cx="86" cy="677" r="3" fill="#b4532a"/>
+<text x="98" y="681" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">61 imagens, 1098 palavras</text>
+<circle cx="86" cy="698" r="3" fill="#b4532a"/>
+<text x="98" y="702" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">O número de telefone aparece a 8% e</text>
+<circle cx="86" cy="719" r="3" fill="#b4532a"/>
+<text x="98" y="723" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">nunca mais se repete em 55 ecrãs</text>
+<circle cx="86" cy="740" r="3" fill="#b4532a"/>
+<text x="98" y="744" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">E nem esse se pode carregar</text>
+<rect x="530" y="588" width="440" height="189" rx="5" fill="#ffffff" stroke="#5f6562" stroke-width="1"/>
+<text x="550" y="618" font-family="Playfair Display, Georgia, serif" font-size="17" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="0">Menu no telemóvel: 2 em 8</text>
+<text x="550" y="636" font-family="Archivo, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.3">OS OUTROS NÃO TÊM NENHUM</text>
+<circle cx="556" cy="656" r="3" fill="#5f6562"/>
+<text x="568" y="660" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Com hambúrguer: Jardim Vista (9 ligações)</text>
+<circle cx="556" cy="677" r="3" fill="#5f6562"/>
+<text x="568" y="681" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">e Algarve Property Shops (14)</text>
+<circle cx="556" cy="698" r="3" fill="#5f6562"/>
+<text x="568" y="702" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">A Land and Houses faz o contrário: despeja</text>
+<circle cx="556" cy="719" r="3" fill="#5f6562"/>
+<text x="568" y="723" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">56 ligações no primeiro ecrã do telemóvel</text>
+<circle cx="556" cy="740" r="3" fill="#5f6562"/>
+<text x="568" y="744" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Nós não temos menu nenhum</text>
+<rect x="1000" y="588" width="440" height="189" rx="5" fill="#ffffff" stroke="#447752" stroke-width="2"/>
+<text x="1020" y="618" font-family="Playfair Display, Georgia, serif" font-size="17" font-weight="600" fill="#447752" text-anchor="start" letter-spacing="0">A nossa página</text>
+<text x="1020" y="636" font-family="Archivo, system-ui, sans-serif" font-size="10" font-weight="600" fill="#5f6562" text-anchor="start" letter-spacing="1.3">A MAIS CURTA COM CONTEÚDO</text>
+<circle cx="1026" cy="656" r="3" fill="#447752"/>
+<text x="1038" y="660" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">4 160px = 4,9 ecrãs</text>
+<circle cx="1026" cy="677" r="3" fill="#447752"/>
+<text x="1038" y="681" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Só a Jardim Vista (3,0) e a Land and Houses</text>
+<circle cx="1026" cy="698" r="3" fill="#447752"/>
+<text x="1038" y="702" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">(2,6) são mais curtas, e nenhuma das duas</text>
+<circle cx="1026" cy="719" r="3" fill="#447752"/>
+<text x="1038" y="723" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">tem um canal de contacto onde carregar</text>
+<circle cx="1026" cy="740" r="3" fill="#447752"/>
+<text x="1038" y="744" font-family="Archivo, system-ui, sans-serif" font-size="12" font-weight="400" fill="#5f6562" text-anchor="start" letter-spacing="0">Quatro ligações no primeiro ecrã</text>
+</svg>
